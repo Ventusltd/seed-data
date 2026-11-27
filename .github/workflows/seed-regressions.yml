@@ -49,3 +49,6 @@ jobs:
         run: python checked-cvaa/tools/seed-regression/state_regression.py --seed-root experiments/economical-seeds
       - name: Pinned resolver and exact-target refusal
         run: node checked-cvaa/tools/seed-regression/cosmic_regression.mjs --cosmic-root checked-cosmic
+      - name: Shadow VEDIC query and refusals
+        working-directory: experiments/economical-seeds
+        run: python -m unittest test_vedic_candidate.py

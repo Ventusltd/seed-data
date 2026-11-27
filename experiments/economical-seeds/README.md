@@ -46,3 +46,5 @@ The [preservation manifest](preservation.json) records original and published di
 ## Next-stage results
 
 [Read the validation, resource comparison and new composition results](NEXT_STAGE.md).
+
+[Vocabulary candidate for VEDIC](VEDIC_CANDIDATE.md) exercises one command against the catalogue.
