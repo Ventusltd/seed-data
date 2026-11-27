@@ -48,3 +48,5 @@ The [preservation manifest](preservation.json) records original and published di
 [Read the validation, resource comparison and new composition results](NEXT_STAGE.md).
 
 [Vocabulary candidate for VEDIC](VEDIC_CANDIDATE.md) exercises one command against the catalogue.
+
+[Economical invention trial](next-invention/README.md) includes a working route comparison, an independent cost comparator, a rare arithmetic probe and two VEDIC shadow commands.

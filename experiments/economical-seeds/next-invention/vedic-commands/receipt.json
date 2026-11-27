@@ -1,0 +1,44 @@
+{
+  "schema": "seed.vedic-shadow-command-evidence.v1",
+  "admission": "SHADOW_CANDIDATE",
+  "pinned_seed_commit": "153c1159ff58edcb8be5f598c2c78d13c85b6afd",
+  "scope": "Published synthetic capture fixture with a changed mechanism. Independent expected outcomes and refusal tests.",
+  "tests_passed": 11,
+  "fixture": {
+    "compose_status": "composed",
+    "verify_status": "verified_replay",
+    "result_sha256": "72b1c554e907d4a1a36afb92d882f1496cd5d077277abe4d0f6a4c894b0981a2",
+    "counts": {
+      "identical": 1,
+      "changed": 1,
+      "before_only": 1,
+      "after_only": 1,
+      "unread": 1
+    },
+    "historical_tablets_fixture_only": [
+      7740,
+      7741
+    ],
+    "verified_witness_count": 2,
+    "deferred_witness_count": 1,
+    "resources_reported_by_comparison_per_invocation": {
+      "index_bytes": 6784,
+      "payload_bytes": 244,
+      "sqlite_queries": 6
+    },
+    "full_inputs_rehashed": false
+  },
+  "proof_scope_control": "Tampering with unselected bytes preserves the selected-scope receipt and fails whole-input verification.",
+  "rejections": [
+    "unknown words, arbitrary and reordered components, wrong units or types, credential-bearing resource URL",
+    "duplicate fields, dependency graph drift, source code drift, index drift",
+    "bundle escape, inadequate byte budget, and altered expected digest"
+  ],
+  "proof_files_sha256": {
+    "vedic_commands.py": "cc2f55bf771b94cf82a38748cae3e8eadb5b272126550f523fca1ae733fc5e5b",
+    "test_vedic_commands.py": "ce9817a14403357bf9c939b86a59dad602792dee95307244a21cafb6e65f50a5"
+  },
+  "measurement_scope": "The comparison reports index and selected payload bytes and SQLite query count. Candidate entry adds pinned-source staging and replay process startup, which are outside these counters.",
+  "runtime_ai_calls": 0,
+  "runtime_gpu_usage": false
+}

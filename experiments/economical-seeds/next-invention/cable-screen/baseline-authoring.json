@@ -1,0 +1,41 @@
+{
+  "schema": "seed.clean-room-authoring.v1",
+  "purpose": "Record authoring and known-answer validation of the independent engineering comparator.",
+  "implementation_sha256": "de87bd03cf8c5faf51968f6604c851790f7f604ca3e3ff6177c0a58cbf9415be",
+  "tests_sha256": "6a1123a67b47c4ca40e300c4b6d5768bfa957bd9cdd8dd0fb0526e1900d6f192",
+  "protocol": "Author saw the written I/O specification and one clarification only. No production implementation, engineering module or integration harness was read or imported. JavaScript standard facilities only.",
+  "milestones_utc": {
+    "authoring_clock_start_after_initial_spec": "2026-11-27T23:50:35Z",
+    "first_source_written_and_syntax_checked": "2026-11-27T23:51:07.789Z",
+    "first_known_answer_suite_passed": "2026-11-27T23:51:36.729Z",
+    "clarified_contract_and_final_known_answer_suite_passed": "2026-11-27T23:51:59.399Z"
+  },
+  "observed_rework": {
+    "failed_known_answer_runs": 0,
+    "specification_clarifications": 1,
+    "revision_after_clarification": 1,
+    "detail": "Enforced safe-integer multiplicities and totals, checked metre conversion and required installed length at least as long as straight-line distance. Added the water-blocked case with explicit compatible installed length."
+  },
+  "design_decisions": [
+    "Use a strict Node ES-module function over one JSON-like input, returning structured reports.",
+    "Keep route estimate, crossing quantities and explicit installed length separate.",
+    "Validate finiteness, positive bounds and exact integer counts before returning totals.",
+    "Compute electrical quantities and retain ties in one pass, then sort only tied route identifiers.",
+    "Use hand-computable fixtures for the single-phase/three-phase formulas, crossing geometry and minimum-loss grouping."
+  ],
+  "known_answer_validation": {
+    "command": "node --test baseline.test.mjs",
+    "final_tests": 7,
+    "failed": 0
+  },
+  "resource_scope": {
+    "wall_milestones": "Tool-clock elapsed intervals include authoring, checks and orchestration; this is not exclusive coding time or a representative user study.",
+    "development_inference_tokens": null,
+    "human_active_time_seconds": null,
+    "energy_joules": null,
+    "gpu_used": false,
+    "timed_invocation_inference_calls": 0,
+    "timed_invocation_human_interventions": 0,
+    "independent_runtime_measurements": "Use parent parity harness for matching data and execution timing."
+  }
+}

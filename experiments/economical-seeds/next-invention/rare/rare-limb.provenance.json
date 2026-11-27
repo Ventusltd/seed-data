@@ -1,0 +1,22 @@
+{
+  "repository": "Ventusltd/particle-physics-drawing-engine",
+  "revision": "34153fcbd5e91e4aead765fba9e9d0cac1ebf5ec",
+  "path": "measurements/exactness.mjs",
+  "gitBlob": "3de6ed7d81591ffa737656e229858acb278dae4f",
+  "sha256": "867bb83466a9dbc35e86952b496b8f498fc0cc289f9d81cd1dcebdc21552db26",
+  "tablet": 6082,
+  "lineWitnesses": {
+    "19": 393288,
+    "53": 393317,
+    "54": 393318,
+    "55": 393319
+  },
+  "exactIndexedPlacementAtSourceRevision": false,
+  "sameBlobIndexedCommit": "027cc70c37955470fd72e9494595c89083a6f1f3",
+  "sha256_by_stars_line": {
+    "393288": "d8412a3793e4c8b917254eb2094f47bc939f43fc1b2925d1bf2337e95a055b75",
+    "393317": "ec20a3ed87f27f20da59ad50beb46a700f8ffc76572f62edaa3022e791c403cd",
+    "393318": "b55bbc27f993e43b8620fea2b62cd7f414ba1765ff0c78d2e5abcd4a51ec9559",
+    "393319": "99919b999b925f72a223f44f0584c77161c9a9796165f6852d6ad13d05293238"
+  }
+}

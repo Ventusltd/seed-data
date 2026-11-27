@@ -1,0 +1,50 @@
+{
+  "electrical": {
+    "currentA": 100,
+    "nominalVolts": 1000,
+    "resistanceOhmPerKm": 0.2,
+    "reactanceOhmPerKm": 0.1,
+    "powerFactor": 0.8,
+    "phases": "single"
+  },
+  "options": [
+    {
+      "id": "land",
+      "straightLineKm": 1,
+      "installedLengthM": 1000,
+      "crossings": [
+        {
+          "type": "railway",
+          "widthM": 30,
+          "setbackM": 15
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "straightLineKm": 1.3,
+      "installedLengthM": 1500,
+      "crossings": [
+        {
+          "type": "open_water",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "short-map-only",
+      "straightLineKm": 0.8,
+      "crossings": [
+        {
+          "type": "watercourse"
+        }
+      ]
+    },
+    {
+      "id": "alternative-land",
+      "straightLineKm": 1,
+      "installedLengthM": 1000,
+      "crossings": []
+    }
+  ]
+}

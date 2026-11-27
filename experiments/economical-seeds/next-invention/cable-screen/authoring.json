@@ -1,0 +1,36 @@
+{
+  "clock": "Observed UTC tool milestones for separate authoring worktrees",
+  "composed_arm": [
+    [
+      "2026-11-27T23:50:36Z",
+      "Exact dependency Git identities checked"
+    ],
+    [
+      "2026-11-27T23:51:20Z",
+      "Implementation boundary after agreeing interface"
+    ],
+    [
+      "2026-11-27T23:52:23Z",
+      "Initial composed module syntax and availability checked"
+    ],
+    [
+      "2026-11-27T23:54:14Z",
+      "Comparative tests and benchmark receipt available"
+    ]
+  ],
+  "tracked_composition_decisions": [
+    "pin and independently verify dependency bytes",
+    "keep crossing classifications separate from corridor length",
+    "require a compatible installed length before voltage or loss arithmetic",
+    "rank only computed losses and preserve ties",
+    "keep known-answer controls and fresh startup apart from repeated execution"
+  ],
+  "scope": "The composed arm includes a pinned Git loader and provenance over prior modules. The clean-room arm implemented the same numerical/refusal contract independently. Development wall milestones include environment and coordination. This is one agent per arm, with no matched human participants and unavailable AI authoring calls and tokens.",
+  "independent_receipt": "baseline-authoring.json",
+  "human_work_minutes": null,
+  "ai_authoring_tokens": null,
+  "energy_joules": null,
+  "timed_invocations_human_interventions": 0,
+  "timed_invocations_ai_inferences": 0,
+  "gpu_used": false
+}

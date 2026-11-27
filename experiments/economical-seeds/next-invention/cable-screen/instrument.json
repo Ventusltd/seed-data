@@ -1,0 +1,26 @@
+{
+  "id": "cable-route-option-screen",
+  "title": "Compare cable-route options and calculate loss from a declared installed length",
+  "status": "demonstrated_bounded_concept_screen",
+  "observable": "Produces separate corridor applicability, declared crossing schedule, voltage drop and losses. Refuses inferred installed length and keeps equal lowest-loss options.",
+  "locator": "next-invention/cable-screen/measurements.json",
+  "terms": "engineering cable route compare railway motorway open water crossing land losses voltage design screening option less human inputs",
+  "components": [
+    "assembly-route",
+    "assembly-drop"
+  ],
+  "source": {
+    "repository": "Ventusltd/ventus-grid-engine",
+    "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+    "tablets": [
+      2689,
+      2675,
+      2692
+    ],
+    "runtime_sha256": "315ab43679156e2ba19516e7d76526bbd305dc78bf2a02ed8094cb760139f7b8"
+  },
+  "input": "Explicit electrical parameters, straight-line distance, declared crossing geometry and optional compatible installed length",
+  "output": "Per-option corridor, crossing and electrical assessments and sorted minimum-loss candidate IDs",
+  "limitation": "Synthetic concept screening. Authority, cable selection, fault, thermal, permitting and installed-route validation have separate evidence requirements.",
+  "invocation": "node next-invention/cable-screen/route-screen.mjs input.json /path/to/pinned-engine-checkout"
+}

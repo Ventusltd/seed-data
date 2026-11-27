@@ -1,0 +1,45 @@
+{
+  "schema": "seed.rare.unsigned-high-word.v1",
+  "result": "passed",
+  "source": {
+    "repository": "Ventusltd/particle-physics-drawing-engine",
+    "revision": "34153fcbd5e91e4aead765fba9e9d0cac1ebf5ec",
+    "path": "measurements/exactness.mjs",
+    "gitBlob": "3de6ed7d81591ffa737656e229858acb278dae4f",
+    "sha256": "867bb83466a9dbc35e86952b496b8f498fc0cc289f9d81cd1dcebdc21552db26",
+    "tablet": 6082,
+    "lineWitnesses": {
+      "19": 393288,
+      "53": 393317,
+      "54": 393318,
+      "55": 393319
+    },
+    "exactIndexedPlacementAtSourceRevision": false,
+    "sameBlobIndexedCommit": "027cc70c37955470fd72e9494595c89083a6f1f3"
+  },
+  "checked": {
+    "genericProducts": 324,
+    "phaseSlots": 18,
+    "refusedInputs": 5,
+    "alteredConstantDetected": true,
+    "float32IntegerAliasControl": true,
+    "invalid_cli_refused_before_git_lookup": true
+  },
+  "boundary": {
+    "slotA": 16777216,
+    "slotB": 16777217,
+    "phaseA": 3112127100,
+    "phaseB": 1471595573,
+    "maximumSlotPhase": 3776119387
+  },
+  "resources": {
+    "pinnedSourceBlobBytes": 7909,
+    "evaluatedSourceBytes": 500,
+    "modelCalls": 0,
+    "gpuUsed": false
+  },
+  "scope": "Known-answer boundary vectors in Node. A prior receipt covers a large deterministic sample. No browser, shader, cross-platform or performance replay.",
+  "environment": {
+    "node": "v24.15.0"
+  }
+}

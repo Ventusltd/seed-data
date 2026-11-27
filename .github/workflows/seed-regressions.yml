@@ -52,3 +52,29 @@ jobs:
       - name: Shadow VEDIC query and refusals
         working-directory: experiments/economical-seeds
         run: python -m unittest test_vedic_candidate.py
+
+      - name: Shadow COMPOSE and VERIFY on pinned evidence
+        working-directory: experiments/economical-seeds/next-invention/vedic-commands
+        run: SEED_EXPERIMENT_ROOT="$GITHUB_WORKSPACE/experiments/economical-seeds" python -B -m unittest test_vedic_commands.py
+      - name: Check out pinned route and electrical instruments
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Ventusltd/ventus-grid-engine
+          ref: 00c5df92cf0c714f3e7e9824dcd170c634ce7d76
+          sparse-checkout: engine
+          path: checked-engine
+          persist-credentials: false
+      - name: Cable route known answers and independent parity
+        working-directory: experiments/economical-seeds/next-invention/cable-screen
+        run: VENTUS_ENGINE_REPO="$GITHUB_WORKSPACE/checked-engine" node --test route-screen.test.mjs baseline.test.mjs
+      - name: Check out pinned fixed-point arithmetic
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Ventusltd/particle-physics-drawing-engine
+          ref: 34153fcbd5e91e4aead765fba9e9d0cac1ebf5ec
+          sparse-checkout: measurements
+          path: checked-particles
+          persist-credentials: false
+      - name: Test exact high word against the independent oracle
+        working-directory: experiments/economical-seeds/next-invention/rare
+        run: node rare-limb.mjs "$GITHUB_WORKSPACE/checked-particles"
