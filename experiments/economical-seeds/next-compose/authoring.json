@@ -1,0 +1,57 @@
+{
+  "clock": "UTC tool clock plus file creation timestamps on the experiment host",
+  "milestones": [
+    [
+      "2026-11-27T23:12:36Z",
+      "initial investigation began using retained capture metadata"
+    ],
+    [
+      "2026-11-27T23:13:42Z",
+      "composition code authoring boundary after design inspection"
+    ],
+    [
+      "2026-11-27T23:14:25Z",
+      "initial composition main module written"
+    ],
+    [
+      "2026-11-27T23:14:35Z",
+      "comparator code authoring boundary"
+    ],
+    [
+      "2026-11-27T23:15:07Z",
+      "independent indexed SQL comparator written"
+    ],
+    [
+      "2026-11-27T23:17:19Z",
+      "historical benchmark receipt written"
+    ],
+    [
+      "2026-11-27T23:18:42Z",
+      "nine functional tests confirmed"
+    ]
+  ],
+  "initial_failed_verification": [
+    {
+      "stage": "first synthetic parity smoke",
+      "observation": "Exact report equality passed, then removing the synthetic temporary SQLite database failed with WinError 32.",
+      "mechanism": "The legacy indexer left read-only SQLite connection disposal to garbage collection.",
+      "retry_count": 1,
+      "resolution": "Synthetic fixture completes garbage collection after each legacy index call before deleting files.",
+      "outcome": "Parity and cleanup passed on the next invocation."
+    }
+  ],
+  "observed_design_decisions": [
+    "Select actual captures of the same application generation already indexed.",
+    "Use scoped URL and content identity with unread evidence handled separately.",
+    "Require an explicitly named mechanism and a bounded body selection.",
+    "Audit each mechanism against STARS and expose source literal evidence.",
+    "Use equally indexed SQL classifier and provenance baseline at the same evidence contract."
+  ],
+  "timed_execution_human_interventions": 0,
+  "timed_execution_ai_calls": 0,
+  "human_active_work_time": null,
+  "authoring_tokens": null,
+  "gpu": "not exercised",
+  "energy_joules": null,
+  "experimental_limit": "Same agent authored both arms, shared harness and prior provenance logic. Initial elapsed authoring spans have different scopes. No human-participant or independently timed greenfield counterfactual was available."
+}

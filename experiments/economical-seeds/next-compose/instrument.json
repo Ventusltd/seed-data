@@ -1,0 +1,61 @@
+{
+  "id": "compare-captured-state",
+  "title": "Compare historical captures and verify the mechanism behind selected evidence",
+  "status": "demonstrated",
+  "observable": "Report what was observed only in one capture, what changed by digest, and what was unread. Verify chosen resource bytes and exact STARS source in both captures.",
+  "locator": "next-compose/measured.json",
+  "terms": "compare historical application states differences selective retrieval lightning observation identify source provenance missing unread unchanged",
+  "components": [
+    "audit-captured-source",
+    "capture-evidence"
+  ],
+  "depth": 3,
+  "scope": "Two historical GridAtlas captures and synthetic controls. Exact-source and literal reference evidence with a byte budget.",
+  "inputs": [
+    "two captured teleprints and their byte indexes",
+    "pinned read-only STARS snapshot",
+    "URL prefix",
+    "optional exact mechanism URL",
+    "witness count and payload budget"
+  ],
+  "outputs": [
+    "recorded capture identities and generations",
+    "normalized observed differences",
+    "selected verified digests",
+    "historical STARS placements when source matches",
+    "deferred evidence count"
+  ],
+  "dependencies": {
+    "capture-evidence": {
+      "entry": "teleprint_index.retrieve",
+      "sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd"
+    },
+    "audit-captured-source": {
+      "entry": "experiment_b.composed",
+      "sha256": "8fdb50115ec1e4d682d3ea3d334b3fe9a4fc742158e277e290ae51481c02d3ce"
+    }
+  },
+  "implementation": {
+    "path": "next-compose/state_compare.py",
+    "sha256": "1c5a1b3d74e3adcb372ee37eb5b940bb840d79641b1d6525d2e28f1268df17d1"
+  },
+  "evidence": {
+    "sha256": "503a088b086c2cf2b1a5001a4d2fb422d5719dd8ca7e7bdb2d1333914b4ab388",
+    "recorded_inputs": [
+      "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+      "f9427e36f3a3f594891dd5df5b88e5e8175541a16e79df96a1829a9d739ffe1b",
+      "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b"
+    ],
+    "mechanism_tablet": 7740,
+    "mechanism_git_blob": "96d36c1f6d170b6d154a78b7f76255064d8b7fa1",
+    "mechanism_occurrences": 11,
+    "earlier_only": 13,
+    "later_only": 0
+  },
+  "evidence_limits": [
+    "Capture observations establish scope on each supplied snapshot.",
+    "Source literals establish potential linkage, with runtime causation still unresolved.",
+    "The fair indexed benchmark varies elapsed and memory in opposite directions.",
+    "Authoring and energy savings are unmeasured."
+  ]
+}

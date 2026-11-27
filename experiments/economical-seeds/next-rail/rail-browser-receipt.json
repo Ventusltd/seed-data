@@ -1,0 +1,116 @@
+{
+  "status": "bounded failure",
+  "stage": "visibility toggle and reuse",
+  "scope": "Pinned live composition and desktop viewport; no complete coverage or timing guarantee.",
+  "url": "https://ventusltd.github.io/gridatlas/atlas/",
+  "expected": {
+    "generation": "202611222343",
+    "bridge": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+    "partition": "partitions/uk_mainline_railways.parquet",
+    "sha256": "4cbd1a2b59a33e5e7d8416301cbe357941c94d70db5ca1410a04a9da2a1884cc",
+    "rows": 89933
+  },
+  "checks": {
+    "browser": "Chrome/158.0.8127.37",
+    "before": {
+      "generation": "202611222343",
+      "bridgeDigest": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+      "layer": "line",
+      "source": "src-mainline_rail",
+      "visibility": "none",
+      "paint": {
+        "color": "#ff8800",
+        "width": 1.5
+      },
+      "checkbox": true,
+      "rail": null,
+      "parquetRequests": 0,
+      "releasedPayloads": 0
+    },
+    "hydrated": {
+      "generation": "202611222343",
+      "bridgeDigest": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+      "layer": "line",
+      "source": "src-mainline_rail",
+      "visibility": "visible",
+      "paint": {
+        "color": "#ff8800",
+        "width": 1.5
+      },
+      "checkbox": true,
+      "rail": {
+        "parquet": "partitions/uk_mainline_railways.parquet",
+        "rows": 89933,
+        "sha256": "4cbd1a2b59a33e5e7d8416301cbe357941c94d70db5ca1410a04a9da2a1884cc"
+      },
+      "parquetRequests": 1,
+      "releasedPayloads": 0
+    },
+    "national": {
+      "zoom": 5,
+      "hits": 14683,
+      "geometry": [
+        "LineString"
+      ],
+      "identities": []
+    },
+    "detail": {
+      "zoom": 12,
+      "hits": 147,
+      "geometry": [
+        "LineString"
+      ],
+      "identities": [],
+      "click": {
+        "x": 700.1777777777676,
+        "y": 254.57262756196997,
+        "id": null,
+        "name": "Elizabeth Line"
+      }
+    },
+    "popup": "Elizabeth Line\n| 25000\n\nTransport for London\n×",
+    "hidden": true,
+    "restored": {
+      "zoom": 12,
+      "hits": 2830,
+      "geometry": [
+        "LineString"
+      ],
+      "identities": [],
+      "click": {
+        "x": 394.9277777777676,
+        "y": 250.32262756196997,
+        "id": null,
+        "name": "Great Western Main Line"
+      }
+    },
+    "after": {
+      "generation": "202611222343",
+      "bridgeDigest": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+      "layer": "line",
+      "source": "src-mainline_rail",
+      "visibility": "visible",
+      "paint": {
+        "color": "#ff8800",
+        "width": 1.5
+      },
+      "checkbox": true,
+      "rail": {
+        "parquet": "partitions/uk_mainline_railways.parquet",
+        "rows": 89933,
+        "sha256": "4cbd1a2b59a33e5e7d8416301cbe357941c94d70db5ca1410a04a9da2a1884cc"
+      },
+      "parquetRequests": 1,
+      "releasedPayloads": 1
+    },
+    "error": "Expected values to be strictly equal:\n\n1 !== 0\n",
+    "diagnostic": {
+      "title": "GlobalGrid2050 | UK Region v8 (Experimental)",
+      "generation": "202611222343",
+      "map": true,
+      "bridge": true,
+      "railwayFailures": []
+    }
+  },
+  "documentNetworkRequests": []
+}

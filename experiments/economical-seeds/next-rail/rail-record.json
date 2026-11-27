@@ -1,0 +1,26 @@
+﻿{
+  "id": "railway-multiscale-layer",
+  "title": "Load and inspect a national line network across scales",
+  "status": "demonstrated_pinned_desktop",
+  "observable": "A hidden UK rail line layer hydrated once from its Parquet partition, exposed rendered lines at zooms 5 and 12, and opened a popup for a clicked rail line. Hide and show reused the loaded source.",
+  "locator": "next-rail/rail-browser-verified.json",
+  "terms": "GridAtlas national railway rail tracks map viewport selective loading MapLibre line geometry tile multiscale select",
+  "components": [
+    "selective-loading"
+  ],
+  "source": {
+    "repository": "Ventusltd/gridatlas",
+    "revision": "afffa9781f6130529ae93052604cd3d98d172a35",
+    "tablets": [
+      1731,
+      1732,
+      6504
+    ],
+    "composed_generation": "202611222343",
+    "partition_sha256": "4cbd1a2b59a33e5e7d8416301cbe357941c94d70db5ca1410a04a9da2a1884cc",
+    "maplibre": "3.6.2"
+  },
+  "inputs": "Pinned GridAtlas composition, MapLibre, selected track layer, reachable Parquet partition",
+  "outputs": "Rendered selectable LineStrings at national and detailed scales and a track label popup",
+  "limitation": "Layer-level on-demand loading and viewport rendering were observed. Query counts are whole-partition; rendered hits are not a complete railway inventory."
+}

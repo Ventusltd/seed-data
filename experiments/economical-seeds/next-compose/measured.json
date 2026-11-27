@@ -1,0 +1,459 @@
+{
+  "evidence": {
+    "scope": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/",
+    "before_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+    "after_sha256": "f9427e36f3a3f594891dd5df5b88e5e8175541a16e79df96a1829a9d739ffe1b",
+    "before_generation": "202611222343",
+    "after_generation": "202611222343",
+    "before_captured_at": "2026-11-27T20:57:42.060Z",
+    "after_captured_at": "2026-11-27T20:58:20.457Z",
+    "recorded_database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+    "counts": {
+      "identical": 0,
+      "changed": 0,
+      "before_only": 13,
+      "after_only": 0,
+      "unread": 0
+    },
+    "changes": [
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2025-11.json",
+        "status": "before_only",
+        "before_sha256": "e5cccf1a0127580e6b1ac0c9ab3660770a36f2634dc67c241529ef7738f2f6f3",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2025-12.json",
+        "status": "before_only",
+        "before_sha256": "798f6853e14df96cc6453c8f2a24b220176007694b7aeb788dc02e36809fd30b",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-01.json",
+        "status": "before_only",
+        "before_sha256": "69aca3a237cc975ee259cb72940f1fef0c28ba07416f59981e372fcac6abf5fc",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-02.json",
+        "status": "before_only",
+        "before_sha256": "442f22e9b09e4796fecceb6a150c59a369b41225a9eab903c6dc272b65f54e60",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-03.json",
+        "status": "before_only",
+        "before_sha256": "a6a03bbb5693a537e5c32c8a2cddf1328548e942ac2672af33fb0983724c6095",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-04.json",
+        "status": "before_only",
+        "before_sha256": "f796eb227693a0f8cf3b9c4a1e6988adb65f4ba90cfb2515af818408a538c92f",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-05.json",
+        "status": "before_only",
+        "before_sha256": "eb132a671624a593f3c10831706f29c011e3a6ba9ca4bc8e445c7519235ec827",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-06.json",
+        "status": "before_only",
+        "before_sha256": "7fb203814dbb82e2029936688ce1ab143f8e4da1d8975ea744fe43799863237d",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-07.json",
+        "status": "before_only",
+        "before_sha256": "075d8c64f51a380c2ec928a8be1126220de5a99ef84a6d55b5644ce6abfc84be",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-08.json",
+        "status": "before_only",
+        "before_sha256": "3f5c4e74abe5ff9bc2da1f566eb3db1dc8c13418fde020597adf21c1c727e618",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-09.json",
+        "status": "before_only",
+        "before_sha256": "2e6ad4350780109abbfcf9d385afa4df6b8ff3c6e3642f2e56564b8549f9dd2e",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2026-10.json",
+        "status": "before_only",
+        "before_sha256": "6be8a182396a4a39c489cae8bc37d500d1d1b9b79fb54c142342e529924bbeef",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/index.json",
+        "status": "before_only",
+        "before_sha256": "fafcc49fb38c761e02d7da10c6581719be7102b5f77b10d735b0b310d3fb2a09",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      }
+    ],
+    "mechanism": {
+      "url": "https://ventusltd.github.io/gridatlas/atlas/modules/202610291043-uk-lightning-overlay.js",
+      "before": {
+        "tablet": 7740,
+        "git_blob": "96d36c1f6d170b6d154a78b7f76255064d8b7fa1",
+        "occurrences": [
+          [
+            "Ventusltd/gridatlas",
+            "1c9ed251ea31de67cc9d7e3b3d7908ea6aa39779",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "1de35f9eca360a5d80d81542230fef546917f5c5",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "41729af0b49dcfbe8f2a3ebc485eff217a61b84d",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "4c52780c04a90608d8a072172138b9063e5a4684",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "6d5fd05204e34243e4ea344accf24ef8f96b6a15",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "839435104e0fdfb059c407a2e49cb9ad540d8f5f",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "8c38db3403ada432e0a622f7a8cbefbce636ddbd",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "9db8a027a6d15256d4be501707c36d1934c6e2ef",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "afffa9781f6130529ae93052604cd3d98d172a35",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "cacb69a7c4abc3b1a90fd75807ce8ef8cbc46d9e",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "f0f449b4c61cc4c3865de969a46d39cad1dc052d",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ]
+        ],
+        "scope_literal": true
+      },
+      "after": {
+        "tablet": 7740,
+        "git_blob": "96d36c1f6d170b6d154a78b7f76255064d8b7fa1",
+        "occurrences": [
+          [
+            "Ventusltd/gridatlas",
+            "1c9ed251ea31de67cc9d7e3b3d7908ea6aa39779",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "1de35f9eca360a5d80d81542230fef546917f5c5",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "41729af0b49dcfbe8f2a3ebc485eff217a61b84d",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "4c52780c04a90608d8a072172138b9063e5a4684",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "6d5fd05204e34243e4ea344accf24ef8f96b6a15",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "839435104e0fdfb059c407a2e49cb9ad540d8f5f",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "8c38db3403ada432e0a622f7a8cbefbce636ddbd",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "9db8a027a6d15256d4be501707c36d1934c6e2ef",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "afffa9781f6130529ae93052604cd3d98d172a35",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "cacb69a7c4abc3b1a90fd75807ce8ef8cbc46d9e",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ],
+          [
+            "Ventusltd/gridatlas",
+            "f0f449b4c61cc4c3865de969a46d39cad1dc052d",
+            "atlas/modules/202610291043-uk-lightning-overlay.js",
+            null
+          ]
+        ],
+        "scope_literal": true
+      },
+      "same_source": true
+    },
+    "witnesses": [
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2025-11.json",
+        "verified_sha256": {
+          "before": "e5cccf1a0127580e6b1ac0c9ab3660770a36f2634dc67c241529ef7738f2f6f3"
+        }
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Ventusltd/lightning/main/data/history/grid/2025-12.json",
+        "verified_sha256": {
+          "before": "798f6853e14df96cc6453c8f2a24b220176007694b7aeb788dc02e36809fd30b"
+        }
+      }
+    ],
+    "deferred_witnesses": 11
+  },
+  "preflight": {
+    "elapsed_ns": 77084300,
+    "cpu_ns": 78125000,
+    "logical_capture_bytes": 32193123
+  },
+  "medians": {
+    "composition": {
+      "index_bytes": 228460,
+      "payload_bytes": 216591,
+      "sqlite_queries": 6,
+      "cpu_ns": 15625000,
+      "elapsed_ns": 20095900,
+      "peak_rss_bytes": 30306304,
+      "fresh_process_ns": 212652200
+    },
+    "conventional_indexed": {
+      "index_bytes": 228460,
+      "payload_bytes": 216591,
+      "sqlite_queries": 6,
+      "cpu_ns": 31250000,
+      "elapsed_ns": 22138600,
+      "peak_rss_bytes": 30105600,
+      "fresh_process_ns": 221511600
+    }
+  },
+  "rounds": {
+    "composition": [
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 18098000,
+        "peak_rss_bytes": 30302208,
+        "fresh_process_ns": 215674600
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 21497500,
+        "peak_rss_bytes": 30294016,
+        "fresh_process_ns": 212652200
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 21044100,
+        "peak_rss_bytes": 30306304,
+        "fresh_process_ns": 213541900
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 22571100,
+        "peak_rss_bytes": 30306304,
+        "fresh_process_ns": 211518900
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 20095900,
+        "peak_rss_bytes": 30306304,
+        "fresh_process_ns": 217669000
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 19338200,
+        "peak_rss_bytes": 30298112,
+        "fresh_process_ns": 210048800
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 18849700,
+        "peak_rss_bytes": 30306304,
+        "fresh_process_ns": 211682300
+      }
+    ],
+    "conventional_indexed": [
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 21964500,
+        "peak_rss_bytes": 30101504,
+        "fresh_process_ns": 206422800
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 26801800,
+        "peak_rss_bytes": 30109696,
+        "fresh_process_ns": 221511600
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 22339900,
+        "peak_rss_bytes": 30105600,
+        "fresh_process_ns": 226625000
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 23179700,
+        "peak_rss_bytes": 30097408,
+        "fresh_process_ns": 228300500
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 21637400,
+        "peak_rss_bytes": 30101504,
+        "fresh_process_ns": 215535200
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 22138600,
+        "peak_rss_bytes": 30109696,
+        "fresh_process_ns": 206393500
+      },
+      {
+        "index_bytes": 228460,
+        "payload_bytes": 216591,
+        "sqlite_queries": 6,
+        "cpu_ns": 31250000,
+        "elapsed_ns": 21807500,
+        "peak_rss_bytes": 30105600,
+        "fresh_process_ns": 222250200
+      }
+    ]
+  },
+  "interpretation": {
+    "cache": "Filesystem cache uncontrolled",
+    "physical_io": "Unmeasured. Byte counters count logical index and selected payload reads.",
+    "peak_rss": "Fresh interpreter peak resident working set includes startup",
+    "energy": "Unmeasured because no validated meter was available",
+    "gpu": "Unused",
+    "execution_inference_calls": 0,
+    "execution_human_interventions": 0,
+    "database_identity": "Recorded identity from both indexes. STARS file digest verification is a prior prerequisite.",
+    "authoring": "Both arms use the same disclosure and evidence orchestration. Compared the state classifier and attribution implementation.",
+    "timing": "Timer granularity can report zero CPU time for short Windows operations."
+  }
+}

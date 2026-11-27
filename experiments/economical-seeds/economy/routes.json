@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "id": "audit-captured-source",
     "match": [
@@ -61,6 +61,50 @@
       "rare_cosmic.mjs",
       "{ordinal}",
       "{cartridge}"
+    ]
+  },
+  {
+    "id": "compare-captured-state",
+    "match": [
+      [
+        "compare",
+        "contrast",
+        "diff"
+      ],
+      [
+        "capture",
+        "captures",
+        "captured",
+        "teleprint"
+      ],
+      [
+        "states",
+        "historical",
+        "differences"
+      ]
+    ],
+    "inputs": {
+      "before_capture": "file",
+      "before_index": "file",
+      "after_capture": "file",
+      "after_index": "file",
+      "database": "file",
+      "scope": "resource_url",
+      "mechanism": "resource_url"
+    },
+    "scope": "Compare indexed observations and verify selected bodies and a named mechanism on both sides. Pinned input identities are assumed on the economical path.",
+    "argv": [
+      "python",
+      "next-compose/state_compare.py",
+      "{before_capture}",
+      "{before_index}",
+      "{after_capture}",
+      "{after_index}",
+      "{database}",
+      "--scope",
+      "{scope}",
+      "--mechanism",
+      "{mechanism}"
     ]
   }
 ]

@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "scope": "Exact source and declared dataset identity; one controlled DuckDB row and mock MapLibre source for mechanism checks.",
+  "source": {
+    "gridatlasCommit": "afffa9781f6130529ae93052604cd3d98d172a35",
+    "engine": {
+      "path": "atlas/releases/202608300453-atlas-v9/ventus-corev8engine.js",
+      "blob": "c53342c2cab7086cbd26be90f5524647165f76aa",
+      "tablet": 1732,
+      "elementIds": {
+        "fetchAndParseGeoJSON": 5647,
+        "hydrateLayer": 5804,
+        "selectRenderedFeature": 5811,
+        "handleLayerToggle": 8736
+      }
+    },
+    "shell": {
+      "path": "atlas/releases/202608300453-atlas-v9/index.html",
+      "blob": "0b27ff625f14a5dcccaca4901f481d06cf58e56c",
+      "tablet": 1731
+    },
+    "bridge": {
+      "path": "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+      "blob": "62a6ade186de4ed6848d017b3b3b410b028efa87",
+      "tablet": 6504,
+      "elementIds": {
+        "queryOnDemand": 8351,
+        "resolvePartition": 143597
+      }
+    },
+    "maplibreVersion": "3.6.2"
+  },
+  "data": {
+    "root": "https://ventusltd.github.io/data-gridatlas/202608291237-data-gridatlas/data/",
+    "manifestSha256": "3246dbdaa042ae8352ec9b7128cb6c2fe65e4f1aba0534302510661828df2526",
+    "partition": {
+      "bytes": 16109232,
+      "path": "partitions/uk_mainline_railways.parquet",
+      "rows": 89933,
+      "schema": "data-gridatlas.v8-parity-features.v1",
+      "sha256": "4cbd1a2b59a33e5e7d8416301cbe357941c94d70db5ca1410a04a9da2a1884cc"
+    }
+  },
+  "layers": {
+    "line": {
+      "id": "mainline_rail",
+      "label": "UK Mainline Railways",
+      "color": "#ff8800",
+      "type": "line",
+      "width": 1.5,
+      "url": "/uk_mainline_railways.geojson",
+      "preload": false
+    },
+    "points": {
+      "id": "rail",
+      "label": "Railways",
+      "color": "#ffd700",
+      "type": "point",
+      "radius": 4.5,
+      "url": "data/railways.geojson",
+      "preload": true
+    }
+  },
+  "fixture": {
+    "queries": 1,
+    "connectionClose": 1,
+    "releasedPayloads": 1,
+    "initialParquetRequests": 0,
+    "sourceUpdates": 1,
+    "renderVisibility": [
+      "visible",
+      "none",
+      "visible"
+    ]
+  }
+}

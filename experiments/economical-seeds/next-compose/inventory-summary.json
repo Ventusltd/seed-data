@@ -1,0 +1,28 @@
+{
+  "evidence": {
+    "scope": "https://",
+    "before_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+    "after_sha256": "f9427e36f3a3f594891dd5df5b88e5e8175541a16e79df96a1829a9d739ffe1b",
+    "before_generation": "202611222343",
+    "after_generation": "202611222343",
+    "before_captured_at": "2026-11-27T20:57:42.060Z",
+    "after_captured_at": "2026-11-27T20:58:20.457Z",
+    "recorded_database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+    "counts": {
+      "identical": 36,
+      "changed": 0,
+      "before_only": 152,
+      "after_only": 0,
+      "unread": 1
+    },
+    "mechanism": null,
+    "witnesses": [],
+    "deferred_witnesses": 152
+  },
+  "resources": {
+    "index_bytes": 114230,
+    "payload_bytes": 0,
+    "sqlite_queries": 0
+  },
+  "full_inputs_rehashed": false
+}

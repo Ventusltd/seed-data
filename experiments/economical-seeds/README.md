@@ -7,12 +7,12 @@ This kit preserves the 28 evidence-linked instrument records, prior benchmark re
 Use Python 3.11 or later with SQLite FTS5. Run these commands from this directory.
 
 ```text
-python seed_discover.py build
+python seed_discover.py build --record next-rail/rail-record.json --record next-compose/instrument.json
 python seed_discover.py find "verify a captured component against exact historical source" --top 1 --expand-depth 1 --demonstrated
 python seed_plan.py "locate an ordinal in a large hierarchy" --provide ordinal=17901 --provide cartridge=universe.json
 ```
 
-The catalogue is built from [28 committed contracts](economy/catalogue.json). Choose a different destination with the global `--catalogue` option. `find` queries only the local catalogue. `seed_plan.py` uses narrow declared contracts to identify a bounded invocation, list missing inputs or mark an objective for investigation. A ready plan supplies an argument vector. The invocation then checks the actual input and output. An objective with merely lexical similarity remains open. New validated instruments can be added with `seed_discover.py register record.json` and a matching route can be added to the reviewed [route list](economy/routes.json).
+The catalogue starts with [28 committed contracts](economy/catalogue.json). The two explicit records above register the new bounded achievements without rewriting the preserved catalogue. Choose a different destination with the global `--catalogue` option. `find` queries only the local catalogue. `seed_plan.py` uses narrow declared contracts to identify a bounded invocation, list missing inputs or mark an objective for investigation. A ready plan supplies an argument vector. The invocation then checks the actual input and output. An objective with merely lexical similarity remains open. New validated instruments can be added with `seed_discover.py register record.json` and a matching route can be added to the reviewed [route list](economy/routes.json).
 
 ## Reproduce the prior receipts
 
@@ -42,3 +42,7 @@ The full probe exercises a 37.93-billion-unit indexed hierarchy, a wafer layout,
 ## Evidence continuity
 
 The [preservation manifest](preservation.json) records original and published digests, including the portable path adaptations and an explicit SQLite close for Windows replay. Benchmark results retain their original measurements. The capture index subsets and public historical summary record their reduced scope. [Neural Link research thread](https://github.com/Ventusltd/neural-link-between-agents/issues/104) · [Spider index](https://github.com/Ventusltd/spiders/blob/main/docs/SEED_KERNEL_LINKS.md)
+
+## Next-stage results
+
+[Read the validation, resource comparison and new composition results](NEXT_STAGE.md).

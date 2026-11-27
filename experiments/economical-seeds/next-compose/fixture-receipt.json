@@ -1,0 +1,195 @@
+{
+  "evidence": {
+    "scope": "https://example.invalid/history/",
+    "before_sha256": "c7a55aaf6f4e74f8a459a497dcd0c3d6c3f2f2167462efa46af8c7aea8840bc9",
+    "after_sha256": "92d803372130566dbca74d570f37133719ceece5e3632200b34a89c4b99cdc7c",
+    "before_generation": "before-fixture",
+    "after_generation": "after-fixture",
+    "before_captured_at": null,
+    "after_captured_at": null,
+    "recorded_database_sha256": "b4b26b618c0057f6eb53b54ccd67425c237a2eb73b61db3fe06f8b3ec2514e99",
+    "counts": {
+      "identical": 1,
+      "changed": 1,
+      "before_only": 1,
+      "after_only": 1,
+      "unread": 1
+    },
+    "changes": [
+      {
+        "url": "https://example.invalid/history/after.json",
+        "status": "after_only",
+        "before_sha256": null,
+        "after_sha256": "06d033ece6645de592db973644cf7357255f24536ff7b03c3b2ace10736f7636",
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://example.invalid/history/before.json",
+        "status": "before_only",
+        "before_sha256": "038966de9f6b9a901b20b4c6ca8b2a46009feebe031babc842d43690c0bc222b",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://example.invalid/history/same-url.json",
+        "status": "changed",
+        "before_sha256": "080a9ed428559ef602668b4c00f114f1a11c3f6b02a435f0bdc154578e4d7f22",
+        "after_sha256": "46b1884167c4edd308bcf0c04163dd02d05c9742b35e86b57b5f7ed1b82f3850",
+        "before_unread": false,
+        "after_unread": false
+      },
+      {
+        "url": "https://example.invalid/history/unread.json",
+        "status": "unread",
+        "before_sha256": "1ae3592f8248c3f879b56afe3f2ce6aad45ba898434796d35c565684397fb3e6",
+        "after_sha256": null,
+        "before_unread": false,
+        "after_unread": true
+      }
+    ],
+    "mechanism": {
+      "url": "https://example.invalid/overlay.js",
+      "before": {
+        "tablet": 7740,
+        "git_blob": "270a40ff63c609957ae2522cfe44b810862f6528",
+        "occurrences": [
+          [
+            "fixture",
+            "abababababababababababababababababababab",
+            "overlay.js",
+            "2026-01-01"
+          ]
+        ],
+        "scope_literal": true
+      },
+      "after": {
+        "tablet": 7740,
+        "git_blob": "270a40ff63c609957ae2522cfe44b810862f6528",
+        "occurrences": [
+          [
+            "fixture",
+            "abababababababababababababababababababab",
+            "overlay.js",
+            "2026-01-01"
+          ]
+        ],
+        "scope_literal": true
+      },
+      "same_source": true
+    },
+    "witnesses": [
+      {
+        "url": "https://example.invalid/history/after.json",
+        "verified_sha256": {
+          "after": "06d033ece6645de592db973644cf7357255f24536ff7b03c3b2ace10736f7636"
+        }
+      },
+      {
+        "url": "https://example.invalid/history/before.json",
+        "verified_sha256": {
+          "before": "038966de9f6b9a901b20b4c6ca8b2a46009feebe031babc842d43690c0bc222b"
+        }
+      }
+    ],
+    "deferred_witnesses": 1
+  },
+  "preflight": {
+    "elapsed_ns": 1964700,
+    "cpu_ns": 0,
+    "logical_capture_bytes": 4192
+  },
+  "medians": {
+    "composition": {
+      "index_bytes": 6784,
+      "payload_bytes": 162,
+      "sqlite_queries": 6,
+      "cpu_ns": 15625000,
+      "elapsed_ns": 12682300,
+      "peak_rss_bytes": 29368320,
+      "fresh_process_ns": 216294100
+    },
+    "conventional_indexed": {
+      "index_bytes": 6784,
+      "payload_bytes": 162,
+      "sqlite_queries": 6,
+      "cpu_ns": 15625000,
+      "elapsed_ns": 14400200,
+      "peak_rss_bytes": 29442048,
+      "fresh_process_ns": 208869200
+    }
+  },
+  "rounds": {
+    "composition": [
+      {
+        "index_bytes": 6784,
+        "payload_bytes": 162,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 13005100,
+        "peak_rss_bytes": 29376512,
+        "fresh_process_ns": 216294100
+      },
+      {
+        "index_bytes": 6784,
+        "payload_bytes": 162,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 12632700,
+        "peak_rss_bytes": 29360128,
+        "fresh_process_ns": 221394500
+      },
+      {
+        "index_bytes": 6784,
+        "payload_bytes": 162,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 12682300,
+        "peak_rss_bytes": 29368320,
+        "fresh_process_ns": 199077900
+      }
+    ],
+    "conventional_indexed": [
+      {
+        "index_bytes": 6784,
+        "payload_bytes": 162,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 61377100,
+        "peak_rss_bytes": 29442048,
+        "fresh_process_ns": 251196400
+      },
+      {
+        "index_bytes": 6784,
+        "payload_bytes": 162,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 12453600,
+        "peak_rss_bytes": 29437952,
+        "fresh_process_ns": 196405200
+      },
+      {
+        "index_bytes": 6784,
+        "payload_bytes": 162,
+        "sqlite_queries": 6,
+        "cpu_ns": 15625000,
+        "elapsed_ns": 14400200,
+        "peak_rss_bytes": 29454336,
+        "fresh_process_ns": 208869200
+      }
+    ]
+  },
+  "interpretation": {
+    "cache": "Filesystem cache uncontrolled",
+    "physical_io": "Unmeasured. Byte counters count logical index and selected payload reads.",
+    "peak_rss": "Fresh interpreter peak resident working set includes startup",
+    "energy": "Unmeasured because no validated meter was available",
+    "gpu": "Unused",
+    "execution_inference_calls": 0,
+    "execution_human_interventions": 0,
+    "database_identity": "Recorded identity from both indexes. STARS file digest verification is a prior prerequisite.",
+    "authoring": "Both arms use the same disclosure and evidence orchestration. Compared the state classifier and attribution implementation.",
+    "timing": "Timer granularity can report zero CPU time for short Windows operations."
+  }
+}
