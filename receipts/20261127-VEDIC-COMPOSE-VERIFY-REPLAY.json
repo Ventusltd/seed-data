@@ -1,0 +1,12 @@
+{
+  "schema": "seed.shadow-commands.independent-replay.v1",
+  "tested_seeds_commit": "153c1159ff58edcb8be5f598c2c78d13c85b6afd",
+  "isolated_git_archive_sha256": "c09eb7a07a7746dfa8650ee03d594e82e5c9839a0f94a15349f2c6ac37b96621",
+  "experiments_commit": "b0f98b8d0b874f78a4bab4ed5b6bc6c0a84ac8b4",
+  "command_receipt_sha256": "9c053b106917673597795319fce1854384a5dd7dbafcd69de03880a6c1ecc22d",
+  "command": "python -B -m unittest -v test_vedic_commands.py",
+  "tests_passed": 11,
+  "elapsed_seconds": 3.549,
+  "additional_control": "Deep malformed JSON returned structured refusal",
+  "scope": "Independent exact-archive replay of COMPOSE INSTRUMENTS and VERIFY RESULT shadow fixtures. Execution contract is limited to the pinned comparison."
+}

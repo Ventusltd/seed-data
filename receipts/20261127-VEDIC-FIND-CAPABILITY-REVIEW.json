@@ -1,0 +1,56 @@
+{
+  "schema": "seed.vedic-independent-admission-review.v1",
+  "result": "PASS",
+  "review_scope": "Static dictionary source admission and separate local SEED shadow lookup",
+  "repository": "Ventusltd/vedic-",
+  "pull_request": 39,
+  "base_commit": "7f73db3d896bd49f5d35d4017fc9b33b19e98f0d",
+  "reviewed_head": "145398c8dfbb874a69e90e24c6b3c36c82608a42",
+  "draft_when_reviewed": true,
+  "preserved_entries": 94,
+  "preserved_source_queue_rows": 24,
+  "preserved_source_archive_rows": 24,
+  "appended": {
+    "id": "GG2050-VEDIC-000095",
+    "word": "FIND CAPABILITY",
+    "dictionary_status": "STATIC_POLICY_REPRODUCED",
+    "demo": null,
+    "stars_ids": null,
+    "execution_readiness": "NO_REVIEWED_PACKAGE_BINDING",
+    "manifest_commit": "40c07c0de288d6d33c60c29cda4b20d8798246fe",
+    "source": {
+      "repo": "Ventusltd/seed-data",
+      "commit": "153c1159ff58edcb8be5f598c2c78d13c85b6afd",
+      "blob": "b67bcb84f2a5efb1e88885f97a910bf857e05c21",
+      "path": "experiments/economical-seeds/vedic_candidate.py",
+      "first": 12,
+      "last": 31
+    },
+    "policy_receipt": {
+      "schema": "vedic.static-policy-receipt.v1",
+      "policy": "vedic.static-source.v1",
+      "source_sha256": "aa5f578b265064e027b5f6effa5df9a8a462e71463d90db465219205d165beb4",
+      "contract_sha256": "73be07e60969d66f03ac3ead964da6719d3dd647392c791945ef40dc708c52b6"
+    }
+  },
+  "unchanged_execution_registry_sha256": "86ae74899f593fe3f889659b79ccb0f43f66302c842dead3185b4a1809ecd5ac",
+  "unchanged_daily_workflow": {
+    "sha256": "a780b708e01777f7c878e9379ebbe8930fd4ea5a516fd5b44342f44aa34ddc0d",
+    "cron": "37 3 * * *"
+  },
+  "tests": {
+    "vedic_targeted": 2,
+    "seed_shadow_targeted": 3,
+    "policy_reproduction": "PASS",
+    "normalized_phrase": "RESOLVED",
+    "wrong_sense_refusal": "UNKNOWN_COMMAND",
+    "execution_refusal_before_reading_input": "PACKAGE_NOT_ADMITTED",
+    "known_shadow_result": "audit-captured-source",
+    "unsupported_shadow_result": "no_indexed_match"
+  },
+  "limits": [
+    "Local replay of exact Git archives. No hosted gate independently read in this review.",
+    "This review supports the static source admission only. Package acceptance, production release and approval remain separate.",
+    "The SEED shortlist covers the pinned curated catalogue. No source estate sweep or package invocation was required."
+  ]
+}
