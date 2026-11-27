@@ -1,0 +1,66 @@
+﻿[
+  {
+    "id": "audit-captured-source",
+    "match": [
+      [
+        "verify",
+        "audit",
+        "attest"
+      ],
+      [
+        "captured",
+        "teleprint"
+      ],
+      [
+        "historical source",
+        "historical code",
+        "historical program",
+        "repository placements"
+      ]
+    ],
+    "inputs": {
+      "capture": "file",
+      "index": "file",
+      "database": "file",
+      "resource": "resource_url"
+    },
+    "scope": "Exact source-byte match and observed placements from a GridAtlas teleprint and Modular Star snapshot. Authorship and runtime use remain separate.",
+    "argv": [
+      "python",
+      "experiment_b.py",
+      "--capture",
+      "{capture}",
+      "--index",
+      "{index}",
+      "--database",
+      "{database}",
+      "--resource",
+      "{resource}"
+    ]
+  },
+  {
+    "id": "cosmic-ordinal-address",
+    "match": [
+      [
+        "ordinal"
+      ],
+      [
+        "hierarchy",
+        "sector",
+        "cartridge",
+        "wafer"
+      ]
+    ],
+    "inputs": {
+      "ordinal": "ordinal",
+      "cartridge": "cartridge"
+    },
+    "scope": "Address and computed coordinates in the pinned COSMIC code-estate and wafer cartridges. The executable verifies its source identity and terminal target.",
+    "argv": [
+      "node",
+      "rare_cosmic.mjs",
+      "{ordinal}",
+      "{cartridge}"
+    ]
+  }
+]

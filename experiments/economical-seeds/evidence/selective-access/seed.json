@@ -1,0 +1,290 @@
+{
+  "title": "Make a large held collection selectively accessible",
+  "status": "demonstrated_bounded_bridge_behaviour",
+  "inputs": [
+    "critical source request",
+    "optional layer request",
+    "partition manifest",
+    "request-compatible geometry"
+  ],
+  "outputs": [
+    "startup-compatible critical-source response",
+    "early response for optional layer",
+    "reconstructed GeoJSON body",
+    "AbortError on an already cancelled optional request"
+  ],
+  "source_commit": "afffa9781f6130529ae93052604cd3d98d172a35",
+  "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "identities": {
+    "runtime": {
+      "path": "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+      "tablet": 6504,
+      "git_blob": "62a6ade186de4ed6848d017b3b3b410b028efa87",
+      "sha256": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+      "placements": [
+        [
+          "(anonymous)",
+          143607,
+          143607,
+          1,
+          331
+        ],
+        [
+          "invariant",
+          8276,
+          1586,
+          68,
+          70
+        ],
+        [
+          "requestPath",
+          8331,
+          8331,
+          72,
+          79
+        ],
+        [
+          "mapReadyKey",
+          8332,
+          8332,
+          81,
+          86
+        ],
+        [
+          "legacyStem",
+          8333,
+          8333,
+          88,
+          94
+        ],
+        [
+          "sha256Hex",
+          8334,
+          8285,
+          96,
+          101
+        ],
+        [
+          "getManifest",
+          8336,
+          8336,
+          103,
+          117
+        ],
+        [
+          "(anonymous)",
+          8335,
+          8335,
+          104,
+          115
+        ],
+        [
+          "sharedDuckDBRuntime",
+          8339,
+          8290,
+          143,
+          171
+        ],
+        [
+          "(anonymous)",
+          8288,
+          8288,
+          147,
+          163
+        ],
+        [
+          "(anonymous)",
+          8289,
+          8289,
+          167,
+          169
+        ],
+        [
+          "getRuntime",
+          8341,
+          8341,
+          173,
+          182
+        ],
+        [
+          "(anonymous)",
+          8340,
+          8340,
+          174,
+          180
+        ],
+        [
+          "scheduleRuntimePrewarm",
+          8346,
+          8346,
+          184,
+          208
+        ],
+        [
+          "(anonymous)",
+          8345,
+          8345,
+          187,
+          207
+        ],
+        [
+          "start",
+          8344,
+          8344,
+          196,
+          204
+        ],
+        [
+          "(anonymous)",
+          8342,
+          8342,
+          198,
+          200
+        ],
+        [
+          "(anonymous)",
+          8343,
+          8343,
+          200,
+          203
+        ],
+        [
+          "resolvePartition",
+          143597,
+          143597,
+          212,
+          227
+        ],
+        [
+          "rowObject",
+          8299,
+          8299,
+          229,
+          231
+        ],
+        [
+          "queryOnDemand",
+          8351,
+          8351,
+          233,
+          275
+        ],
+        [
+          "(anonymous)",
+          8350,
+          8350,
+          235,
+          266
+        ],
+        [
+          "(anonymous)",
+          8349,
+          8349,
+          248,
+          256
+        ],
+        [
+          "gridAtlasMaplibreWorkerFetch",
+          8356,
+          8356,
+          277,
+          330
+        ],
+        [
+          "abort",
+          8352,
+          8352,
+          299,
+          302
+        ],
+        [
+          "start",
+          8355,
+          8355,
+          305,
+          319
+        ],
+        [
+          "(anonymous)",
+          8353,
+          8353,
+          307,
+          314
+        ],
+        [
+          "(anonymous)",
+          8354,
+          8354,
+          314,
+          318
+        ]
+      ]
+    },
+    "contract": {
+      "path": "ui/cartridges/202609241251-streaming-parquet-bridge-v9-5.mjs",
+      "tablet": 6519,
+      "git_blob": "7920120d7fc849778f6a335e5e51bcc1088b5886",
+      "sha256": "c9f9d1367ae40368b8797ec32be94c61b9575a7253e835316d949144cfba57af",
+      "placements": []
+    },
+    "proof": {
+      "path": "tools/proofs/202609241251-streaming-parquet-bridge.proof.mjs",
+      "tablet": 6512,
+      "git_blob": "8e0c531d1ee48c290c7fcf8f6f64ac7a60c410a4",
+      "sha256": "34eeb7dc4287189a5b0e91cd452b1050569f93e449c44496730a69e269ac5ade",
+      "placements": [
+        [
+          "nativeFetch",
+          71471,
+          71471,
+          43,
+          51
+        ],
+        [
+          "AsyncDuckDB",
+          143987,
+          143987,
+          163,
+          185
+        ],
+        [
+          "connect",
+          143986,
+          143986,
+          165,
+          184
+        ],
+        [
+          "query",
+          143985,
+          143985,
+          167,
+          181
+        ],
+        [
+          "toArray",
+          143984,
+          143984,
+          170,
+          179
+        ],
+        [
+          "nativeFetch2",
+          71476,
+          71476,
+          187,
+          192
+        ]
+      ]
+    },
+    "historical_manifest": {
+      "path": "atlas/current.json",
+      "tablet": null,
+      "git_blob": "04f71b9aea5d1615725847beb7ceaa29ceb3304c",
+      "sha256": "af5b1849f50e9cd2eb733550f33b36c0007bc1021344ba27ee71646b6c717ddf",
+      "placements": []
+    }
+  },
+  "replay": "replay.json",
+  "transfer_hypothesis": "Serve a bounded answer first, fetch the matching evidence on demand, and retain a route to the exact source."
+}

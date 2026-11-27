@@ -1,0 +1,72 @@
+{
+  "title": "Retrieve the evidence behind a captured application view",
+  "status": "demonstrated_on_two_local_captures",
+  "inputs": [
+    "GridAtlas teleprint",
+    "selected resource URL",
+    "read-only Modular Star snapshot"
+  ],
+  "outputs": [
+    "verified section bytes",
+    "omissions list",
+    "STARS identities when exact bytes match"
+  ],
+  "components": [
+    {
+      "title": "Capture application state and readable resources",
+      "tablet": 1648,
+      "source": [
+        [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js"
+        ]
+      ],
+      "element_placements": [
+        {
+          "name": "collectSourceCode",
+          "element": 62134,
+          "family": 62134,
+          "first": 7734,
+          "last": 7874
+        },
+        {
+          "name": "showTeleprintPanel",
+          "element": 61110,
+          "family": 61110,
+          "first": 7931,
+          "last": 8010
+        },
+        {
+          "name": "prepareSourceCode",
+          "element": 59004,
+          "family": 59004,
+          "first": 8016,
+          "last": 8018
+        },
+        {
+          "name": "deliverSourceCode",
+          "element": 62143,
+          "family": 62143,
+          "first": 8024,
+          "last": 8088
+        }
+      ]
+    },
+    {
+      "title": "Retrieve only the matching evidence from a capture",
+      "analyser": "teleprint_index.py",
+      "sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd"
+    }
+  ],
+  "observation": "Byte-range retrieval recovered the same 3596 rail point features from both captures and matched their section digests.",
+  "evidence": "evidence/teleprint/selective-retrieval.json",
+  "limitations": [
+    "The exports are existing browser artifacts. Their generation was not replayed here.",
+    "A listed resource body can be re-fetched by the printer. Network timing entries do not attest the original response bytes.",
+    "The rail payload contains points. Multi-scale rendering or quality of navigation was not tested.",
+    "Transfer to other export formats remains a hypothesis."
+  ],
+  "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "id": "instrument:3726c99a3ee3a695be7e4ac9cc7fb3cbe8151a6f28d1e337324dbbd33f2aa43b"
+}

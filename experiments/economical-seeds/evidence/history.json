@@ -1,0 +1,8 @@
+{
+  "snapshot_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "tablets_checked": 8954,
+  "changed_paths": 794,
+  "mismatch_count": 0,
+  "exact_bridge_count": 957,
+  "note": "Compact reproduction receipt. The scanner and snapshot recover detailed placements."
+}

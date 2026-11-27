@@ -1,0 +1,58 @@
+{
+  "input": "GridAtlas-source-code-2026-11-27T20-57-43-169Z.txt",
+  "input_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+  "bytes": 18662948,
+  "newline_count": 37564,
+  "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "screen": {
+    "generation": "202611222343",
+    "capturedAt": "2026-11-27T20:57:42.060Z",
+    "viewport": {
+      "width": 1706,
+      "height": 847,
+      "devicePixelRatio": 2.25,
+      "orientation": "landscape"
+    }
+  },
+  "records": [
+    {
+      "section": 7,
+      "url": "https://ventusltd.github.io/gridatlas/atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+      "kind": "code · shown in full · found via loaded by the browser (fetch)",
+      "utf16_units": 13589,
+      "byte_start": 1183074,
+      "byte_length": 13589,
+      "text_sha256": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+      "git_blob": "62a6ade186de4ed6848d017b3b3b410b028efa87",
+      "tablet": 6504
+    },
+    {
+      "section": 9,
+      "url": "https://ventusltd.github.io/gridatlas/atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+      "kind": "code · shown in full · found via loaded by the browser (fetch)",
+      "utf16_units": 445853,
+      "byte_start": 1238468,
+      "byte_length": 451935,
+      "text_sha256": "d94b0de50deddac77643325b10fbe490ce44b8c406dbc6c67e6e7cadbdaa8ec6",
+      "git_blob": "2c8121b277e1b152a96688f6a2e0d7ef83471376",
+      "tablet": 1648
+    },
+    {
+      "section": 31,
+      "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+      "kind": "data · shown in full · found via loaded by the browser (fetch)",
+      "utf16_units": 508859,
+      "byte_start": 12783803,
+      "byte_length": 508860,
+      "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+      "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+      "tablet": null
+    }
+  ],
+  "not_read": [],
+  "public_subset": {
+    "kept": 3,
+    "original": 188,
+    "note": "Selected proof locators. Supply the original full index to reproduce its exact byte accounting."
+  }
+}

@@ -53,6 +53,8 @@ SEED preserves capabilities people can invoke, verify and combine. Begin with a 
 
 GridAtlas shows the pattern. Selective loading gives the user a usable view of a large collection. A captured view can also be traced back to specific verified material. When a composition produces a new reproducible outcome with fewer human decisions, the whole composition can become a higher-order SEED. [Build order and working example](09_SEED_KERNEL_BUILD_ORDER.md#what-seed-should-let-the-next-person-inherit) ? [Measured research report](https://github.com/Ventusltd/neural-link-between-agents/issues/104) ? [Spider index and repository copies](https://github.com/Ventusltd/spiders/blob/main/docs/SEED_KERNEL_LINKS.md#what-seed-should-let-the-next-person-inherit)
 
+The [economical SEEDS experiment kit](experiments/economical-seeds/README.md) preserves the validated retrieval and provenance instruments, the COSMIC addressing investigation, and a working discovery catalogue. Reuse the recorded evidence before scheduling another benchmark.
+
 ## Initial documents
 
 - [`00_ETHICS_AND_GOVERNANCE.md`](00_ETHICS_AND_GOVERNANCE.md)

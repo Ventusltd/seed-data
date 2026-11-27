@@ -1,0 +1,966 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "repetitions_per_mode": 12,
+  "elapsed_benchmark_ns": 10386515300,
+  "prerequisite_integrity": {
+    "capture": {
+      "sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+      "logical_bytes": 18662948,
+      "elapsed_ns": 40713500,
+      "cpu_ns": 46875000
+    },
+    "database": {
+      "sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+      "logical_bytes": 493125632,
+      "elapsed_ns": 1093609700,
+      "cpu_ns": 1046875000
+    },
+    "reusable_index": "13c8e09802db33ba47ae67bf26a7efec6e88648c7e4f330059c416ccd3db27c9"
+  },
+  "witnesses": {
+    "202609241251-streaming-parquet-bridge-v9-5.js": {
+      "status": "byte-identical",
+      "url": "https://ventusltd.github.io/gridatlas/atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+      "sha256": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+      "git_blob": "62a6ade186de4ed6848d017b3b3b410b028efa87",
+      "tablet": 6504,
+      "occurrences": [
+        [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "13479b4bdb3026357f1d2890b76ffdd4ca709750",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "173b329ba45cc0d458422b0b243364d65ebdad9f",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "199ea45e9cb2cf3a24e49fd0a841f1e35ecf3b5f",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "1c9ed251ea31de67cc9d7e3b3d7908ea6aa39779",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "1de35f9eca360a5d80d81542230fef546917f5c5",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "2fd4d9725772e5a6b4bf51f2212cf3a957422575",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "375501234d212caae46610534e2bec5f109214e0",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "39c62b458eec5e75dc7e351b5c46d3640cb3773f",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "41729af0b49dcfbe8f2a3ebc485eff217a61b84d",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "4c52780c04a90608d8a072172138b9063e5a4684",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "50430f248de21ceff0eed89981abbac0d5146877",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "5f8715f37814e12ba5b4d55023d772b665cdf04a",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "6d5fd05204e34243e4ea344accf24ef8f96b6a15",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "839435104e0fdfb059c407a2e49cb9ad540d8f5f",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "8c38db3403ada432e0a622f7a8cbefbce636ddbd",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "94009a2a0b300bfa4c2e55e6870f6830ed049bcf",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "9db8a027a6d15256d4be501707c36d1934c6e2ef",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "ad2dc8262f8dc454ac65ac70e660dc8803f082f5",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "afffa9781f6130529ae93052604cd3d98d172a35",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "bd191e87e2c37419467d70cf61dac8126daf4374",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "c08f3a6178752d9ccc77ce76451107f28375a8b2",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "cacb69a7c4abc3b1a90fd75807ce8ef8cbc46d9e",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "f0f449b4c61cc4c3865de969a46d39cad1dc052d",
+          "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          null
+        ]
+      ]
+    },
+    "202609062358-substation-intelligence-v9-63.js": {
+      "status": "byte-identical",
+      "url": "https://ventusltd.github.io/gridatlas/atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+      "sha256": "d94b0de50deddac77643325b10fbe490ce44b8c406dbc6c67e6e7cadbdaa8ec6",
+      "git_blob": "2c8121b277e1b152a96688f6a2e0d7ef83471376",
+      "tablet": 1648,
+      "occurrences": [
+        [
+          "Ventusltd/code-generator",
+          "130a182bd4ec84525f985700bab9448921812ba5",
+          "apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/code-generator",
+          "857ea81244848b1da8fe21fffaed74cab568a3b4",
+          "apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/code-generator",
+          "e1217f540cf7ced342109a87f118627c1330cdbd",
+          "apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/code-generator",
+          "f282a414800d52ca9ebf298e89fb981d43c983d3",
+          "apps/substation-finder/Si/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "13479b4bdb3026357f1d2890b76ffdd4ca709750",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "13479b4bdb3026357f1d2890b76ffdd4ca709750",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "173b329ba45cc0d458422b0b243364d65ebdad9f",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "173b329ba45cc0d458422b0b243364d65ebdad9f",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "199ea45e9cb2cf3a24e49fd0a841f1e35ecf3b5f",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "199ea45e9cb2cf3a24e49fd0a841f1e35ecf3b5f",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "1c9ed251ea31de67cc9d7e3b3d7908ea6aa39779",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "1c9ed251ea31de67cc9d7e3b3d7908ea6aa39779",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "1de35f9eca360a5d80d81542230fef546917f5c5",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "1de35f9eca360a5d80d81542230fef546917f5c5",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "238578f05707d2b4537d5c988e46a2164079e5c6",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "238578f05707d2b4537d5c988e46a2164079e5c6",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "2fd4d9725772e5a6b4bf51f2212cf3a957422575",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "2fd4d9725772e5a6b4bf51f2212cf3a957422575",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "375501234d212caae46610534e2bec5f109214e0",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "375501234d212caae46610534e2bec5f109214e0",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "397498365492d6cbcae5657cb29cc06da230d723",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          "2026-09-07T00:44:23+01:00"
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "39c62b458eec5e75dc7e351b5c46d3640cb3773f",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "39c62b458eec5e75dc7e351b5c46d3640cb3773f",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "41729af0b49dcfbe8f2a3ebc485eff217a61b84d",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "41729af0b49dcfbe8f2a3ebc485eff217a61b84d",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "4c52780c04a90608d8a072172138b9063e5a4684",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "4c52780c04a90608d8a072172138b9063e5a4684",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "50430f248de21ceff0eed89981abbac0d5146877",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "50430f248de21ceff0eed89981abbac0d5146877",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "5f8715f37814e12ba5b4d55023d772b665cdf04a",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "5f8715f37814e12ba5b4d55023d772b665cdf04a",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "6d5fd05204e34243e4ea344accf24ef8f96b6a15",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "6d5fd05204e34243e4ea344accf24ef8f96b6a15",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "839435104e0fdfb059c407a2e49cb9ad540d8f5f",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "839435104e0fdfb059c407a2e49cb9ad540d8f5f",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "8c38db3403ada432e0a622f7a8cbefbce636ddbd",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "8c38db3403ada432e0a622f7a8cbefbce636ddbd",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "94009a2a0b300bfa4c2e55e6870f6830ed049bcf",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "94009a2a0b300bfa4c2e55e6870f6830ed049bcf",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "9db8a027a6d15256d4be501707c36d1934c6e2ef",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "9db8a027a6d15256d4be501707c36d1934c6e2ef",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "ad2dc8262f8dc454ac65ac70e660dc8803f082f5",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "ad2dc8262f8dc454ac65ac70e660dc8803f082f5",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "afffa9781f6130529ae93052604cd3d98d172a35",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "afffa9781f6130529ae93052604cd3d98d172a35",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "bd191e87e2c37419467d70cf61dac8126daf4374",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "bd191e87e2c37419467d70cf61dac8126daf4374",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "c08f3a6178752d9ccc77ce76451107f28375a8b2",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "c08f3a6178752d9ccc77ce76451107f28375a8b2",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "c4a39f87b1e8b4883f8a32302e4029712f97078f",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          "2026-09-07T00:58:49+01:00"
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "cacb69a7c4abc3b1a90fd75807ce8ef8cbc46d9e",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "cacb69a7c4abc3b1a90fd75807ce8ef8cbc46d9e",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "ece848117a6d21b7fccb232557194877698c48a9",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          "2026-09-11T11:24:22+01:00"
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "ece848117a6d21b7fccb232557194877698c48a9",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          "2026-09-11T11:24:22+01:00"
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "f0f449b4c61cc4c3865de969a46d39cad1dc052d",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "f0f449b4c61cc4c3865de969a46d39cad1dc052d",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "f2d3bfb2d241d21bf4e7582301986ec9ef8a65d3",
+          "atlas/cartridges/202609062343-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/gridatlas",
+          "f2d3bfb2d241d21bf4e7582301986ec9ef8a65d3",
+          "atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          null
+        ],
+        [
+          "Ventusltd/testcode",
+          "5137a25eae32d0b9b0d4fb97586f8581463bc8e1",
+          "sandbox/pairs/20260907T190239Z-W/atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          "2026-09-07T20:04:01+01:00"
+        ],
+        [
+          "Ventusltd/testcode",
+          "b0a6fe5040e2f4844bf4dcf5496a06afa15507df",
+          "sandbox/pairs/20260907T141211Z-W/atlas/cartridges/202609062358-substation-intelligence-v9-63.js",
+          "2026-09-07T15:20:37+01:00"
+        ]
+      ]
+    }
+  },
+  "controls": [
+    {
+      "label": "missing URL",
+      "expected": "absent",
+      "statuses": {
+        "composition": "absent",
+        "standalone-indexed": "absent",
+        "standalone-whole-capture": "absent"
+      }
+    },
+    {
+      "label": "captured payload has no STARS tablet",
+      "expected": "unmatched",
+      "statuses": {
+        "composition": "unmatched",
+        "standalone-indexed": "unmatched",
+        "standalone-whole-capture": "unmatched"
+      }
+    },
+    {
+      "label": "ambiguous indexed URL",
+      "expected": "ambiguous",
+      "statuses": {
+        "composition": "ambiguous",
+        "standalone-indexed": "ambiguous"
+      }
+    },
+    {
+      "label": "selected content differs from pinned index",
+      "expected": "capture-drift",
+      "statuses": {
+        "composition": "capture-drift",
+        "standalone-indexed": "capture-drift"
+      }
+    },
+    {
+      "label": "index Git identity differs from digest-verified payload",
+      "expected": "index-identity-drift",
+      "statuses": {
+        "composition": "index-identity-drift",
+        "standalone-indexed": "index-identity-drift"
+      }
+    }
+  ],
+  "raw_samples": {
+    "composition": [
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 8707500,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 28311552
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 26962600,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 33247232
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 14191600,
+        "cpu_ns": 0,
+        "peak_worker_rss_bytes": 28299264
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 25791500,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 33247232
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 9179800,
+        "cpu_ns": 0,
+        "peak_worker_rss_bytes": 28319744
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 27266000,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 33243136
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 11256400,
+        "cpu_ns": 0,
+        "peak_worker_rss_bytes": 28295168
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 27077000,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 33247232
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 12533600,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 28307456
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 25612700,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 33239040
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 9465700,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 28319744
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 26959600,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 33251328
+      }
+    ],
+    "standalone-indexed": [
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 9159100,
+        "cpu_ns": 0,
+        "peak_worker_rss_bytes": 27787264
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 31298400,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 31621120
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 8966900,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 27795456
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 28053800,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 31629312
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 10106300,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 27795456
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 29590700,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 31612928
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 9090600,
+        "cpu_ns": 0,
+        "peak_worker_rss_bytes": 27787264
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 31779700,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 31612928
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 8668800,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 27787264
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 28122400,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 31617024
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 109105,
+        "sqlite_selects": 3,
+        "elapsed_ns": 9221100,
+        "cpu_ns": 15625000,
+        "peak_worker_rss_bytes": 27795456
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 547451,
+        "sqlite_selects": 10,
+        "elapsed_ns": 29645800,
+        "cpu_ns": 31250000,
+        "peak_worker_rss_bytes": 31612928
+      }
+    ],
+    "standalone-whole-capture": [
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 3,
+        "elapsed_ns": 161574900,
+        "cpu_ns": 171875000,
+        "peak_worker_rss_bytes": 44515328
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 10,
+        "elapsed_ns": 179586100,
+        "cpu_ns": 171875000,
+        "peak_worker_rss_bytes": 47599616
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 3,
+        "elapsed_ns": 160624200,
+        "cpu_ns": 156250000,
+        "peak_worker_rss_bytes": 44519424
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 10,
+        "elapsed_ns": 186636200,
+        "cpu_ns": 187500000,
+        "peak_worker_rss_bytes": 47587328
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 3,
+        "elapsed_ns": 159712100,
+        "cpu_ns": 156250000,
+        "peak_worker_rss_bytes": 44519424
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 10,
+        "elapsed_ns": 180613900,
+        "cpu_ns": 171875000,
+        "peak_worker_rss_bytes": 47595520
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 3,
+        "elapsed_ns": 165366700,
+        "cpu_ns": 171875000,
+        "peak_worker_rss_bytes": 44511232
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 10,
+        "elapsed_ns": 184541900,
+        "cpu_ns": 171875000,
+        "peak_worker_rss_bytes": 47599616
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 3,
+        "elapsed_ns": 164223300,
+        "cpu_ns": 156250000,
+        "peak_worker_rss_bytes": 44515328
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 10,
+        "elapsed_ns": 195639900,
+        "cpu_ns": 187500000,
+        "peak_worker_rss_bytes": 47599616
+      },
+      {
+        "resource": "202609241251-streaming-parquet-bridge-v9-5.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 3,
+        "elapsed_ns": 165662900,
+        "cpu_ns": 156250000,
+        "peak_worker_rss_bytes": 44511232
+      },
+      {
+        "resource": "202609062358-substation-intelligence-v9-63.js",
+        "logical_capture_and_index_bytes": 18662948,
+        "sqlite_selects": 10,
+        "elapsed_ns": 187964300,
+        "cpu_ns": 187500000,
+        "peak_worker_rss_bytes": 47591424
+      }
+    ]
+  },
+  "medians_by_resource": {
+    "composition": {
+      "202609241251-streaming-parquet-bridge-v9-5.js": {
+        "logical_capture_and_index_bytes": 109105.0,
+        "sqlite_selects": 3.0,
+        "elapsed_ns": 10361050.0,
+        "cpu_ns": 7812500.0,
+        "peak_worker_rss_bytes": 28309504.0
+      },
+      "202609062358-substation-intelligence-v9-63.js": {
+        "logical_capture_and_index_bytes": 547451.0,
+        "sqlite_selects": 10.0,
+        "elapsed_ns": 26961100.0,
+        "cpu_ns": 31250000.0,
+        "peak_worker_rss_bytes": 33247232.0
+      }
+    },
+    "standalone-indexed": {
+      "202609241251-streaming-parquet-bridge-v9-5.js": {
+        "logical_capture_and_index_bytes": 109105.0,
+        "sqlite_selects": 3.0,
+        "elapsed_ns": 9124850.0,
+        "cpu_ns": 15625000.0,
+        "peak_worker_rss_bytes": 27791360.0
+      },
+      "202609062358-substation-intelligence-v9-63.js": {
+        "logical_capture_and_index_bytes": 547451.0,
+        "sqlite_selects": 10.0,
+        "elapsed_ns": 29618250.0,
+        "cpu_ns": 31250000.0,
+        "peak_worker_rss_bytes": 31614976.0
+      }
+    },
+    "standalone-whole-capture": {
+      "202609241251-streaming-parquet-bridge-v9-5.js": {
+        "logical_capture_and_index_bytes": 18662948.0,
+        "sqlite_selects": 3.0,
+        "elapsed_ns": 162899100.0,
+        "cpu_ns": 156250000.0,
+        "peak_worker_rss_bytes": 44515328.0
+      },
+      "202609062358-substation-intelligence-v9-63.js": {
+        "logical_capture_and_index_bytes": 18662948.0,
+        "sqlite_selects": 10.0,
+        "elapsed_ns": 185589050.0,
+        "cpu_ns": 179687500.0,
+        "peak_worker_rss_bytes": 47597568.0
+      }
+    }
+  },
+  "inputs": {
+    "capture": "GridAtlas-source-code-2026-11-27T20-57-43-169Z.txt",
+    "index": "larger-index.json",
+    "database": "modular.sqlite"
+  },
+  "code": {
+    "composition_entry_sha256": "8fdb50115ec1e4d682d3ea3d334b3fe9a4fc742158e277e290ae51481c02d3ce",
+    "independent_baseline_sha256": "096c8cc7ebc85a8c03326466fafd5fdbeb33cce0b8e0d00a733c0dcd5ee24c15",
+    "capture_retrieval_seed_sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd",
+    "historical_identity_seed_sha256": "fea05ed547883a47e70f13b1cfede3f57dfd9fed90a4685639f342165dee0960"
+  },
+  "scope": {
+    "measured": "Fresh workers, filesystem cache uncontrolled, function wall/CPU excludes process bootstrap; worker peak RSS includes Python base.",
+    "bytes": "Logical payload/index bytes read or whole mapped input length searched, excludes SQLite page reads and physical disk I/O.",
+    "equivalent": "Both indexed implementations pin the retrieved section digest. Whole-capture mode scans framing and verifies the selected bytes against STARS; a separate common prerequisite checks the full capture and database hashes once.",
+    "ai": "0 calls/tokens during invocations. Historical and authoring AI token totals, human decision counts, and development effort unavailable.",
+    "energy": "Unavailable. GPU unused.",
+    "exclusions": "Index creation accounted in Experiment A. No claims about selected source being the originally served network response, about runtime behaviour, or about deployment."
+  }
+}

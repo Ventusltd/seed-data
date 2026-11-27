@@ -1,0 +1,30 @@
+[
+  {
+    "capture": "GridAtlas-source-code-2026-11-27T20-57-43-169Z.txt",
+    "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+    "all_sections_hash_checked": true,
+    "tracked_sections": 188,
+    "matched_sections": 11,
+    "rail_section": 31,
+    "rail_size": 508860,
+    "capture_size": 18662948,
+    "rail_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+    "geometry_types": {
+      "Point": 3596
+    }
+  },
+  {
+    "capture": "GridAtlas-source-code-2026-11-27T20-58-20-568Z.txt",
+    "capture_sha256": "f9427e36f3a3f594891dd5df5b88e5e8175541a16e79df96a1829a9d739ffe1b",
+    "all_sections_hash_checked": true,
+    "tracked_sections": 36,
+    "matched_sections": 11,
+    "rail_section": 31,
+    "rail_size": 508860,
+    "capture_size": 13530175,
+    "rail_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+    "geometry_types": {
+      "Point": 3596
+    }
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "cartridge": "universe.json",
+  "revision": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+  "tablet": 6187,
+  "total": 37929011953,
+  "bootstrap": [
+    {
+      "path": "universe.json",
+      "bytes": 2515,
+      "git_blob": "503ceaf6d133cc294b7e2ccdfe03bbf9a26b0af3",
+      "sha256": "4c805a2e60ac62fba9917ac939d1b90bb7cc5a7ff985a6c9b0e8f0a6adebac75",
+      "delivered_bytes": 2515
+    },
+    {
+      "path": "belt.tsv",
+      "bytes": 3155,
+      "git_blob": "728be610b840d7b3728b3b2a6821d41c42c1bf7c",
+      "sha256": "a3213ace1aa072decedd6c1271ebefc00d1a830df5efd43c8be9aa9809f1def7",
+      "delivered_bytes": 3155
+    }
+  ],
+  "target": {
+    "k": 17901,
+    "path": [
+      "cosmic",
+      "a1e5abcf3f62"
+    ],
+    "offset": 0,
+    "x": 0.07600104087752961,
+    "y": 0.0000177621689709582,
+    "fetches": 1,
+    "shape": "disc",
+    "expectsChild": false,
+    "center": [
+      0.07600102632665003,
+      0.00001776752281221797
+    ],
+    "rho": 0.0000029327828926120676,
+    "zoom": 372713.8702542717
+  },
+  "addressed_sector": [
+    {
+      "path": "commits/00.tsv",
+      "bytes": 104,
+      "git_blob": "5e596b5c61f45f6372265a3a8fed9d011ab0e6e1",
+      "sha256": "199e71199eec285b072eb7909a44ecf9f896379d5cd2e21e35797f0c011cbf7b",
+      "delivered_bytes": 104
+    }
+  ]
+}

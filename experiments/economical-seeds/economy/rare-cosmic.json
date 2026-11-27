@@ -1,0 +1,217 @@
+{
+  "status": "bounded pass with witnessed failure fallback",
+  "contract": "Select a member by an ordinal over additive ranges, opening only its relevant sector, with layout supplied by the cartridge.",
+  "applicability": "Pinned two-level code estate and one-level computed wafer fixtures. No browser rendering, inverse pixel test, or complete data scan.",
+  "command": "node rare_cosmic.mjs",
+  "example_invocation": "node rare_cosmic.mjs 17901 universe.json",
+  "source": {
+    "repository": "Ventusltd/cosmic",
+    "revision": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+    "path": "index.html",
+    "git_blob": "41a9007eb8480538552240829c5cf7a137e0445c",
+    "sha256": "e55b588267b87df4411481c7677e43419439d1813385a3308c6e226f19fc75bd",
+    "stars_tablet": 6187,
+    "stars_elements": {
+      "ensureChildren": 134863,
+      "findByOrdinal": 134865,
+      "leafPosition": 134905,
+      "collapseTo": 134906
+    },
+    "source_link": "https://github.com/Ventusltd/cosmic/blob/dbe20b06c1ac107e902b93354f8e8a37b0462ad0/index.html#L435-L530"
+  },
+  "estate": {
+    "total": 37929011953,
+    "sectors": 67,
+    "bootstrap": [
+      {
+        "path": "universe.json",
+        "bytes": 2515,
+        "git_blob": "503ceaf6d133cc294b7e2ccdfe03bbf9a26b0af3",
+        "sha256": "4c805a2e60ac62fba9917ac939d1b90bb7cc5a7ff985a6c9b0e8f0a6adebac75",
+        "delivered_bytes": 2515
+      },
+      {
+        "path": "belt.tsv",
+        "bytes": 3155,
+        "git_blob": "728be610b840d7b3728b3b2a6821d41c42c1bf7c",
+        "sha256": "a3213ace1aa072decedd6c1271ebefc00d1a830df5efd43c8be9aa9809f1def7",
+        "delivered_bytes": 3155
+      }
+    ],
+    "cold_boundary": {
+      "ordinal": 17901,
+      "target": {
+        "k": 17901,
+        "path": [
+          "cosmic",
+          "a1e5abcf3f62"
+        ],
+        "offset": 0,
+        "x": 0.07600104087752961,
+        "y": 0.0000177621689709582,
+        "fetches": 1,
+        "shape": "disc",
+        "expectsChild": false,
+        "center": [
+          0.07600102632665003,
+          0.00001776752281221797
+        ],
+        "rho": 0.0000029327828926120676,
+        "zoom": 372713.8702542717
+      },
+      "new_reads": [
+        {
+          "path": "commits/00.tsv",
+          "bytes": 104,
+          "git_blob": "5e596b5c61f45f6372265a3a8fed9d011ab0e6e1",
+          "sha256": "199e71199eec285b072eb7909a44ecf9f896379d5cd2e21e35797f0c011cbf7b",
+          "delivered_bytes": 104
+        }
+      ]
+    },
+    "already_resident": {
+      "ordinal": 35790,
+      "target": {
+        "k": 35790,
+        "path": [
+          "cosmic",
+          "a1e5abcf3f62"
+        ],
+        "offset": 17889,
+        "x": 0.07600383695066157,
+        "y": 0.000016930045786118917,
+        "fetches": 0,
+        "shape": "disc",
+        "expectsChild": false,
+        "center": [
+          0.07600102632665003,
+          0.00001776752281221797
+        ],
+        "rho": 0.0000029327828926120676,
+        "zoom": 372713.8702542717
+      },
+      "new_reads": []
+    },
+    "high_ordinal": {
+      "ordinal": 37928950559,
+      "target": {
+        "k": 37928950559,
+        "path": [
+          "globalgrid2050",
+          "880110b1d4be"
+        ],
+        "offset": 1,
+        "x": 0.815703660497618,
+        "y": 0.3482096668556099,
+        "fetches": 1,
+        "shape": "disc",
+        "expectsChild": false,
+        "center": [
+          0.8157036353820545,
+          0.34820965288307604
+        ],
+        "rho": 3.318680931642365e-8,
+        "zoom": 15066226.922651391
+      },
+      "new_reads": [
+        {
+          "path": "commits/63.tsv",
+          "bytes": 182640,
+          "git_blob": "01efc5e52edf9957b6f9da20f263fd2cf6097e97",
+          "sha256": "dc8c8c5bec26da86e5b9f664baa9d477faf29ccc5aa78c6ba83d43eab3dd8b69",
+          "delivered_bytes": 182640
+        }
+      ]
+    },
+    "outside": [
+      {
+        "ordinal": -1,
+        "target": null,
+        "new_reads": []
+      },
+      {
+        "ordinal": 37929011953,
+        "target": null,
+        "new_reads": []
+      }
+    ]
+  },
+  "wafer": {
+    "total": 67518045832,
+    "bootstrap": [
+      {
+        "path": "wafer.json",
+        "bytes": 2033,
+        "git_blob": "0553c9fb3fbccb3039f07491ef89e21d2a240e82",
+        "sha256": "3487c8d6ee2526a29581338652d13f9d949e23b3ec0a152754fad0c80565ea3e",
+        "delivered_bytes": 2033
+      },
+      {
+        "path": "wafer/dies.tsv",
+        "bytes": 5699,
+        "git_blob": "9cd7443894bc72360de3135ec111d183f689f294",
+        "sha256": "7bb438e6ce04b16a06fa92a7cf40cbd7b0a316dd9235d20b70442a93df4cb5ac",
+        "delivered_bytes": 5699
+      }
+    ],
+    "boundary": {
+      "ordinal": 858000000,
+      "target": {
+        "k": 858000000,
+        "path": [
+          "die +1+0"
+        ],
+        "offset": 0,
+        "x": 0.1667683550989876,
+        "y": -0.10956889521796256,
+        "fetches": 0,
+        "shape": "rect",
+        "expectsChild": false,
+        "center": [
+          0.17386666666666664,
+          0
+        ],
+        "rho": 0.11017357665584741,
+        "hw": 0.08666666666666667,
+        "hh": 0.11,
+        "zoom": 2172.7836991940476
+      },
+      "new_reads": []
+    }
+  },
+  "malformed_child": {
+    "injected_change": "Subtract one counted unit in the selected sector.",
+    "detected": "children sum to 35,790, parent holds 35,791",
+    "returned": {
+      "k": 17901,
+      "path": [
+        "cosmic"
+      ],
+      "offset": 17901,
+      "x": 0.07599857403454904,
+      "y": 0.000010885582346077312,
+      "fetches": 1,
+      "childError": "children sum to 35,790, parent holds 35,791",
+      "shape": "disc",
+      "expectsChild": true,
+      "center": [
+        0.0760204214511597,
+        0
+      ],
+      "rho": 0.00003451393402557881,
+      "zoom": 44796.36254236808
+    },
+    "violates_exact_leaf_contract": true,
+    "instrument_wrapper_refused": true,
+    "interpretation": "The UI still receives a parent-level target. Exact callers need to reject this incomplete refinement explicitly."
+  },
+  "limitations": [
+    "Fetch was substituted with local reads of pinned Git blobs. Read counts and bytes describe those artifacts, without a network latency claim.",
+    "Rendering and inverse pixel addressing were outside this probe.",
+    "Resolved estate leaf is an ordinal within a commit range. The cartridge does not map it to original file path and line bytes.",
+    "Estates and wafer counts are prior cartridge measures, without a new historical sweep or a physical wafer measurement."
+  ],
+  "runtime_ai_calls": 0,
+  "gpu_used": false,
+  "energy_measured": false
+}

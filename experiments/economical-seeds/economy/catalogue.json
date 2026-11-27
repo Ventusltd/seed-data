@@ -1,0 +1,1469 @@
+[
+  {
+    "components": [
+      "select",
+      "vicinity",
+      "conditions",
+      "planned"
+    ],
+    "digest": "3f98ff8b201514629b883e1cf465b82721131441acb426488800a27cbc4f4d27",
+    "id": "around",
+    "limitation": "Candidate joins selection, vicinity and response. The adapter must keep spatial proximity, declared identity and network adjacency distinct.",
+    "locator": "capabilities.json",
+    "observable": "Start from a selected object, inspect nearby items, follow declared connections and compare the model outcome under a stated change.",
+    "source": [],
+    "status": "speculative",
+    "terms": "Candidate joins selection, vicinity and response. The adapter must keep spatial proximity, declared identity and network adjacency distinct.",
+    "title": "Ask what would change around this selected object"
+  },
+  {
+    "assembly": "e32500fc4f37f2a74c38113cee80ae7e061332197cf40ddb1792d5d89fc19265",
+    "components": [],
+    "digest": "2acafb5e0cf3f6a8f5e2758eec06a49024b1395fb4f10ff3408146defc02c951",
+    "id": "assembly-deeplink",
+    "input": "Encoded selection, source and identity fields",
+    "limitation": "Offline Node, one runtime module. Full cross-application handoff was outside this replay.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Validated normalized arrival record or refusal",
+    "proof_tablet": 2700,
+    "status": "demonstrated",
+    "tablets": [
+      2672
+    ],
+    "terms": "Encoded selection, source and identity fields",
+    "title": "Carry selected state from one instrument to another"
+  },
+  {
+    "assembly": "eaeb033bdbe2ba198a54a53694d74e9a6b3fa485efd54f8250e5a9e74f516f48",
+    "components": [],
+    "digest": "eb7f43bf5820d1110d45b117c1a7c53a8f7a095582127890fc0c249b86946371",
+    "id": "assembly-drawing",
+    "input": "Diameter, grouping, spacing and geometry assumptions",
+    "limitation": "Local Chrome, six code tablets and a pinned stylesheet. Adjacent page links and export were outside the replay.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Updated width and cross-section canvas",
+    "proof_tablet": null,
+    "status": "demonstrated",
+    "tablets": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "terms": "Diameter, grouping, spacing and geometry assumptions",
+    "title": "Turn numerical layout inputs into a dimensioned drawing"
+  },
+  {
+    "assembly": "327ceb746e5fe16cd2e0d68dce399e734290e62581ac0517fce719f4417afbba",
+    "components": [],
+    "digest": "2b3f98bcb097b383d058f54c5476e5814492cb2a730e939fea193cf8b011c927",
+    "id": "assembly-drop",
+    "input": "Current, route length, conductor parameters and assumptions",
+    "limitation": "Offline Node, one runtime module. Supplied parameters and bounded analytic cases.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Calculated voltage drop and losses with their basis",
+    "proof_tablet": 2714,
+    "status": "demonstrated",
+    "tablets": [
+      2692
+    ],
+    "terms": "Current, route length, conductor parameters and assumptions",
+    "title": "Calculate drop and loss from stated conditions"
+  },
+  {
+    "assembly": "36989b45ed50177a732609eab1f82d000f0d95ac17089e9d9b2167fd98fa849b",
+    "components": [],
+    "digest": "02c89f2deaa25acbdbe1c90aa78659d4b67f4eb9407abe5fe79ef9e712429ed8",
+    "id": "assembly-freeze",
+    "input": "Pinned manifests, runtime captures and external review records",
+    "limitation": "Offline Node, one runtime module and synthetic evidence fixtures. No live production release was assessed.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Limited acceptance or explicit veto with reasons",
+    "proof_tablet": 2520,
+    "status": "demonstrated",
+    "tablets": [
+      2519
+    ],
+    "terms": "Pinned manifests, runtime captures and external review records",
+    "title": "Decide whether evidence supports freezing a release"
+  },
+  {
+    "assembly": "c6edf171f21a0098367fea1922f98f6c051c0b71a3d09fb802c1f4d8e842c651",
+    "components": [],
+    "digest": "cdad77f43b2492d83f0e4b9490cdc6475be4b58e5a1fd3e889cddf97a8eb3f47",
+    "id": "assembly-market",
+    "input": "Caller-supplied prices, capacity, flows and loss assumptions",
+    "limitation": "Offline Node, one runtime module. Fixture arithmetic and invalid-input checks.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Indicative price-direction and gross scenario calculations",
+    "proof_tablet": 2706,
+    "status": "demonstrated",
+    "tablets": [
+      2684
+    ],
+    "terms": "Caller-supplied prices, capacity, flows and loss assumptions",
+    "title": "Separate observable exchange data from an economic scenario"
+  },
+  {
+    "assembly": "84b9c1a813de110cf786db6ec1eeafaebdf2223b7ff133547321efa5abd0eace",
+    "components": [],
+    "digest": "a1c9ab18a336c4cec6574e937a5db28aec026b911262a430df8307326bcffb91",
+    "id": "assembly-nearby",
+    "input": "Origin coordinates and point records",
+    "limitation": "Offline Node, three runtime modules. Fixture inputs.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Distance, bearing and ranked candidates",
+    "proof_tablet": 2713,
+    "status": "demonstrated",
+    "tablets": [
+      2681,
+      2690,
+      2691
+    ],
+    "terms": "Origin coordinates and point records",
+    "title": "Rank candidates near a location"
+  },
+  {
+    "assembly": "2962671023d1b243f5635e5cd67186d3b75dd2e290eddcae111e1f148d1ffb4d",
+    "components": [],
+    "digest": "b1b5f0501781a87d2aa9f86dce25f9fbcba4b40e5677093f1e394fe17a6e8b14",
+    "id": "assembly-network",
+    "input": "Published-shape sites, nodes and circuits",
+    "limitation": "Offline Node, one runtime module and a fixture. Duplicated records were folded without merging distinct connections.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Network lookup and deduplicated physical units",
+    "proof_tablet": 2707,
+    "status": "demonstrated",
+    "tablets": [
+      2685
+    ],
+    "terms": "Published-shape sites, nodes and circuits",
+    "title": "Reconcile duplicate observations into physical connections"
+  },
+  {
+    "assembly": "0c47921b02bcc7d2ce681eca4c5d5f9093b99c0d9d9f6ad4848025fccd4fef75",
+    "components": [],
+    "digest": "ed3d04259d3cd9ac4df3f345319fa1d0754f9e3c37697b44495c3cce115245d6",
+    "id": "assembly-ratings",
+    "input": "Network records and published seasonal ratings",
+    "limitation": "Offline Node, topology and rating modules. Fixture inputs.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Per-circuit ranges, missing values and flagged placeholders",
+    "proof_tablet": 2710,
+    "status": "demonstrated",
+    "tablets": [
+      2685,
+      2688
+    ],
+    "terms": "Network records and published seasonal ratings",
+    "title": "Summarise ranges without confusing them with totals"
+  },
+  {
+    "assembly": "cb3502dad5f884bd0ff009cae7e331586428a80891fda39b8cd91ee0484e1a68",
+    "components": [],
+    "digest": "9c66024e051f0c062ba4d05239513918e71c187694cd85573eee46bc7d87d4f6",
+    "id": "assembly-route",
+    "input": "Straight-line distance, declared crossings and corridor factor",
+    "limitation": "Offline Node, two runtime modules and a pinned package manifest. The caller supplies crossings.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Method schedule, bore lengths, estimate or refusal",
+    "proof_tablet": 2712,
+    "status": "demonstrated",
+    "tablets": [
+      2675,
+      2689
+    ],
+    "terms": "Straight-line distance, declared crossings and corridor factor",
+    "title": "Recognise when a route estimate stops applying"
+  },
+  {
+    "assembly": "d8ec38eb2936a72e1e68003e68af0dadd6d592cce13f2e4751a043655faf56f4",
+    "components": [],
+    "digest": "5f244861a6c0176eea13f5d2c0317784fea73cb6518e5fefa6f92d19665d6649",
+    "id": "assembly-topology",
+    "input": "Module and equipment ratings, string quantities, inverter mode",
+    "limitation": "Local Chrome, two code tablets and three pinned stylesheets. The test changes quantities and switches inverter mode. This is a screening view.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Dimensioned SVG chain, summary figures and warnings",
+    "proof_tablet": null,
+    "status": "demonstrated",
+    "tablets": [
+      767,
+      795
+    ],
+    "terms": "Module and equipment ratings, string quantities, inverter mode",
+    "title": "Turn component quantities into a live topology diagram"
+  },
+  {
+    "assembly": "8833cf9f2a23e6d9730124c0b50484a82c1366eb20953f3a5d2a493fbcd63771",
+    "components": [],
+    "digest": "03464e5083b60791b6f9fd07c51f9730c5c532d871ec1dae6c9221a710582fee",
+    "id": "assembly-trace",
+    "input": "A network product and selected node or site",
+    "limitation": "Offline Node, topology and traversal modules. This verifies the Ventus Grid Engine fixture contract separately from the earlier GridAtlas parity failure.",
+    "locator": "assemblies/replay-final.json",
+    "observable": "Reachable paths and explicit limitations",
+    "proof_tablet": 2702,
+    "status": "demonstrated",
+    "tablets": [
+      2677,
+      2685
+    ],
+    "terms": "A network product and selected node or site",
+    "title": "Trace reachability and preserve connection constraints"
+  },
+  {
+    "components": [
+      "release",
+      "survey"
+    ],
+    "digest": "a99da028c6ab1f569896c2cb989d8312fb29df0cab52bd65efec1dde3a47ef6c",
+    "id": "audit",
+    "limitation": "Second-level candidate composition. Its release-comparison component is itself speculative.",
+    "locator": "capabilities.json",
+    "observable": "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+    "source": [],
+    "status": "speculative",
+    "terms": "Second-level candidate composition. Its release-comparison component is itself speculative.",
+    "title": "Explain a changed result with evidence from several sources"
+  },
+  {
+    "components": [
+      "capture-evidence",
+      "replay"
+    ],
+    "digest": "cc611a4b79dd7f6fb3d52d411a2610b0f120606a238c057c09b1eb57ced6615a",
+    "id": "audit-captured-source",
+    "locator": "economy/b_seed.json",
+    "observable": "A selected source resource inside a browser export is matched against the historical program stored as permanent STARS line identities and resolved to exact dated repository placements.",
+    "source": {
+      "assumptions": [
+        "The byte index was already generated and is trusted as an input. Each selected payload is digest-verified on invocation.",
+        "The relevant source must have the exact same bytes in the pinned SQLite snapshot. A missing match preserves the selected content hash without making a source attribution.",
+        "Occurrences are historical observations in the pinned database, with the recorded dates if present. They do not prove runtime use or repo ownership."
+      ],
+      "bounds": [
+        "Local software-source provenance transfer tested on two exact components captured by GridAtlas.",
+        "Other capture formats and historical databases need independently validated adapters.",
+        "No observed operational inference or GPU use. Energy and initial development-effort savings are unmeasured."
+      ],
+      "dependencies": [
+        {
+          "entry": "teleprint_index.retrieve",
+          "evidence": "evidence/teleprint/instrument.json",
+          "id": "capture-evidence",
+          "responsibility": "read only the requested verified byte range",
+          "source_sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd"
+        },
+        {
+          "entry": "history.git_blob and magnets.line_ids",
+          "evidence": "evidence/history.json",
+          "id": "replay",
+          "line_identity_sha256": "480f2d436791ef79ab1a5e0d594883d56395b7f14b4524b807853e536e06304d",
+          "responsibility": "derive Git identity and reconstruct exact source from line IDs",
+          "source_sha256": "fea05ed547883a47e70f13b1cfede3f57dfd9fed90a4685639f342165dee0960"
+        }
+      ],
+      "evidence": {
+        "negative_controls": [
+          "missing URL",
+          "captured payload has no STARS tablet",
+          "ambiguous indexed URL",
+          "selected content differs from pinned index",
+          "index Git identity differs from digest-verified payload"
+        ],
+        "path": "economy/b_results.json",
+        "sha256": "78debbf8da43a22e639e56745a2368c72029c9746219af15a134310479c526d7",
+        "snapshot_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+        "tablets": [
+          6504,
+          1648
+        ]
+      },
+      "evidence_state": "demonstrated",
+      "executable": {
+        "example_resource": "https://ventusltd.github.io/gridatlas/atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+        "script": "experiment_b.py",
+        "sha256": "8fdb50115ec1e4d682d3ea3d334b3fe9a4fc742158e277e290ae51481c02d3ce"
+      },
+      "id": "instrument:4a3d2198c621ad455e1668c4c825873c08a6d0cccf065faa6ff26a977b5c640f",
+      "inputs": [
+        {
+          "name": "resource",
+          "type": "exact captured resource URL"
+        },
+        {
+          "name": "capture",
+          "type": "GridAtlas teleprint with length framing and indexed section digests"
+        },
+        {
+          "name": "index",
+          "type": "existing teleprint index pinned to the capture and Modular Star snapshot"
+        },
+        {
+          "name": "database",
+          "type": "read-only Modular Star snapshot with stable tablet and occurrence IDs"
+        }
+      ],
+      "local_id": "audit-captured-source",
+      "outcome": "A selected source resource inside a browser export is matched against the historical program stored as permanent STARS line identities and resolved to exact dated repository placements.",
+      "outputs": [
+        "recorded URL",
+        "capture SHA-256 of the retrieved section",
+        "Git blob identity",
+        "permanent tablet",
+        "observed repositories, paths, commit SHAs and available commit dates",
+        "explicit refusal or unmatched state"
+      ],
+      "schema": "seed.instrument.v1",
+      "title": "Verify a captured component against exact historical source"
+    },
+    "status": "demonstrated_composed_software_provenance",
+    "terms": "audit authenticate captured component exact historical source provenance replay repository commit Git blob line identity",
+    "title": "Verify a captured component against exact historical source"
+  },
+  {
+    "components": [],
+    "digest": "4da7ceaaa5225a545049f17ebf09076a5e62056506de74b3265a1a571364bf1e",
+    "id": "break",
+    "limitation": "Historical Star-maker MSI browser receipts, including a red composition that exposed a missing geodesy dependency.",
+    "locator": "evidence/star-01da3666a923.json",
+    "observable": "Drive variant combinations and attribute failures to the parts affected. Retain the failed combination and its evidence.",
+    "source": [],
+    "status": "demonstrated",
+    "terms": "Historical Star-maker MSI browser receipts, including a red composition that exposed a missing geodesy dependency.",
+    "title": "Find what breaks when a part is removed or exchanged"
+  },
+  {
+    "components": [
+      "replay"
+    ],
+    "digest": "a7d586800a45225c79aa45fb2a9a71b224ac8aaf31f1576722b80f0bb568e8a0",
+    "id": "bundle",
+    "limitation": "Six code tablets travelled together in four repositories. A seventh source artifact, the pinned stylesheet, came from local Git. Other cross-section layouts are potential adaptations.",
+    "locator": "evidence/bundle-browser.json",
+    "observable": "Recover a standalone instrument that turns numeric inputs into a dimensioned drawing. In local Chrome, changing the diameter from 45 mm to 90 mm increased the displayed formation width from 330 mm to 510 mm and changed the drawing.",
+    "source": [],
+    "status": "demonstrated",
+    "terms": "Six code tablets travelled together in four repositories. A seventh source artifact, the pinned stylesheet, came from local Git. Other cross-section layouts are potential adaptations.",
+    "title": "Recover an entire instrument that travelled between projects"
+  },
+  {
+    "components": [],
+    "digest": "31a984f028c99f767312b691c8642604635c35ab3f5e4df2de9a61329af91cca",
+    "id": "capture-evidence",
+    "locator": "evidence/teleprint/instrument.json",
+    "observable": "Byte-range retrieval recovered the same 3596 rail point features from both captures and matched their section digests.",
+    "source": {
+      "components": [
+        {
+          "element_placements": [
+            {
+              "element": 62134,
+              "family": 62134,
+              "first": 7734,
+              "last": 7874,
+              "name": "collectSourceCode"
+            },
+            {
+              "element": 61110,
+              "family": 61110,
+              "first": 7931,
+              "last": 8010,
+              "name": "showTeleprintPanel"
+            },
+            {
+              "element": 59004,
+              "family": 59004,
+              "first": 8016,
+              "last": 8018,
+              "name": "prepareSourceCode"
+            },
+            {
+              "element": 62143,
+              "family": 62143,
+              "first": 8024,
+              "last": 8088,
+              "name": "deliverSourceCode"
+            }
+          ],
+          "source": [
+            [
+              "Ventusltd/gridatlas",
+              "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+              "atlas/cartridges/202609062343-substation-intelligence-v9-63.js"
+            ]
+          ],
+          "tablet": 1648,
+          "title": "Capture application state and readable resources"
+        },
+        {
+          "analyser": "teleprint_index.py",
+          "sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd",
+          "title": "Retrieve only the matching evidence from a capture"
+        }
+      ],
+      "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+      "evidence": "evidence/teleprint/selective-retrieval.json",
+      "id": "instrument:3726c99a3ee3a695be7e4ac9cc7fb3cbe8151a6f28d1e337324dbbd33f2aa43b",
+      "inputs": [
+        "GridAtlas teleprint",
+        "selected resource URL",
+        "read-only Modular Star snapshot"
+      ],
+      "limitations": [
+        "The exports are existing browser artifacts. Their generation was not replayed here.",
+        "A listed resource body can be re-fetched by the printer. Network timing entries do not attest the original response bytes.",
+        "The rail payload contains points. Multi-scale rendering or quality of navigation was not tested.",
+        "Transfer to other export formats remains a hypothesis."
+      ],
+      "observation": "Byte-range retrieval recovered the same 3596 rail point features from both captures and matched their section digests.",
+      "outputs": [
+        "verified section bytes",
+        "omissions list",
+        "STARS identities when exact bytes match"
+      ],
+      "status": "demonstrated_on_two_local_captures",
+      "title": "Retrieve the evidence behind a captured application view"
+    },
+    "status": "demonstrated_on_two_local_captures",
+    "terms": "teleprint source printer retrieve railway section export byte range exact digest",
+    "title": "Retrieve the evidence behind a captured application view"
+  },
+  {
+    "components": [
+      "replay"
+    ],
+    "digest": "d70aea1cf58e16aee0abfcb59808a45ca3cb6a34960f4a6e1e0369ce72feea30",
+    "id": "compare",
+    "limitation": "Experimental SQLite analysis. Occurrence time orders observed material and does not establish Git ancestry.",
+    "locator": "evidence/history.json",
+    "observable": "Compare membership of numbered lines between observed versions and find byte-identical copies across repositories.",
+    "source": [],
+    "status": "demonstrated",
+    "terms": "Experimental SQLite analysis. Occurrence time orders observed material and does not establish Git ancestry.",
+    "title": "Identify changed material and shared copies across histories"
+  },
+  {
+    "components": [],
+    "digest": "da706056b48d2a4ae0d4a79f0e658737b3388437c2a9535e575bcf2ab7b6dbf2",
+    "id": "conditions",
+    "limitation": "Linear DC transfer response on analytic cases and published 400 kV data. Transfer to other resource networks is inferred.",
+    "locator": "evidence/202609020015-injection-response.proof.log",
+    "observable": "Give a connected model two transfer endpoints and an amount. See effects on intermediate links, including links that touch neither endpoint, with a conservation check and explicit refusals.",
+    "source": [
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8785,
+            8785,
+            54,
+            384
+          ],
+          [
+            "voltageOf",
+            8772,
+            8772,
+            78,
+            82
+          ],
+          [
+            "ratingsOf",
+            8773,
+            8773,
+            86,
+            94
+          ],
+          [
+            "physicalUnits",
+            8774,
+            8774,
+            125,
+            143
+          ],
+          [
+            "parametersOf",
+            8775,
+            8775,
+            145,
+            152
+          ],
+          [
+            "index",
+            8784,
+            8784,
+            158,
+            375
+          ],
+          [
+            "land",
+            8776,
+            8776,
+            177,
+            181
+          ],
+          [
+            "siteOf",
+            8777,
+            8777,
+            191,
+            194
+          ],
+          [
+            "graph",
+            8780,
+            8780,
+            205,
+            229
+          ],
+          [
+            "nodeSiteCode",
+            8778,
+            8778,
+            210,
+            213
+          ],
+          [
+            "nodesOfSite",
+            8779,
+            8779,
+            217,
+            224
+          ],
+          [
+            "resolve",
+            8781,
+            8781,
+            231,
+            235
+          ],
+          [
+            "at",
+            8783,
+            8783,
+            244,
+            361
+          ],
+          [
+            "(anonymous)",
+            8782,
+            8782,
+            320,
+            324
+          ]
+        ],
+        "git_blob": "5a5b92418ad6bf29c2345d00d97fa0ec1a1120db",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012245-network-topology.js"
+        ],
+        "tablet": 1677
+      },
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8807,
+            8807,
+            120,
+            568
+          ],
+          [
+            "makeUnionFind",
+            8800,
+            8800,
+            157,
+            181
+          ],
+          [
+            "find",
+            8798,
+            8798,
+            159,
+            170
+          ],
+          [
+            "union",
+            8799,
+            8799,
+            173,
+            179
+          ],
+          [
+            "assemble",
+            8801,
+            8801,
+            186,
+            283
+          ],
+          [
+            "multiply",
+            8802,
+            8802,
+            286,
+            301
+          ],
+          [
+            "solve",
+            8803,
+            8803,
+            303,
+            331
+          ],
+          [
+            "sinkFor",
+            8804,
+            8804,
+            346,
+            362
+          ],
+          [
+            "respond",
+            8805,
+            8805,
+            371,
+            534
+          ],
+          [
+            "modelFor",
+            8806,
+            8806,
+            539,
+            553
+          ]
+        ],
+        "git_blob": "3ec2fc7f0b8f30aed157de80e03ebab784c06f28",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609020015-injection-response.js"
+        ],
+        "tablet": 1683
+      }
+    ],
+    "status": "demonstrated",
+    "terms": "Linear DC transfer response on analytic cases and published 400 kV data. Transfer to other resource networks is inferred.",
+    "title": "See where a proposed change propagates"
+  },
+  {
+    "code_sha256": "3c52dfbb866b683e933eb9a3485c5af695e51ba8a77a6371ff4ccb342418c0fd",
+    "components": [],
+    "digest": "fff96584b14873c4501a783c3df9da84aa10090e057c882594eecae05e46bfcc",
+    "id": "cosmic-ordinal-address",
+    "input": "Pinned cartridge manifest, range records and ordinal",
+    "invocation": "node rare_cosmic.mjs 17901 universe.json",
+    "limitation": "Pinned VM fixtures. Browser rendering, inverse selection and live network costs have separate evidence requirements. The original code returned a parent after a malformed sector; the wrapper refuses it.",
+    "locator": "economy/rare-cosmic.json",
+    "observable": "Resolve an ordinal to a genuine leaf and coordinates using additive ranges and at most its selected sector in the tested estate layout.",
+    "output": "Exact leaf path and coordinates, or a refusal for an incomplete target",
+    "source": {
+      "git_blob": "41a9007eb8480538552240829c5cf7a137e0445c",
+      "path": "index.html",
+      "repository": "Ventusltd/cosmic",
+      "revision": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "sha256": "e55b588267b87df4411481c7677e43419439d1813385a3308c6e226f19fc75bd",
+      "source_link": "https://github.com/Ventusltd/cosmic/blob/dbe20b06c1ac107e902b93354f8e8a37b0462ad0/index.html#L435-L530",
+      "stars_elements": {
+        "collapseTo": 134906,
+        "ensureChildren": 134863,
+        "findByOrdinal": 134865,
+        "leafPosition": 134905
+      },
+      "stars_tablet": 6187
+    },
+    "status": "demonstrated_bounded_ordinal_addressing",
+    "terms": "cosmic multiscale hierarchy tree sparse memory lazy loading address wafer leaf prefix range indexed navigation",
+    "title": "Locate an exact ordinal in a huge hierarchy without opening every sector"
+  },
+  {
+    "components": [],
+    "digest": "279e3658b3092565d216074efa1486d189032fadf6c363503b3cc152bdb737e2",
+    "id": "planned",
+    "limitation": "GridAtlas planned-change composition. Report planned records for asset registries or service networks.",
+    "locator": "evidence/202609012345-planned-change.proof.log",
+    "observable": "Ask what planned work could affect the connections around a selected asset while preserving status, dates, evidence and the published baseline.",
+    "source": [
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8785,
+            8785,
+            54,
+            384
+          ],
+          [
+            "voltageOf",
+            8772,
+            8772,
+            78,
+            82
+          ],
+          [
+            "ratingsOf",
+            8773,
+            8773,
+            86,
+            94
+          ],
+          [
+            "physicalUnits",
+            8774,
+            8774,
+            125,
+            143
+          ],
+          [
+            "parametersOf",
+            8775,
+            8775,
+            145,
+            152
+          ],
+          [
+            "index",
+            8784,
+            8784,
+            158,
+            375
+          ],
+          [
+            "land",
+            8776,
+            8776,
+            177,
+            181
+          ],
+          [
+            "siteOf",
+            8777,
+            8777,
+            191,
+            194
+          ],
+          [
+            "graph",
+            8780,
+            8780,
+            205,
+            229
+          ],
+          [
+            "nodeSiteCode",
+            8778,
+            8778,
+            210,
+            213
+          ],
+          [
+            "nodesOfSite",
+            8779,
+            8779,
+            217,
+            224
+          ],
+          [
+            "resolve",
+            8781,
+            8781,
+            231,
+            235
+          ],
+          [
+            "at",
+            8783,
+            8783,
+            244,
+            361
+          ],
+          [
+            "(anonymous)",
+            8782,
+            8782,
+            320,
+            324
+          ]
+        ],
+        "git_blob": "5a5b92418ad6bf29c2345d00d97fa0ec1a1120db",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012245-network-topology.js"
+        ],
+        "tablet": 1677
+      },
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8793,
+            8793,
+            46,
+            365
+          ],
+          [
+            "crossing",
+            8786,
+            8786,
+            74,
+            83
+          ],
+          [
+            "describe",
+            8787,
+            8787,
+            85,
+            111
+          ],
+          [
+            "legality",
+            8788,
+            8788,
+            122,
+            131
+          ],
+          [
+            "startNodes",
+            8789,
+            8789,
+            133,
+            137
+          ],
+          [
+            "between",
+            8790,
+            8790,
+            153,
+            271
+          ],
+          [
+            "within",
+            8792,
+            8792,
+            281,
+            353
+          ],
+          [
+            "(anonymous)",
+            8791,
+            8791,
+            344,
+            347
+          ]
+        ],
+        "git_blob": "fa28aad7c034e26e7bc3a23350c158fd31d7df41",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012245-electrical-distance.js"
+        ],
+        "tablet": 1676
+      },
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8816,
+            8816,
+            60,
+            323
+          ],
+          [
+            "statusRank",
+            8808,
+            8808,
+            104,
+            107
+          ],
+          [
+            "yearRank",
+            8809,
+            8809,
+            111,
+            114
+          ],
+          [
+            "publishedToday",
+            8810,
+            8810,
+            121,
+            129
+          ],
+          [
+            "index",
+            8815,
+            8815,
+            135,
+            310
+          ],
+          [
+            "describe",
+            8811,
+            8811,
+            173,
+            212
+          ],
+          [
+            "at",
+            8814,
+            8814,
+            223,
+            301
+          ],
+          [
+            "(anonymous)",
+            8813,
+            8813,
+            255,
+            270
+          ],
+          [
+            "(anonymous)",
+            8812,
+            8812,
+            258,
+            263
+          ]
+        ],
+        "git_blob": "ad3d325585d3654b689471285549e6a7cf633f0e",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012345-planned-change.js"
+        ],
+        "tablet": 1681
+      }
+    ],
+    "status": "demonstrated",
+    "terms": "GridAtlas planned-change composition. Report planned records for asset registries or service networks.",
+    "title": "Keep proposed changes separate from observed facts"
+  },
+  {
+    "components": [
+      "replay",
+      "compare",
+      "break"
+    ],
+    "digest": "2a7c4e631ab0a3e7301f461102a6f0fc32ef3d89477048a22124c64acf247a3b",
+    "id": "release",
+    "limitation": "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+    "locator": "capabilities.json",
+    "observable": "Recover two pinned versions, rerun the same observable test and examine the changed source and dependencies when the outcome differs.",
+    "source": [],
+    "status": "speculative",
+    "terms": "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+    "title": "Locate the change that altered an observable outcome"
+  },
+  {
+    "components": [],
+    "digest": "2561df4438106950ea004a5859aec959f19ca86cc521fa13d9b92f809bc84959",
+    "id": "replay",
+    "limitation": "Modular Star SQLite tablet, line and occurrence tables",
+    "locator": "evidence/history.json",
+    "observable": "Take a file identity and rebuild its exact bytes from numbered lines. Verify the output against the original Git blob.",
+    "source": [],
+    "status": "demonstrated",
+    "terms": "Modular Star SQLite tablet, line and occurrence tables",
+    "title": "Recover a recorded version exactly"
+  },
+  {
+    "components": [],
+    "digest": "fecd36290040dd8943fa515b3b319d4bd4826b6cea80d5bb290dffab2b21a6da",
+    "id": "scale",
+    "limitation": "Recorded GridAtlas composition 202609241251. Transfer to other layered collections is inferred.",
+    "locator": "sources/gridatlas/tools/proofs/receipts/202609241251-local-browser.json",
+    "observable": "Open a location, display selected layers and click visible features to inspect them. A prior Chrome receipt tests one eligible feature per layer.",
+    "source": [],
+    "status": "demonstrated",
+    "terms": "Recorded GridAtlas composition 202609241251. Transfer to other layered collections is inferred.",
+    "title": "Browse a large collection through independently inspectable layers"
+  },
+  {
+    "components": [],
+    "digest": "527cc1912592116a5ec414097d66206cccc6f76bf2da8669555f8df96150529b",
+    "id": "select",
+    "limitation": "GridAtlas map-click network proof exercises the lookup module. Transfer to selected objects in other registries is inferred.",
+    "locator": "evidence/202609012230-map-click-network.proof.log",
+    "observable": "Given stable identity and voltage, open declared network relationships for the selected map object. Refuse unsupported shapes instead of guessing.",
+    "source": [
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            68038,
+            68038,
+            9,
+            57
+          ],
+          [
+            "index",
+            68037,
+            68037,
+            16,
+            52
+          ],
+          [
+            "at",
+            68036,
+            68036,
+            22,
+            49
+          ]
+        ],
+        "git_blob": "59e8b97dc961e4c9875ef490cd391642a29a8e5f",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012230-map-click-network.js"
+        ],
+        "tablet": 1675
+      }
+    ],
+    "status": "demonstrated",
+    "terms": "GridAtlas map-click network proof exercises the lookup module. Transfer to selected objects in other registries is inferred.",
+    "title": "Turn a selection into a lookup of governing relationships"
+  },
+  {
+    "components": [],
+    "digest": "040bf4ef1331d1a4746d21dd55653b7b125c87d851b717bef2bca2719b3bc2b0",
+    "id": "selective-loading",
+    "locator": "evidence/selective-access/seed.json",
+    "observable": "Start with a usable view and reconstruct optional Parquet layers on demand.",
+    "source": {
+      "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+      "identities": {
+        "contract": {
+          "git_blob": "7920120d7fc849778f6a335e5e51bcc1088b5886",
+          "path": "ui/cartridges/202609241251-streaming-parquet-bridge-v9-5.mjs",
+          "placements": [],
+          "sha256": "c9f9d1367ae40368b8797ec32be94c61b9575a7253e835316d949144cfba57af",
+          "tablet": 6519
+        },
+        "historical_manifest": {
+          "git_blob": "04f71b9aea5d1615725847beb7ceaa29ceb3304c",
+          "path": "atlas/current.json",
+          "placements": [],
+          "sha256": "af5b1849f50e9cd2eb733550f33b36c0007bc1021344ba27ee71646b6c717ddf",
+          "tablet": null
+        },
+        "proof": {
+          "git_blob": "8e0c531d1ee48c290c7fcf8f6f64ac7a60c410a4",
+          "path": "tools/proofs/202609241251-streaming-parquet-bridge.proof.mjs",
+          "placements": [
+            [
+              "nativeFetch",
+              71471,
+              71471,
+              43,
+              51
+            ],
+            [
+              "AsyncDuckDB",
+              143987,
+              143987,
+              163,
+              185
+            ],
+            [
+              "connect",
+              143986,
+              143986,
+              165,
+              184
+            ],
+            [
+              "query",
+              143985,
+              143985,
+              167,
+              181
+            ],
+            [
+              "toArray",
+              143984,
+              143984,
+              170,
+              179
+            ],
+            [
+              "nativeFetch2",
+              71476,
+              71476,
+              187,
+              192
+            ]
+          ],
+          "sha256": "34eeb7dc4287189a5b0e91cd452b1050569f93e449c44496730a69e269ac5ade",
+          "tablet": 6512
+        },
+        "runtime": {
+          "git_blob": "62a6ade186de4ed6848d017b3b3b410b028efa87",
+          "path": "atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+          "placements": [
+            [
+              "(anonymous)",
+              143607,
+              143607,
+              1,
+              331
+            ],
+            [
+              "invariant",
+              8276,
+              1586,
+              68,
+              70
+            ],
+            [
+              "requestPath",
+              8331,
+              8331,
+              72,
+              79
+            ],
+            [
+              "mapReadyKey",
+              8332,
+              8332,
+              81,
+              86
+            ],
+            [
+              "legacyStem",
+              8333,
+              8333,
+              88,
+              94
+            ],
+            [
+              "sha256Hex",
+              8334,
+              8285,
+              96,
+              101
+            ],
+            [
+              "getManifest",
+              8336,
+              8336,
+              103,
+              117
+            ],
+            [
+              "(anonymous)",
+              8335,
+              8335,
+              104,
+              115
+            ],
+            [
+              "sharedDuckDBRuntime",
+              8339,
+              8290,
+              143,
+              171
+            ],
+            [
+              "(anonymous)",
+              8288,
+              8288,
+              147,
+              163
+            ],
+            [
+              "(anonymous)",
+              8289,
+              8289,
+              167,
+              169
+            ],
+            [
+              "getRuntime",
+              8341,
+              8341,
+              173,
+              182
+            ],
+            [
+              "(anonymous)",
+              8340,
+              8340,
+              174,
+              180
+            ],
+            [
+              "scheduleRuntimePrewarm",
+              8346,
+              8346,
+              184,
+              208
+            ],
+            [
+              "(anonymous)",
+              8345,
+              8345,
+              187,
+              207
+            ],
+            [
+              "start",
+              8344,
+              8344,
+              196,
+              204
+            ],
+            [
+              "(anonymous)",
+              8342,
+              8342,
+              198,
+              200
+            ],
+            [
+              "(anonymous)",
+              8343,
+              8343,
+              200,
+              203
+            ],
+            [
+              "resolvePartition",
+              143597,
+              143597,
+              212,
+              227
+            ],
+            [
+              "rowObject",
+              8299,
+              8299,
+              229,
+              231
+            ],
+            [
+              "queryOnDemand",
+              8351,
+              8351,
+              233,
+              275
+            ],
+            [
+              "(anonymous)",
+              8350,
+              8350,
+              235,
+              266
+            ],
+            [
+              "(anonymous)",
+              8349,
+              8349,
+              248,
+              256
+            ],
+            [
+              "gridAtlasMaplibreWorkerFetch",
+              8356,
+              8356,
+              277,
+              330
+            ],
+            [
+              "abort",
+              8352,
+              8352,
+              299,
+              302
+            ],
+            [
+              "start",
+              8355,
+              8355,
+              305,
+              319
+            ],
+            [
+              "(anonymous)",
+              8353,
+              8353,
+              307,
+              314
+            ],
+            [
+              "(anonymous)",
+              8354,
+              8354,
+              314,
+              318
+            ]
+          ],
+          "sha256": "60be8215ba873ac2886786bf6e3fd51e5764e7c5e26684fde71ebe9974a329a2",
+          "tablet": 6504
+        }
+      },
+      "inputs": [
+        "critical source request",
+        "optional layer request",
+        "partition manifest",
+        "request-compatible geometry"
+      ],
+      "outputs": [
+        "startup-compatible critical-source response",
+        "early response for optional layer",
+        "reconstructed GeoJSON body",
+        "AbortError on an already cancelled optional request"
+      ],
+      "replay": "replay.json",
+      "source_commit": "afffa9781f6130529ae93052604cd3d98d172a35",
+      "status": "demonstrated_bounded_bridge_behaviour",
+      "title": "Make a large held collection selectively accessible",
+      "transfer_hypothesis": "Serve a bounded answer first, fetch the matching evidence on demand, and retain a route to the exact source."
+    },
+    "status": "demonstrated_bounded_bridge_behaviour",
+    "terms": "streaming cache worker memory constrained browser viewport geography",
+    "title": "Make a large held collection selectively accessible"
+  },
+  {
+    "components": [],
+    "digest": "1e1c1bb4cc166f0918e05add14e507c281df4c945512284fbf9ef86eda3b4c0f",
+    "id": "survey",
+    "limitation": "GridAtlas source registry proof with mocked fetch behaviour. Candidate use in multi-source audits.",
+    "locator": "evidence/202609012217-source-registry.proof.log",
+    "observable": "Survey declared sources and return separate states for a failed fetch, missing material and published data that is withheld.",
+    "source": [
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8370,
+            8370,
+            43,
+            218
+          ],
+          [
+            "probe",
+            8362,
+            8362,
+            68,
+            74
+          ],
+          [
+            "probe",
+            8363,
+            8363,
+            85,
+            91
+          ],
+          [
+            "probe",
+            8364,
+            8364,
+            115,
+            123
+          ],
+          [
+            "detail",
+            8365,
+            8365,
+            124,
+            126
+          ],
+          [
+            "probe",
+            8366,
+            8366,
+            147,
+            155
+          ],
+          [
+            "survey",
+            8368,
+            8368,
+            168,
+            202
+          ],
+          [
+            "(anonymous)",
+            8367,
+            8367,
+            170,
+            181
+          ],
+          [
+            "ready",
+            8369,
+            8369,
+            205,
+            210
+          ]
+        ],
+        "git_blob": "80983106a40354341fb42808160d0eb97d4d9fca",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012217-source-registry.js"
+        ],
+        "tablet": 1674
+      }
+    ],
+    "status": "demonstrated",
+    "terms": "GridAtlas source registry proof with mocked fetch behaviour. Candidate use in multi-source audits.",
+    "title": "Tell the difference between missing and unavailable evidence"
+  },
+  {
+    "components": [],
+    "digest": "2ceb487bba2d3652a1b1677f843e54905d7cf4c8e062d540080a518963673406",
+    "id": "vicinity",
+    "limitation": "Grid scope fixture replay. Candidate use in inventory, ecology and service discovery.",
+    "locator": "evidence/202609012040-grid-scope.proof.log",
+    "observable": "Give a point, a radius and a filter. Return distance-ranked named neighbours, with separately counted unclassified or unnamed records.",
+    "source": [
+      {
+        "elements": [
+          [
+            "(anonymous)",
+            8361,
+            8361,
+            24,
+            165
+          ],
+          [
+            "classOf",
+            8358,
+            8358,
+            54,
+            60
+          ],
+          [
+            "scope",
+            8360,
+            8360,
+            67,
+            155
+          ],
+          [
+            "(anonymous)",
+            8359,
+            8359,
+            100,
+            127
+          ]
+        ],
+        "git_blob": "28610fb7069de35c6eeec5c35e02b9d5651826d7",
+        "source": [
+          "Ventusltd/gridatlas",
+          "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+          "atlas/modules/202609012040-grid-scope.js"
+        ],
+        "tablet": 1669
+      }
+    ],
+    "status": "demonstrated",
+    "terms": "Grid scope fixture replay. Candidate use in inventory, ecology and service discovery.",
+    "title": "Ask what is around a selected point"
+  }
+]

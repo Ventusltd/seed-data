@@ -1,0 +1,557 @@
+{
+  "snapshot_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "results": [
+    {
+      "key": "route",
+      "assembly": "cb3502dad5f884bd0ff009cae7e331586428a80891fda39b8cd91ee0484e1a68",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/route-obstacles.proof.mjs",
+        "paths": {
+          "engine/corridor-estimate.js": 2675,
+          "engine/route-obstacles.js": 2689,
+          "proofs/route-obstacles.proof.mjs": 2712
+        }
+      },
+      "artifacts": {
+        "engine/corridor-estimate.js": {
+          "tablet": 2675,
+          "git_blob": "6951c9652cdb7ab2a3b3e5c29450f0c97adc5395"
+        },
+        "engine/route-obstacles.js": {
+          "tablet": 2689,
+          "git_blob": "36ab4d0b96d35c92691a048705dde56a27679f38"
+        },
+        "proofs/route-obstacles.proof.mjs": {
+          "tablet": 2712,
+          "git_blob": "3919542c2aaab00433434b5520f5c985afd761a0"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\route.log",
+      "log_sha256": "6ca869ab9f6425e2e75fafe5518e110fd3c5897612e6b495dddb02f6c2aba8f1",
+      "acceptance_patterns": [
+        "route-obstacles proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "drop",
+      "assembly": "327ceb746e5fe16cd2e0d68dce399e734290e62581ac0517fce719f4417afbba",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/voltage-drop.proof.mjs",
+        "paths": {
+          "engine/voltage-drop.js": 2692,
+          "proofs/voltage-drop.proof.mjs": 2714
+        }
+      },
+      "artifacts": {
+        "engine/voltage-drop.js": {
+          "tablet": 2692,
+          "git_blob": "85f48ecf7effabb47973b0a056f90e82b8196ef2"
+        },
+        "proofs/voltage-drop.proof.mjs": {
+          "tablet": 2714,
+          "git_blob": "bf1e87a1befffcf15224ea51c5e4d996e719ccef"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\drop.log",
+      "log_sha256": "f42485a1f2636601d8b028a9bf83eba69f914e26b24b37670bac3f1516c41b6c",
+      "acceptance_patterns": [
+        "voltage-drop proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "ratings",
+      "assembly": "0c47921b02bcc7d2ce681eca4c5d5f9093b99c0d9d9f6ad4848025fccd4fef75",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/rating-envelope.proof.mjs",
+        "paths": {
+          "engine/network-topology.js": 2685,
+          "engine/rating-envelope.js": 2688,
+          "proofs/rating-envelope.proof.mjs": 2710
+        }
+      },
+      "artifacts": {
+        "engine/network-topology.js": {
+          "tablet": 2685,
+          "git_blob": "819b0b27c2cb890cb48cda96558cad14647082ab"
+        },
+        "engine/rating-envelope.js": {
+          "tablet": 2688,
+          "git_blob": "dfb9b0f466ee3e35a8e6ca192355cbde5dbcb73c"
+        },
+        "proofs/rating-envelope.proof.mjs": {
+          "tablet": 2710,
+          "git_blob": "1fb178492d6d3d114ffb8dde2b8b0fcb5c46162f"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\ratings.log",
+      "log_sha256": "c51e21efe218302799a0e32127908d8b438ef524cf13bbede9666dd8e42e4236",
+      "acceptance_patterns": [
+        "rating-envelope proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "nearby",
+      "assembly": "84b9c1a813de110cf786db6ec1eeafaebdf2223b7ff133547321efa5abd0eace",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/v9-engine.proof.mjs",
+        "paths": {
+          "engine/geo-core.js": 2681,
+          "engine/v9-geodesy.js": 2690,
+          "engine/v9-nearest-search.js": 2691,
+          "proofs/v9-engine.proof.mjs": 2713
+        }
+      },
+      "artifacts": {
+        "engine/geo-core.js": {
+          "tablet": 2681,
+          "git_blob": "9d47bb03d35676f217c2004cb64db667ae24be78"
+        },
+        "engine/v9-geodesy.js": {
+          "tablet": 2690,
+          "git_blob": "14023f06d4ef2ea806437863bd35dee954c46b11"
+        },
+        "engine/v9-nearest-search.js": {
+          "tablet": 2691,
+          "git_blob": "d2ab3b111eb09f7af3df3a9fce9ad0a9dc1dea99"
+        },
+        "proofs/v9-engine.proof.mjs": {
+          "tablet": 2713,
+          "git_blob": "d824198bbc3e6a8f4160e64199b1eb7242b286f9"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\nearby.log",
+      "log_sha256": "1ee618a1faf485a3331b78978049c0f0c704c6b22eb65de25aefeb0e75184426",
+      "acceptance_patterns": [
+        "v9-engine proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "deeplink",
+      "assembly": "e32500fc4f37f2a74c38113cee80ae7e061332197cf40ddb1792d5d89fc19265",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/deeplink.proof.mjs",
+        "paths": {
+          "deeplink/contract.js": 2672,
+          "proofs/deeplink.proof.mjs": 2700
+        }
+      },
+      "artifacts": {
+        "deeplink/contract.js": {
+          "tablet": 2672,
+          "git_blob": "c0c9103f9198d2e8c76221fdc5138ad1e1f1da73"
+        },
+        "proofs/deeplink.proof.mjs": {
+          "tablet": 2700,
+          "git_blob": "d0d60cb7cc7adb9117bf55ccda8ec539ed785fde"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\deeplink.log",
+      "log_sha256": "bc358a4f2a40665ddd5caac807c921f964eaa6ca0c8bf32b0dd6a954af4a44ae",
+      "acceptance_patterns": [
+        "deeplink proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "trace",
+      "assembly": "8833cf9f2a23e6d9730124c0b50484a82c1366eb20953f3a5d2a493fbcd63771",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/electrical-distance.proof.mjs",
+        "paths": {
+          "engine/electrical-distance.js": 2677,
+          "engine/network-topology.js": 2685,
+          "proofs/electrical-distance.proof.mjs": 2702
+        }
+      },
+      "artifacts": {
+        "engine/electrical-distance.js": {
+          "tablet": 2677,
+          "git_blob": "85060a0846aa07b9877ecb10d8fccf79a04d76d3"
+        },
+        "engine/network-topology.js": {
+          "tablet": 2685,
+          "git_blob": "819b0b27c2cb890cb48cda96558cad14647082ab"
+        },
+        "proofs/electrical-distance.proof.mjs": {
+          "tablet": 2702,
+          "git_blob": "e12aea1a1aea6e7a0b359381d9c31e36acaab7fb"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\trace.log",
+      "log_sha256": "3caa4c806f61a4832e75f007d5167d97f2828b4db57cfd8e6c07be726c31ee47",
+      "acceptance_patterns": [
+        "electrical-distance proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "market",
+      "assembly": "c6edf171f21a0098367fea1922f98f6c051c0b71a3d09fb802c1f4d8e842c651",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/interconnector-economics.proof.mjs",
+        "paths": {
+          "engine/interconnector-economics.js": 2684,
+          "proofs/interconnector-economics.proof.mjs": 2706
+        }
+      },
+      "artifacts": {
+        "engine/interconnector-economics.js": {
+          "tablet": 2684,
+          "git_blob": "5415f5cf37d97d3d7edfee86cc5ac6f8eae579f3"
+        },
+        "proofs/interconnector-economics.proof.mjs": {
+          "tablet": 2706,
+          "git_blob": "3c2cd9fa12217d80e05d710bb67ecd5e11a4134f"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\market.log",
+      "log_sha256": "8e40038bf40d9723d25f41b5844eabf78aeaa6ffbdd2b0e22dc241c17a2043d7",
+      "acceptance_patterns": [
+        "interconnector-economics proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "network",
+      "assembly": "2962671023d1b243f5635e5cd67186d3b75dd2e290eddcae111e1f148d1ffb4d",
+      "witness": {
+        "repo": "Ventusltd/ventus-grid-engine",
+        "commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+        "method": "static_reference_closure",
+        "root": "proofs/network-topology.proof.mjs",
+        "paths": {
+          "engine/network-topology.js": 2685,
+          "proofs/network-topology.proof.mjs": 2707
+        }
+      },
+      "artifacts": {
+        "engine/network-topology.js": {
+          "tablet": 2685,
+          "git_blob": "819b0b27c2cb890cb48cda96558cad14647082ab"
+        },
+        "proofs/network-topology.proof.mjs": {
+          "tablet": 2707,
+          "git_blob": "09f6131b1b2ba7fed563c1c6e57a3505d00f3b3f"
+        },
+        "package.json": {
+          "git_blob": "5d9998c5210cd93ad754cf55be2520fa6c870f68",
+          "origin": "local_git"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\network.log",
+      "log_sha256": "b9ddfea28646a6529f97abf2a0258301ee24f8e6d04cb809a168aab4a76b4624",
+      "acceptance_patterns": [
+        "network-topology proof PASS.*\\d+ checks"
+      ]
+    },
+    {
+      "key": "freeze",
+      "assembly": "36989b45ed50177a732609eab1f82d000f0d95ac17089e9d9b2167fd98fa849b",
+      "witness": {
+        "repo": "Ventusltd/teleprinter",
+        "commit": "142163d591ab2cafbe36806f12e6f3607740f4c7",
+        "method": "static_reference_closure",
+        "root": "drivers/codex/design-freeze.test.mjs",
+        "paths": {
+          "drivers/codex/design-freeze.mjs": 2519,
+          "drivers/codex/design-freeze.test.mjs": 2520
+        }
+      },
+      "artifacts": {
+        "drivers/codex/design-freeze.mjs": {
+          "tablet": 2519,
+          "git_blob": "db012409ae558906c8dda78bd7e44a21aa271fd2"
+        },
+        "drivers/codex/design-freeze.test.mjs": {
+          "tablet": 2520,
+          "git_blob": "bb3b1893593d30f3058db42beaef18222d45923f"
+        }
+      },
+      "status": "demonstrated",
+      "exit_code": 0,
+      "log": "logs\\freeze.log",
+      "log_sha256": "48af7686def56cc78043d5984a173043f213c70745d5b4e0d693c11e2f91b9b9",
+      "acceptance_patterns": [
+        "# pass [1-9]\\d*",
+        "# fail 0"
+      ]
+    },
+    {
+      "key": "drawing",
+      "assembly": "eaeb033bdbe2ba198a54a53694d74e9a6b3fa485efd54f8250e5a9e74f516f48",
+      "witness": {
+        "repo": "Ventusltd/globalgrid2050",
+        "commit": "03c49ec8a43e5d86cee9ba74c7e87fdd30bacabb",
+        "method": "static_reference_closure",
+        "root": "solar-bess-topology-v7/cable-geometry-visualiser/index.html",
+        "paths": {
+          "solar-bess-topology-v7/cable-geometry-visualiser/calculations.js": 1,
+          "solar-bess-topology-v7/cable-geometry-visualiser/data.js": 2,
+          "solar-bess-topology-v7/cable-geometry-visualiser/export.js": 3,
+          "solar-bess-topology-v7/cable-geometry-visualiser/index.html": 4,
+          "solar-bess-topology-v7/cable-geometry-visualiser/rendering.js": 5,
+          "solar-bess-topology-v7/cable-geometry-visualiser/ui.js": 6
+        }
+      },
+      "artifacts": {
+        "solar-bess-topology-v7/cable-geometry-visualiser/calculations.js": {
+          "tablet": 1,
+          "git_blob": "9d111dd34dbaf67d1de0c1b67c096b8352a9b3a9"
+        },
+        "solar-bess-topology-v7/cable-geometry-visualiser/data.js": {
+          "tablet": 2,
+          "git_blob": "f1d5051ef114f1be92a8f5e89c36785439ac6951"
+        },
+        "solar-bess-topology-v7/cable-geometry-visualiser/export.js": {
+          "tablet": 3,
+          "git_blob": "f77c50db7c4971dda0b6ee0fcd26575d3aff9bdc"
+        },
+        "solar-bess-topology-v7/cable-geometry-visualiser/index.html": {
+          "tablet": 4,
+          "git_blob": "69be2605eff0ff39e8791816040ec7a58b2013a1"
+        },
+        "solar-bess-topology-v7/cable-geometry-visualiser/rendering.js": {
+          "tablet": 5,
+          "git_blob": "1c80b7609e9fcea4d3bbc81b09495a1d6fab356a"
+        },
+        "solar-bess-topology-v7/cable-geometry-visualiser/ui.js": {
+          "tablet": 6,
+          "git_blob": "8def8e5826475a6ae554ca203e8a16d2b015beb7"
+        },
+        "solar-bess-topology-v7/cable-geometry-visualiser/style.css": {
+          "git_blob": "9c65eae53b227a21e17f3787f7f8ba837b8a03ac",
+          "origin": "local_git"
+        }
+      },
+      "status": "restored"
+    },
+    {
+      "key": "topology",
+      "assembly": "d8ec38eb2936a72e1e68003e68af0dadd6d592cce13f2e4751a043655faf56f4",
+      "witness": {
+        "repo": "Ventusltd/globalgrid2050",
+        "commit": "03c49ec8a43e5d86cee9ba74c7e87fdd30bacabb",
+        "method": "static_reference_closure",
+        "root": "solar-bess-topology-v7/dc-ac-lv-topology-review/index.html",
+        "paths": {
+          "solar-bess-topology-v7/dc-ac-lv-topology-review/dc-ac-lv-topology-review-v5.js": 767,
+          "solar-bess-topology-v7/dc-ac-lv-topology-review/index.html": 795
+        }
+      },
+      "artifacts": {
+        "solar-bess-topology-v7/dc-ac-lv-topology-review/dc-ac-lv-topology-review-v5.js": {
+          "tablet": 767,
+          "git_blob": "f9d13da499112dc3838e98d3525fb0a22f9dd01f"
+        },
+        "solar-bess-topology-v7/dc-ac-lv-topology-review/index.html": {
+          "tablet": 795,
+          "git_blob": "83c44bb388568f5e4ae1b2b93eae482fc6187df4"
+        },
+        "solar-bess-topology-v7/dc-ac-lv-topology-review/gis-sld-v5.css": {
+          "git_blob": "f18caa16bd7dec48a0e6a26b2a2abcba89060840",
+          "origin": "local_git"
+        },
+        "solar-bess-topology-v7/dc-ac-lv-topology-review/module-layout-v5.css": {
+          "git_blob": "e68561428ff2fe11349c2901cf3ea837d6dd27d1",
+          "origin": "local_git"
+        },
+        "solar-bess-topology-v7/dc-ac-lv-topology-review/dc-ac-lv-topology-review-v5.css": {
+          "git_blob": "942758c67142f6c492f29bb64e61f83e8ca0ac66",
+          "origin": "local_git"
+        }
+      },
+      "status": "restored"
+    },
+    {
+      "key": "layout",
+      "assembly": "4721b42cafaa6405cf546248f849971bf8c0e8b018ff4b629d3844d27747aa29",
+      "witness": {
+        "repo": "Ventusltd/globalgrid2050",
+        "commit": "03c49ec8a43e5d86cee9ba74c7e87fdd30bacabb",
+        "method": "static_reference_closure",
+        "root": "solar-bess-topology-v7/module-layout/index.html",
+        "paths": {
+          "solar-bess-topology-v7/module-layout/gis-sld-v5-config.js": 806,
+          "solar-bess-topology-v7/module-layout/gis-sld-v5-helpers.js": 799,
+          "solar-bess-topology-v7/module-layout/index.html": 807,
+          "solar-bess-topology-v7/module-layout/module-layout-v5.js": 753
+        }
+      },
+      "artifacts": {
+        "solar-bess-topology-v7/module-layout/gis-sld-v5-config.js": {
+          "tablet": 806,
+          "git_blob": "dc3c7d93d14ec943d39bd08675d7bc61afb72424"
+        },
+        "solar-bess-topology-v7/module-layout/gis-sld-v5-helpers.js": {
+          "tablet": 799,
+          "git_blob": "e2c75947310f79482a976b058c119bff0b194d73"
+        },
+        "solar-bess-topology-v7/module-layout/index.html": {
+          "tablet": 807,
+          "git_blob": "bd99a1a50fcb41a08c48d79748630969962dcf81"
+        },
+        "solar-bess-topology-v7/module-layout/module-layout-v5.js": {
+          "tablet": 753,
+          "git_blob": "e1cc939eee3c100d1f7692fabc223840ca56e58d"
+        },
+        "solar-bess-topology-v7/module-layout/gis-sld-v5.css": {
+          "git_blob": "f18caa16bd7dec48a0e6a26b2a2abcba89060840",
+          "origin": "local_git"
+        },
+        "solar-bess-topology-v7/module-layout/module-layout-v5.css": {
+          "git_blob": "813895d3d958eac0af6b695f8af522c9b879e5b4",
+          "origin": "local_git"
+        }
+      },
+      "status": "restored"
+    },
+    {
+      "key": "drawing-v6",
+      "assembly": "2bea8b2d3b334805fe5a8269a4e18804010b76fed05b992dd2265a0918a933f2",
+      "witness": {
+        "repo": "Ventusltd/globalgrid2050",
+        "commit": "03c49ec8a43e5d86cee9ba74c7e87fdd30bacabb",
+        "method": "static_reference_closure",
+        "root": "solar-bess-topology-v6/cable-geometry-visualiser/index.html",
+        "paths": {
+          "solar-bess-topology-v6/cable-geometry-visualiser/calculations.js": 1,
+          "solar-bess-topology-v6/cable-geometry-visualiser/data.js": 2,
+          "solar-bess-topology-v6/cable-geometry-visualiser/export.js": 3,
+          "solar-bess-topology-v6/cable-geometry-visualiser/index.html": 782,
+          "solar-bess-topology-v6/cable-geometry-visualiser/rendering.js": 5,
+          "solar-bess-topology-v6/cable-geometry-visualiser/ui.js": 6
+        }
+      },
+      "artifacts": {
+        "solar-bess-topology-v6/cable-geometry-visualiser/calculations.js": {
+          "tablet": 1,
+          "git_blob": "9d111dd34dbaf67d1de0c1b67c096b8352a9b3a9"
+        },
+        "solar-bess-topology-v6/cable-geometry-visualiser/data.js": {
+          "tablet": 2,
+          "git_blob": "f1d5051ef114f1be92a8f5e89c36785439ac6951"
+        },
+        "solar-bess-topology-v6/cable-geometry-visualiser/export.js": {
+          "tablet": 3,
+          "git_blob": "f77c50db7c4971dda0b6ee0fcd26575d3aff9bdc"
+        },
+        "solar-bess-topology-v6/cable-geometry-visualiser/index.html": {
+          "tablet": 782,
+          "git_blob": "31df600ce325615dd59b20b46b47b18a3035dd74"
+        },
+        "solar-bess-topology-v6/cable-geometry-visualiser/rendering.js": {
+          "tablet": 5,
+          "git_blob": "1c80b7609e9fcea4d3bbc81b09495a1d6fab356a"
+        },
+        "solar-bess-topology-v6/cable-geometry-visualiser/ui.js": {
+          "tablet": 6,
+          "git_blob": "8def8e5826475a6ae554ca203e8a16d2b015beb7"
+        },
+        "solar-bess-topology-v6/cable-geometry-visualiser/style.css": {
+          "git_blob": "9c65eae53b227a21e17f3787f7f8ba837b8a03ac",
+          "origin": "local_git"
+        }
+      },
+      "status": "restored"
+    },
+    {
+      "key": "topology-v6",
+      "assembly": "4ed9511848a1fd9ac78dcbbfbc3fb2e76fd96275bc8a99621c0a6e731f19397d",
+      "witness": {
+        "repo": "Ventusltd/globalgrid2050",
+        "commit": "03c49ec8a43e5d86cee9ba74c7e87fdd30bacabb",
+        "method": "static_reference_closure",
+        "root": "solar-bess-topology-v6/dc-ac-lv-topology-review/index.html",
+        "paths": {
+          "solar-bess-topology-v6/dc-ac-lv-topology-review/dc-ac-lv-topology-review-v5.js": 767,
+          "solar-bess-topology-v6/dc-ac-lv-topology-review/index.html": 783
+        }
+      },
+      "artifacts": {
+        "solar-bess-topology-v6/dc-ac-lv-topology-review/dc-ac-lv-topology-review-v5.js": {
+          "tablet": 767,
+          "git_blob": "f9d13da499112dc3838e98d3525fb0a22f9dd01f"
+        },
+        "solar-bess-topology-v6/dc-ac-lv-topology-review/index.html": {
+          "tablet": 783,
+          "git_blob": "b41890abbcae51b737dfd79910c44b58e09c94ef"
+        },
+        "solar-bess-topology-v6/dc-ac-lv-topology-review/gis-sld-v5.css": {
+          "git_blob": "f18caa16bd7dec48a0e6a26b2a2abcba89060840",
+          "origin": "local_git"
+        },
+        "solar-bess-topology-v6/dc-ac-lv-topology-review/module-layout-v5.css": {
+          "git_blob": "e68561428ff2fe11349c2901cf3ea837d6dd27d1",
+          "origin": "local_git"
+        },
+        "solar-bess-topology-v6/dc-ac-lv-topology-review/dc-ac-lv-topology-review-v5.css": {
+          "git_blob": "942758c67142f6c492f29bb64e61f83e8ca0ac66",
+          "origin": "local_git"
+        }
+      },
+      "status": "restored"
+    }
+  ]
+}

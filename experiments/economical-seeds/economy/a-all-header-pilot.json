@@ -1,0 +1,949 @@
+{
+  "schema": "seed.economy.selective-retrieval.v1",
+  "verified_result": {
+    "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+    "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+    "selected": {
+      "section": 31,
+      "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+      "byte_length": 508860,
+      "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+      "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+      "tablet": null
+    }
+  },
+  "Python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "input_capture_bytes": 18662948,
+  "scope": "Pinned section identity. Unrelated capture changes are outside per-query verification.",
+  "measurement_notes": [
+    "Interleaved fresh Python processes. Filesystem cache was not flushed.",
+    "Elapsed and CPU times bracket the operation. End-to-end fresh-process time includes launch; peak working set includes interpreter startup.",
+    "Logical input bytes count application data and receipt reads, not physical storage or network IO.",
+    "The full path uses native byte search over all section boundaries and verifies only the requested payload.",
+    "The focused setup verifies the pinned whole capture and independently checks the requested byte offset. It measures single-target first-use verification rather than production index construction.",
+    "The production setup reconstructs and serialises the complete existing index in memory. It hashes the STARS database once. It excludes persistent index writes and the CLI preflight database hash.",
+    "Break-even is modelled from measured medians, excludes ongoing maintenance and uses one setup per stable capture."
+  ],
+  "unavailable": {
+    "joules": "No validated meter or package-energy counter used",
+    "gpu": "CPU-only implementation",
+    "human_work_minutes": "No controlled timed participant study",
+    "ai_development_tokens": "Per-experiment inference telemetry unavailable"
+  },
+  "calls_per_invocation": {
+    "human_query": 1,
+    "ai_inference": 0,
+    "network": 0
+  },
+  "controls": {
+    "rejected": {
+      "indexed": "Selected section content differs from the index",
+      "full_integrity": "Selected section content differs from the expected digest or size",
+      "bad_offset": "Selected section content differs from the index",
+      "missing_resource": "Expected one section, found 0"
+    },
+    "out_of_section_tamper": {
+      "selective_section_check_accepted": true,
+      "whole_capture_identity_changed": true
+    }
+  },
+  "medians": {
+    "full": {
+      "elapsed_ms": {
+        "median": 193.0707,
+        "minimum": 189.6029,
+        "maximum": 200.4954
+      },
+      "cpu_ms": {
+        "median": 171.875,
+        "minimum": 140.625,
+        "maximum": 187.5
+      },
+      "peak_working_set_bytes": {
+        "median": 45252608,
+        "minimum": 45240320,
+        "maximum": 45260800
+      },
+      "logical_input_bytes": {
+        "median": 18758464,
+        "minimum": 18758464,
+        "maximum": 18758464
+      },
+      "process_read_transfer_bytes": {
+        "median": 18758464,
+        "minimum": 18758464,
+        "maximum": 18758464
+      },
+      "fresh_process_including_startup_ms": {
+        "median": 348.0159,
+        "minimum": 342.8276,
+        "maximum": 363.4433
+      }
+    },
+    "indexed": {
+      "elapsed_ms": {
+        "median": 2.5604,
+        "minimum": 2.3205,
+        "maximum": 3.1418
+      },
+      "cpu_ms": {
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 15.625
+      },
+      "peak_working_set_bytes": {
+        "median": 26476544,
+        "minimum": 26472448,
+        "maximum": 26492928
+      },
+      "logical_input_bytes": {
+        "median": 604376,
+        "minimum": 604376,
+        "maximum": 604376
+      },
+      "process_read_transfer_bytes": {
+        "median": 611612,
+        "minimum": 611612,
+        "maximum": 611612
+      },
+      "fresh_process_including_startup_ms": {
+        "median": 159.473,
+        "minimum": 150.2732,
+        "maximum": 183.8466
+      }
+    },
+    "focused_setup": {
+      "elapsed_ms": {
+        "median": 229.7558,
+        "minimum": 225.6939,
+        "maximum": 236.4304
+      },
+      "cpu_ms": {
+        "median": 203.125,
+        "minimum": 187.5,
+        "maximum": 218.75
+      },
+      "peak_working_set_bytes": {
+        "median": 45182976,
+        "minimum": 45182976,
+        "maximum": 45199360
+      },
+      "logical_input_bytes": {
+        "median": 18758464,
+        "minimum": 18758464,
+        "maximum": 18758464
+      },
+      "process_read_transfer_bytes": {
+        "median": 18758464,
+        "minimum": 18758464,
+        "maximum": 18758464
+      },
+      "fresh_process_including_startup_ms": {
+        "median": 408.5008,
+        "minimum": 378.5853,
+        "maximum": 433.1029
+      }
+    },
+    "production_index": {
+      "elapsed_ms": {
+        "median": 1685.8753,
+        "minimum": 1679.895,
+        "maximum": 1719.034
+      },
+      "cpu_ms": {
+        "median": 1453.125,
+        "minimum": 1453.125,
+        "maximum": 1500.0
+      },
+      "peak_working_set_bytes": {
+        "median": 176574464,
+        "minimum": 176566272,
+        "maximum": 176578560
+      },
+      "logical_input_bytes": {
+        "median": 511788580,
+        "minimum": 511788580,
+        "maximum": 511788580
+      },
+      "process_read_transfer_bytes": {
+        "median": 512346492,
+        "minimum": 512346492,
+        "maximum": 512346492
+      },
+      "fresh_process_including_startup_ms": {
+        "median": 1854.9476,
+        "minimum": 1840.2106,
+        "maximum": 1886.8992
+      }
+    }
+  },
+  "break_even_invocations": {
+    "focused_setup": {
+      "elapsed_ms": 2,
+      "cpu_ms": 2,
+      "logical_input_bytes": 2,
+      "fresh_process_including_startup_ms": 3
+    },
+    "production_index": {
+      "elapsed_ms": 9,
+      "cpu_ms": 9,
+      "logical_input_bytes": 29,
+      "fresh_process_including_startup_ms": 10
+    }
+  },
+  "samples": {
+    "full": [
+      {
+        "elapsed_ms": 193.0707,
+        "cpu_ms": 187.5,
+        "peak_working_set_bytes": 45248512,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 345.156
+      },
+      {
+        "elapsed_ms": 200.4954,
+        "cpu_ms": 171.875,
+        "peak_working_set_bytes": 45252608,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 355.5051
+      },
+      {
+        "elapsed_ms": 190.9983,
+        "cpu_ms": 171.875,
+        "peak_working_set_bytes": 45256704,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 348.332
+      },
+      {
+        "elapsed_ms": 194.3113,
+        "cpu_ms": 171.875,
+        "peak_working_set_bytes": 45260800,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 349.9058
+      },
+      {
+        "elapsed_ms": 194.0061,
+        "cpu_ms": 140.625,
+        "peak_working_set_bytes": 45252608,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 353.0114
+      },
+      {
+        "elapsed_ms": 189.6029,
+        "cpu_ms": 156.25,
+        "peak_working_set_bytes": 45240320,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 342.8276
+      },
+      {
+        "elapsed_ms": 190.8711,
+        "cpu_ms": 187.5,
+        "peak_working_set_bytes": 45252608,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 345.7867
+      },
+      {
+        "elapsed_ms": 192.5608,
+        "cpu_ms": 187.5,
+        "peak_working_set_bytes": 45260800,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 345.1919
+      },
+      {
+        "elapsed_ms": 191.5347,
+        "cpu_ms": 156.25,
+        "peak_working_set_bytes": 45248512,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 347.2502
+      },
+      {
+        "elapsed_ms": 197.6036,
+        "cpu_ms": 171.875,
+        "peak_working_set_bytes": 45260800,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 363.4433
+      },
+      {
+        "elapsed_ms": 193.5948,
+        "cpu_ms": 156.25,
+        "peak_working_set_bytes": 45256704,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 348.0159
+      }
+    ],
+    "indexed": [
+      {
+        "elapsed_ms": 2.5274,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26492928,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 159.473
+      },
+      {
+        "elapsed_ms": 3.1418,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26488832,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 161.4348
+      },
+      {
+        "elapsed_ms": 2.5767,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26484736,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 162.895
+      },
+      {
+        "elapsed_ms": 2.472,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26476544,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 150.2732
+      },
+      {
+        "elapsed_ms": 2.6055,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26476544,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 167.6689
+      },
+      {
+        "elapsed_ms": 2.485,
+        "cpu_ms": 15.625,
+        "peak_working_set_bytes": 26476544,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 153.1706
+      },
+      {
+        "elapsed_ms": 2.8908,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26492928,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 183.8466
+      },
+      {
+        "elapsed_ms": 2.4135,
+        "cpu_ms": 15.625,
+        "peak_working_set_bytes": 26476544,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 155.9284
+      },
+      {
+        "elapsed_ms": 2.5604,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26484736,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 157.4104
+      },
+      {
+        "elapsed_ms": 2.3205,
+        "cpu_ms": 0.0,
+        "peak_working_set_bytes": 26472448,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 154.7195
+      },
+      {
+        "elapsed_ms": 2.7122,
+        "cpu_ms": 15.625,
+        "peak_working_set_bytes": 26472448,
+        "process_read_transfer_bytes": 611612,
+        "logical_input_bytes": 604376,
+        "input_bytes_by_role": {
+          "capture": 508860,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 162.7108
+      }
+    ],
+    "focused_setup": [
+      {
+        "elapsed_ms": 229.7558,
+        "cpu_ms": 218.75,
+        "peak_working_set_bytes": 45182976,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          },
+          "derived_index": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "kind": "data \u00b7 shown in full \u00b7 found via loaded by the browser (fetch)",
+            "utf16_units": 508859,
+            "byte_start": 12783803,
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 408.5008
+      },
+      {
+        "elapsed_ms": 225.6939,
+        "cpu_ms": 203.125,
+        "peak_working_set_bytes": 45199360,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          },
+          "derived_index": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "kind": "data \u00b7 shown in full \u00b7 found via loaded by the browser (fetch)",
+            "utf16_units": 508859,
+            "byte_start": 12783803,
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 378.5853
+      },
+      {
+        "elapsed_ms": 236.4304,
+        "cpu_ms": 187.5,
+        "peak_working_set_bytes": 45182976,
+        "process_read_transfer_bytes": 18758464,
+        "logical_input_bytes": 18758464,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "provenance_receipt": 95516
+        },
+        "serialised_index_bytes": null,
+        "result": {
+          "capture_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          },
+          "derived_index": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "kind": "data \u00b7 shown in full \u00b7 found via loaded by the browser (fetch)",
+            "utf16_units": 508859,
+            "byte_start": 12783803,
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 433.1029
+      }
+    ],
+    "production_index": [
+      {
+        "elapsed_ms": 1719.034,
+        "cpu_ms": 1453.125,
+        "peak_working_set_bytes": 176566272,
+        "process_read_transfer_bytes": 512346492,
+        "logical_input_bytes": 511788580,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "stars_database_hash_pass": 493125632
+        },
+        "serialised_index_bytes": 93424,
+        "result": {
+          "input_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "section_count": 188,
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "kind": "data \u00b7 shown in full \u00b7 found via loaded by the browser (fetch)",
+            "utf16_units": 508859,
+            "byte_start": 12783803,
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 1886.8992
+      },
+      {
+        "elapsed_ms": 1679.895,
+        "cpu_ms": 1453.125,
+        "peak_working_set_bytes": 176574464,
+        "process_read_transfer_bytes": 512346492,
+        "logical_input_bytes": 511788580,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "stars_database_hash_pass": 493125632
+        },
+        "serialised_index_bytes": 93424,
+        "result": {
+          "input_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "section_count": 188,
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "kind": "data \u00b7 shown in full \u00b7 found via loaded by the browser (fetch)",
+            "utf16_units": 508859,
+            "byte_start": 12783803,
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 1840.2106
+      },
+      {
+        "elapsed_ms": 1685.8753,
+        "cpu_ms": 1500.0,
+        "peak_working_set_bytes": 176578560,
+        "process_read_transfer_bytes": 512346492,
+        "logical_input_bytes": 511788580,
+        "input_bytes_by_role": {
+          "capture": 18662948,
+          "stars_database_hash_pass": 493125632
+        },
+        "serialised_index_bytes": 93424,
+        "result": {
+          "input_sha256": "b76d478958eb9f5ca970b2140454690abddcf26f4db9e6939a507761ac4550db",
+          "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+          "section_count": 188,
+          "selected": {
+            "section": 31,
+            "url": "https://ventusltd.github.io/gridatlas/atlas/releases/202608300453-atlas-v9/data/railways.geojson",
+            "kind": "data \u00b7 shown in full \u00b7 found via loaded by the browser (fetch)",
+            "utf16_units": 508859,
+            "byte_start": 12783803,
+            "byte_length": 508860,
+            "text_sha256": "7c033aad138273e8a45bbcc7d8a948356e97ca44a0f20805953266812ad54046",
+            "git_blob": "52bdd618c82b38ba65048ec83bce54f603b83f26",
+            "tablet": null
+          }
+        },
+        "fresh_process_including_startup_ms": 1854.9476
+      }
+    ]
+  }
+}

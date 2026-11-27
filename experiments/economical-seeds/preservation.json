@@ -1,0 +1,148 @@
+{
+  "schema": "seed.preservation.v1",
+  "original_record_count": 28,
+  "snapshot_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "files": {
+    "magnets.py": {
+      "local_sha256": "480f2d436791ef79ab1a5e0d594883d56395b7f14b4524b807853e536e06304d",
+      "published_sha256": "64726f9618a4f4db132585e56bba4ac2a1a345f147cb55cee9e5272eb689e2e9"
+    },
+    "history.py": {
+      "local_sha256": "fea05ed547883a47e70f13b1cfede3f57dfd9fed90a4685639f342165dee0960",
+      "published_sha256": "50fb4abe7dae00e59b82b32a1bf1f68c7eba7d2fa0d651eaf541bdb352783f22"
+    },
+    "seed_discover.py": {
+      "local_sha256": "1c08eb3353f7f31897d39f1ce625abb25fb2733d762d3ec030aa6e7ecabba868",
+      "published_sha256": "96999a65f564fd6730447a88b66ceb90906e38a8da68ba70673c6855898f8343"
+    },
+    "teleprint_index.py": {
+      "local_sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd",
+      "published_sha256": "a2d8c749bc009d39d957de1c113ada8fdc041f111a130a22ded1412a7951edb9"
+    },
+    "experiment_a.py": {
+      "local_sha256": "e6e965d4bc5e78ae39ba6dfd52b352937ae72c1d12b4edbeac87426a550d237c",
+      "published_sha256": "a3374141ccfb46b70f007ef7384dade408d4df3526171863da837a5cfba5de9b"
+    },
+    "experiment_b.py": {
+      "local_sha256": "8fdb50115ec1e4d682d3ea3d334b3fe9a4fc742158e277e290ae51481c02d3ce",
+      "published_sha256": "9b32751fbfbee4fb334add9af8ca24d58ffa0543d86f6d5eed0eff323dc1f21a"
+    },
+    "economy/b_baseline.py": {
+      "local_sha256": "096c8cc7ebc85a8c03326466fafd5fdbeb33cce0b8e0d00a733c0dcd5ee24c15",
+      "published_sha256": "720c9c2266bc0304815f8303516c3692143dd3b1e31f48912c7c1045cd5600a3"
+    },
+    "rare_cosmic.mjs": {
+      "local_sha256": "3c52dfbb866b683e933eb9a3485c5af695e51ba8a77a6371ff4ccb342418c0fd",
+      "published_sha256": "99a558f6443d47abb6101d7b14855b0424270d15d3f89ca3be547ef099865eaa"
+    },
+    "assemblies/replay-final.json": {
+      "local_sha256": "2a3c41ff427cd650ef0219ec8e38491c2c1c8b63a623969fea781f8109af28ba",
+      "published_sha256": "2a3c41ff427cd650ef0219ec8e38491c2c1c8b63a623969fea781f8109af28ba"
+    },
+    "capabilities.json": {
+      "local_sha256": "18d46fa3d531f8f02e16777bedd773c6c5ff4860b673b146568602f95d5fae2b",
+      "published_sha256": "18d46fa3d531f8f02e16777bedd773c6c5ff4860b673b146568602f95d5fae2b"
+    },
+    "economy/a-all-header-pilot.json": {
+      "local_sha256": "152c1d7a0b68e41b9f9da27701ef94ce4dc51bf5a470b68bb0b903b4e3070dfb",
+      "published_sha256": "152c1d7a0b68e41b9f9da27701ef94ce4dc51bf5a470b68bb0b903b4e3070dfb"
+    },
+    "economy/a-results.json": {
+      "local_sha256": "d72c608332d7d4e3fce49b3fcd992e6e4516e040d0beaa72e10a6c7e4ac7bf4f",
+      "published_sha256": "d72c608332d7d4e3fce49b3fcd992e6e4516e040d0beaa72e10a6c7e4ac7bf4f"
+    },
+    "economy/b_invocation.json": {
+      "local_sha256": "15b05133b2b2295a617bf9d481d98b98d4a028367c55b0386fc67a899c50c39e",
+      "published_sha256": "15b05133b2b2295a617bf9d481d98b98d4a028367c55b0386fc67a899c50c39e"
+    },
+    "economy/b_results.json": {
+      "local_sha256": "78debbf8da43a22e639e56745a2368c72029c9746219af15a134310479c526d7",
+      "published_sha256": "78debbf8da43a22e639e56745a2368c72029c9746219af15a134310479c526d7"
+    },
+    "economy/b_seed.json": {
+      "local_sha256": "739d10a617e677378b3ff89de58a36b3358da1a4f4b3fd6005158d67167ee7fd",
+      "published_sha256": "739d10a617e677378b3ff89de58a36b3358da1a4f4b3fd6005158d67167ee7fd"
+    },
+    "economy/discovery-build.json": {
+      "local_sha256": "a76bc31bbbc3e9fdea040847aa4555c87b83540a0a579905beb106d7b5d9ab54",
+      "published_sha256": "d4eaebae49ff46ab6c28726f2197c8d2569a243a4f316e3541b5c4328b713f99"
+    },
+    "economy/discovery-verification.json": {
+      "local_sha256": "15c9dee29f5d45d32f83e2cd3341dc36edec08bf598cd9a5a373e33ff3c16ef9",
+      "published_sha256": "15c9dee29f5d45d32f83e2cd3341dc36edec08bf598cd9a5a373e33ff3c16ef9"
+    },
+    "economy/final-verification.json": {
+      "local_sha256": "07f6185d6513a819c28004e9279d08fcc2c86665bbbb4c88d777c023434e3caf",
+      "published_sha256": "07f6185d6513a819c28004e9279d08fcc2c86665bbbb4c88d777c023434e3caf"
+    },
+    "economy/rare-cosmic-invocation.json": {
+      "local_sha256": "aa3a57b312ed118196d82d53be7bcbcf7548f860f3f2cd2ea96ae677f4bba250",
+      "published_sha256": "f809d38ab926d4bd28e20567c61896812aa9302d7bc452ced1a4b8e78a9dcda0"
+    },
+    "economy/rare-cosmic.json": {
+      "local_sha256": "5671ae7780e0ba1c980ff3ae001c6dd78ed6789eee666978e0d70d573eca6ab1",
+      "published_sha256": "17a6cbd432adff703e91014ef7468537939664dfe33cc1d9d0fd49ffb3c539cb"
+    },
+    "evidence/202609012040-grid-scope.proof.log": {
+      "local_sha256": "5fc55fce8d787d318d5ce5e84d79f66e803736583accf26617595dcb86561a8e",
+      "published_sha256": "4b9a25e4da8fbc1a0f290f40632732d697a24ba57442b3288936a952ee12d75e"
+    },
+    "evidence/202609012217-source-registry.proof.log": {
+      "local_sha256": "e720ae794618a13ae35dea57150490af5a985eb77a8110e16c20e40cc0bdcefd",
+      "published_sha256": "73f66d9bf6a830d2391c40b61e9f071dc58d182375d18d51a3340590729b7baa"
+    },
+    "evidence/202609012230-map-click-network.proof.log": {
+      "local_sha256": "5e0342a9cfe7fc4104636299126547d34365921dbfd8554646c90c761bd24ffd",
+      "published_sha256": "f3cde382428e4f5bcb4e436a1f3b2a4f43519346a5682c9a2c8ff72d2cd9f4a2"
+    },
+    "evidence/202609012345-planned-change.proof.log": {
+      "local_sha256": "e1fb25074be07ea7d85cc72f3087f1db290929e8230de983b1cdc31306459314",
+      "published_sha256": "23e19bab44ec87f3e6899d8b00d08f3e4ac6e8c650a60733d124a530923969a2"
+    },
+    "evidence/202609020015-injection-response.proof.log": {
+      "local_sha256": "b579fb3664088682a0a00336f8d872b026a07f86faac120e85f1542ddceb0498",
+      "published_sha256": "3a3200e5bef70d34dfe3999dad35f5e2fda1ff0b79fac27faa4ae3df8d6533c9"
+    },
+    "evidence/bundle-browser.json": {
+      "local_sha256": "2990c9dcd2bd400c43e818d9324f57a651993d186d942c0423008f3dc3e72d0e",
+      "published_sha256": "c3a62fe7107ea3fef225caa5d1c85ca0f6c73a6242f7935e8ac1163657e24548"
+    },
+    "evidence/history.json": {
+      "local_sha256": "80529ee7942f93eec84a1cd7b86bdc6e81e382ab15dc45edc32ad89ad16dd0e2",
+      "published_sha256": "0790df1f3e3131484c3036fc0951fe767ba109997e23506836de4f820ae00661"
+    },
+    "evidence/selective-access/replay.json": {
+      "local_sha256": "c184d13248d1d44e0c7035fa50c12aaa43745cbe12ff2581a8d877c2de61b0b9",
+      "published_sha256": "0894240f28de2a056452cbeb7829bfc14238dc58239b43a1a63db3a6cb79dcbc"
+    },
+    "evidence/selective-access/seed.json": {
+      "local_sha256": "5d7a6d83df838f589a28db2bab30362087ed27457ecda39e344fa8caebb20ef1",
+      "published_sha256": "5d7a6d83df838f589a28db2bab30362087ed27457ecda39e344fa8caebb20ef1"
+    },
+    "evidence/star-01da3666a923.json": {
+      "local_sha256": "11d1a61458477ae28cf0e3dfbf7da11d43b07f2600cec3b9759b09e052c5f85e",
+      "published_sha256": "11d1a61458477ae28cf0e3dfbf7da11d43b07f2600cec3b9759b09e052c5f85e"
+    },
+    "evidence/teleprint/instrument.json": {
+      "local_sha256": "e7f92862daa0962a5bde61f80eb36dc2eef84077be491d39a6ba706196416278",
+      "published_sha256": "e7f92862daa0962a5bde61f80eb36dc2eef84077be491d39a6ba706196416278"
+    },
+    "evidence/teleprint/larger-index.json": {
+      "local_sha256": "13c8e09802db33ba47ae67bf26a7efec6e88648c7e4f330059c416ccd3db27c9",
+      "published_sha256": "6f8b0518d7dc12131ce56cf012f469dab1ab666db2d5e37bd0a9586f85c5d86c"
+    },
+    "evidence/teleprint/selective-retrieval.json": {
+      "local_sha256": "d2f6e21cf64c6f1995b7f45d565a1179f0785294843c2de48a5c1acc9396efe4",
+      "published_sha256": "500d2305c438ad9dfb683ef8ffc640dea84c7bfa586e004a43e7611d57b5de77"
+    },
+    "evidence/teleprint/smaller-index.json": {
+      "local_sha256": "fa0dbbb7ebc5e3ad9a5b21a0eea3ef6b0410fb81bede626de140042c3761b081",
+      "published_sha256": "c8a0257dc269ccae792925b820b3a5b1222b2f68b60ab6c4e95acc8d9094fae7"
+    },
+    "sources/gridatlas/tools/proofs/receipts/202609241251-local-browser.json": {
+      "local_sha256": "ae6eae83ba0e366ea2783f24a6942822557b42dba173a2554eb199436fcb1225",
+      "published_sha256": "ae6eae83ba0e366ea2783f24a6942822557b42dba173a2554eb199436fcb1225"
+    }
+  },
+  "receipt_policy": "Prior experimental measurements and original source digests are retained. Portable entry points change path defaults. Public index subsets omit unrelated locations. Teleprint indexing closes the read-only SQLite connection explicitly on Windows."
+}

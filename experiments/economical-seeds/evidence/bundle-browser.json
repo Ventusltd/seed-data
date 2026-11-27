@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "before": "330 mm",
+  "after": "510 mm",
+  "initialInput": "45",
+  "updatedInput": "90",
+  "changedChannels": 67194,
+  "painted": true,
+  "harness_sha256": "3e80b66b4aec288e30e02db0a4141dd49849e7a1682453adab6c52426a7b7cae",
+  "restoration_sha256": "63ed42354d6a3c14109938ae01ed0cc4cc123349523df73298872ae136fa783e"
+}

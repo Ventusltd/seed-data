@@ -1,0 +1,161 @@
+[
+  [
+    "replay",
+    "Recover a recorded version exactly",
+    "demonstrated",
+    "Take a file identity and rebuild its exact bytes from numbered lines. Verify the output against the original Git blob.",
+    "Modular Star SQLite tablet, line and occurrence tables",
+    "evidence/history.json",
+    [],
+    []
+  ],
+  [
+    "bundle",
+    "Recover an entire instrument that travelled between projects",
+    "demonstrated",
+    "Recover a standalone instrument that turns numeric inputs into a dimensioned drawing. In local Chrome, changing the diameter from 45 mm to 90 mm increased the displayed formation width from 330 mm to 510 mm and changed the drawing.",
+    "Six code tablets travelled together in four repositories. A seventh source artifact, the pinned stylesheet, came from local Git. Other cross-section layouts are potential adaptations.",
+    "evidence/bundle-browser.json",
+    [],
+    [
+      "replay"
+    ]
+  ],
+  [
+    "conditions",
+    "See where a proposed change propagates",
+    "demonstrated",
+    "Give a connected model two transfer endpoints and an amount. See effects on intermediate links, including links that touch neither endpoint, with a conservation check and explicit refusals.",
+    "Linear DC transfer response on analytic cases and published 400 kV data. Transfer to other resource networks is inferred.",
+    "evidence/202609020015-injection-response.proof.log",
+    [
+      "202609012245-network-topology.js",
+      "202609020015-injection-response.js"
+    ],
+    []
+  ],
+  [
+    "planned",
+    "Keep proposed changes separate from observed facts",
+    "demonstrated",
+    "Ask what planned work could affect the connections around a selected asset while preserving status, dates, evidence and the published baseline.",
+    "GridAtlas planned-change composition. Report planned records for asset registries or service networks.",
+    "evidence/202609012345-planned-change.proof.log",
+    [
+      "202609012245-network-topology.js",
+      "202609012245-electrical-distance.js",
+      "202609012345-planned-change.js"
+    ],
+    []
+  ],
+  [
+    "scale",
+    "Browse a large collection through independently inspectable layers",
+    "demonstrated",
+    "Open a location, display selected layers and click visible features to inspect them. A prior Chrome receipt tests one eligible feature per layer.",
+    "Recorded GridAtlas composition 202609241251. Transfer to other layered collections is inferred.",
+    "sources/gridatlas/tools/proofs/receipts/202609241251-local-browser.json",
+    [],
+    []
+  ],
+  [
+    "vicinity",
+    "Ask what is around a selected point",
+    "demonstrated",
+    "Give a point, a radius and a filter. Return distance-ranked named neighbours, with separately counted unclassified or unnamed records.",
+    "Grid scope fixture replay. Candidate use in inventory, ecology and service discovery.",
+    "evidence/202609012040-grid-scope.proof.log",
+    [
+      "202609012040-grid-scope.js"
+    ],
+    []
+  ],
+  [
+    "select",
+    "Turn a selection into a lookup of governing relationships",
+    "demonstrated",
+    "Given stable identity and voltage, open declared network relationships for the selected map object. Refuse unsupported shapes instead of guessing.",
+    "GridAtlas map-click network proof exercises the lookup module. Transfer to selected objects in other registries is inferred.",
+    "evidence/202609012230-map-click-network.proof.log",
+    [
+      "202609012230-map-click-network.js"
+    ],
+    []
+  ],
+  [
+    "survey",
+    "Tell the difference between missing and unavailable evidence",
+    "demonstrated",
+    "Survey declared sources and return separate states for a failed fetch, missing material and published data that is withheld.",
+    "GridAtlas source registry proof with mocked fetch behaviour. Candidate use in multi-source audits.",
+    "evidence/202609012217-source-registry.proof.log",
+    [
+      "202609012217-source-registry.js"
+    ],
+    []
+  ],
+  [
+    "break",
+    "Find what breaks when a part is removed or exchanged",
+    "demonstrated",
+    "Drive variant combinations and attribute failures to the parts affected. Retain the failed combination and its evidence.",
+    "Historical Star-maker MSI browser receipts, including a red composition that exposed a missing geodesy dependency.",
+    "evidence/star-01da3666a923.json",
+    [],
+    []
+  ],
+  [
+    "compare",
+    "Identify changed material and shared copies across histories",
+    "demonstrated",
+    "Compare membership of numbered lines between observed versions and find byte-identical copies across repositories.",
+    "Experimental SQLite analysis. Occurrence time orders observed material and does not establish Git ancestry.",
+    "evidence/history.json",
+    [],
+    [
+      "replay"
+    ]
+  ],
+  [
+    "release",
+    "Locate the change that altered an observable outcome",
+    "speculative",
+    "Recover two pinned versions, rerun the same observable test and examine the changed source and dependencies when the outcome differs.",
+    "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+    "",
+    [],
+    [
+      "replay",
+      "compare",
+      "break"
+    ]
+  ],
+  [
+    "around",
+    "Ask what would change around this selected object",
+    "speculative",
+    "Start from a selected object, inspect nearby items, follow declared connections and compare the model outcome under a stated change.",
+    "Candidate joins selection, vicinity and response. The adapter must keep spatial proximity, declared identity and network adjacency distinct.",
+    "",
+    [],
+    [
+      "select",
+      "vicinity",
+      "conditions",
+      "planned"
+    ]
+  ],
+  [
+    "audit",
+    "Explain a changed result with evidence from several sources",
+    "speculative",
+    "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+    "Second-level candidate composition. Its release-comparison component is itself speculative.",
+    "",
+    [],
+    [
+      "release",
+      "survey"
+    ]
+  ]
+]

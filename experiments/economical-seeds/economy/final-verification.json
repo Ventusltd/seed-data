@@ -1,0 +1,8 @@
+{
+  "index_records": 28,
+  "rebuilt_catalogue_identical_contracts": true,
+  "db_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+  "replay_digest_verified": true,
+  "benchmark_b_failure_controls": 5,
+  "report_local_links_verified": true
+}

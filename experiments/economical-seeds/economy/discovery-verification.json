@@ -1,0 +1,714 @@
+{
+  "cases": [
+    {
+      "objective": "retrieve the railway export section by exact digest",
+      "terms": [
+        "digest",
+        "exact",
+        "export",
+        "railway",
+        "retrieve",
+        "section"
+      ],
+      "hits": [
+        {
+          "id": "capture-evidence",
+          "title": "Retrieve the evidence behind a captured application view",
+          "status": "demonstrated_on_two_local_captures",
+          "observable": "Byte-range retrieval recovered the same 3596 rail point features from both captures and matched their section digests.",
+          "locator": "evidence/teleprint/instrument.json"
+        }
+      ],
+      "expanded": [],
+      "expansion_budget_exhausted": false,
+      "status": "candidate_matches",
+      "metrics": {
+        "summary_rows": 1,
+        "detail_rows": 0,
+        "record_json_utf8_bytes": 319,
+        "estate_source_bytes_read": 0,
+        "evidence_payload_bytes_read": 0,
+        "inference_calls": 0,
+        "cpu_ms": 0.0,
+        "wall_ms": 6.906
+      }
+    },
+    {
+      "objective": "make an enormous collection accessible without exhausting browser memory",
+      "terms": [
+        "accessible",
+        "browser",
+        "collection",
+        "enormous",
+        "exhausting",
+        "make",
+        "memory",
+        "without"
+      ],
+      "hits": [
+        {
+          "id": "selective-loading",
+          "title": "Make a large held collection selectively accessible",
+          "status": "demonstrated_bounded_bridge_behaviour",
+          "observable": "Start with a usable view and reconstruct optional Parquet layers on demand.",
+          "locator": "evidence/selective-access/seed.json"
+        }
+      ],
+      "expanded": [],
+      "expansion_budget_exhausted": false,
+      "status": "candidate_matches",
+      "metrics": {
+        "summary_rows": 1,
+        "detail_rows": 0,
+        "record_json_utf8_bytes": 276,
+        "estate_source_bytes_read": 0,
+        "evidence_payload_bytes_read": 0,
+        "inference_calls": 0,
+        "cpu_ms": 0.0,
+        "wall_ms": 1.9428
+      }
+    },
+    {
+      "objective": "locate an ordinal in an immense hierarchy without loading every sector",
+      "terms": [
+        "every",
+        "hierarchy",
+        "immense",
+        "loading",
+        "locate",
+        "ordinal",
+        "sector",
+        "without"
+      ],
+      "hits": [
+        {
+          "id": "cosmic-ordinal-address",
+          "title": "Locate an exact ordinal in a huge hierarchy without opening every sector",
+          "status": "demonstrated_bounded_ordinal_addressing",
+          "observable": "Resolve an ordinal to a genuine leaf and coordinates using additive ranges and at most its selected sector in the tested estate layout.",
+          "locator": "economy/rare-cosmic.json"
+        }
+      ],
+      "expanded": [],
+      "expansion_budget_exhausted": false,
+      "status": "candidate_matches",
+      "metrics": {
+        "summary_rows": 1,
+        "detail_rows": 0,
+        "record_json_utf8_bytes": 353,
+        "estate_source_bytes_read": 0,
+        "evidence_payload_bytes_read": 0,
+        "inference_calls": 0,
+        "cpu_ms": 0.0,
+        "wall_ms": 2.0233
+      }
+    },
+    {
+      "objective": "verify a captured component against exact historical source",
+      "terms": [
+        "against",
+        "captured",
+        "component",
+        "exact",
+        "historical",
+        "source",
+        "verify"
+      ],
+      "hits": [
+        {
+          "id": "audit-captured-source",
+          "title": "Verify a captured component against exact historical source",
+          "status": "demonstrated_composed_software_provenance",
+          "observable": "A selected source resource inside a browser export is matched against the historical program stored as permanent STARS line identities and resolved to exact dated repository placements.",
+          "locator": "economy/b_seed.json"
+        }
+      ],
+      "expanded": [],
+      "expansion_budget_exhausted": false,
+      "status": "candidate_matches",
+      "metrics": {
+        "summary_rows": 1,
+        "detail_rows": 0,
+        "record_json_utf8_bytes": 386,
+        "estate_source_bytes_read": 0,
+        "evidence_payload_bytes_read": 0,
+        "inference_calls": 0,
+        "cpu_ms": 0.0,
+        "wall_ms": 1.8895
+      }
+    },
+    {
+      "objective": "predict volcanic eruptions from seismic readings",
+      "terms": [
+        "eruptions",
+        "predict",
+        "readings",
+        "seismic",
+        "volcanic"
+      ],
+      "hits": [],
+      "expanded": [],
+      "expansion_budget_exhausted": false,
+      "status": "no_indexed_match",
+      "metrics": {
+        "summary_rows": 0,
+        "detail_rows": 0,
+        "record_json_utf8_bytes": 0,
+        "estate_source_bytes_read": 0,
+        "evidence_payload_bytes_read": 0,
+        "inference_calls": 0,
+        "cpu_ms": 15.625,
+        "wall_ms": 1.451
+      }
+    },
+    {
+      "objective": "explain a changed result with evidence from several sources",
+      "terms": [
+        "changed",
+        "evidence",
+        "explain",
+        "result",
+        "several",
+        "sources"
+      ],
+      "hits": [
+        {
+          "id": "audit",
+          "title": "Explain a changed result with evidence from several sources",
+          "status": "speculative",
+          "observable": "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+          "locator": "capabilities.json"
+        }
+      ],
+      "expanded": [],
+      "expansion_budget_exhausted": false,
+      "status": "candidate_matches",
+      "metrics": {
+        "summary_rows": 1,
+        "detail_rows": 0,
+        "record_json_utf8_bytes": 294,
+        "estate_source_bytes_read": 0,
+        "evidence_payload_bytes_read": 0,
+        "inference_calls": 0,
+        "cpu_ms": 0.0,
+        "wall_ms": 1.7928
+      }
+    }
+  ],
+  "bounded": {
+    "objective": "explain a changed result with evidence from several sources",
+    "terms": [
+      "changed",
+      "evidence",
+      "explain",
+      "result",
+      "several",
+      "sources"
+    ],
+    "hits": [
+      {
+        "id": "audit",
+        "title": "Explain a changed result with evidence from several sources",
+        "status": "speculative",
+        "observable": "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+        "locator": "capabilities.json"
+      }
+    ],
+    "expanded": [
+      {
+        "level": 0,
+        "instrument": {
+          "components": [
+            "release",
+            "survey"
+          ],
+          "digest": "a99da028c6ab1f569896c2cb989d8312fb29df0cab52bd65efec1dde3a47ef6c",
+          "id": "audit",
+          "limitation": "Second-level candidate composition. Its release-comparison component is itself speculative.",
+          "locator": "capabilities.json",
+          "observable": "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+          "source": [],
+          "status": "speculative",
+          "terms": "Second-level candidate composition. Its release-comparison component is itself speculative.",
+          "title": "Explain a changed result with evidence from several sources"
+        }
+      },
+      {
+        "level": 1,
+        "instrument": {
+          "components": [
+            "replay",
+            "compare",
+            "break"
+          ],
+          "digest": "2a7c4e631ab0a3e7301f461102a6f0fc32ef3d89477048a22124c64acf247a3b",
+          "id": "release",
+          "limitation": "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+          "locator": "capabilities.json",
+          "observable": "Recover two pinned versions, rerun the same observable test and examine the changed source and dependencies when the outcome differs.",
+          "source": [],
+          "status": "speculative",
+          "terms": "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+          "title": "Locate the change that altered an observable outcome"
+        }
+      }
+    ],
+    "expansion_budget_exhausted": true,
+    "status": "candidate_matches",
+    "metrics": {
+      "summary_rows": 1,
+      "detail_rows": 2,
+      "record_json_utf8_bytes": 1683,
+      "estate_source_bytes_read": 0,
+      "evidence_payload_bytes_read": 0,
+      "inference_calls": 0,
+      "cpu_ms": 0.0,
+      "wall_ms": 2.4097
+    }
+  },
+  "recursive": {
+    "objective": "explain a changed result with evidence from several sources",
+    "terms": [
+      "changed",
+      "evidence",
+      "explain",
+      "result",
+      "several",
+      "sources"
+    ],
+    "hits": [
+      {
+        "id": "audit",
+        "title": "Explain a changed result with evidence from several sources",
+        "status": "speculative",
+        "observable": "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+        "locator": "capabilities.json"
+      }
+    ],
+    "expanded": [
+      {
+        "level": 0,
+        "instrument": {
+          "components": [
+            "release",
+            "survey"
+          ],
+          "digest": "a99da028c6ab1f569896c2cb989d8312fb29df0cab52bd65efec1dde3a47ef6c",
+          "id": "audit",
+          "limitation": "Second-level candidate composition. Its release-comparison component is itself speculative.",
+          "locator": "capabilities.json",
+          "observable": "Use pinned release comparisons and source availability to show which parts of a changed result have evidence and which cannot yet be checked.",
+          "source": [],
+          "status": "speculative",
+          "terms": "Second-level candidate composition. Its release-comparison component is itself speculative.",
+          "title": "Explain a changed result with evidence from several sources"
+        }
+      },
+      {
+        "level": 1,
+        "instrument": {
+          "components": [
+            "replay",
+            "compare",
+            "break"
+          ],
+          "digest": "2a7c4e631ab0a3e7301f461102a6f0fc32ef3d89477048a22124c64acf247a3b",
+          "id": "release",
+          "limitation": "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+          "locator": "capabilities.json",
+          "observable": "Recover two pinned versions, rerun the same observable test and examine the changed source and dependencies when the outcome differs.",
+          "source": [],
+          "status": "speculative",
+          "terms": "Candidate contract joins exact reconstruction, historical comparison and composition replay. Causal isolation requires controlled changes.",
+          "title": "Locate the change that altered an observable outcome"
+        }
+      },
+      {
+        "level": 1,
+        "instrument": {
+          "components": [],
+          "digest": "1e1c1bb4cc166f0918e05add14e507c281df4c945512284fbf9ef86eda3b4c0f",
+          "id": "survey",
+          "limitation": "GridAtlas source registry proof with mocked fetch behaviour. Candidate use in multi-source audits.",
+          "locator": "evidence/202609012217-source-registry.proof.log",
+          "observable": "Survey declared sources and return separate states for a failed fetch, missing material and published data that is withheld.",
+          "source": [
+            {
+              "elements": [
+                [
+                  "(anonymous)",
+                  8370,
+                  8370,
+                  43,
+                  218
+                ],
+                [
+                  "probe",
+                  8362,
+                  8362,
+                  68,
+                  74
+                ],
+                [
+                  "probe",
+                  8363,
+                  8363,
+                  85,
+                  91
+                ],
+                [
+                  "probe",
+                  8364,
+                  8364,
+                  115,
+                  123
+                ],
+                [
+                  "detail",
+                  8365,
+                  8365,
+                  124,
+                  126
+                ],
+                [
+                  "probe",
+                  8366,
+                  8366,
+                  147,
+                  155
+                ],
+                [
+                  "survey",
+                  8368,
+                  8368,
+                  168,
+                  202
+                ],
+                [
+                  "(anonymous)",
+                  8367,
+                  8367,
+                  170,
+                  181
+                ],
+                [
+                  "ready",
+                  8369,
+                  8369,
+                  205,
+                  210
+                ]
+              ],
+              "git_blob": "80983106a40354341fb42808160d0eb97d4d9fca",
+              "source": [
+                "Ventusltd/gridatlas",
+                "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+                "atlas/modules/202609012217-source-registry.js"
+              ],
+              "tablet": 1674
+            }
+          ],
+          "status": "demonstrated",
+          "terms": "GridAtlas source registry proof with mocked fetch behaviour. Candidate use in multi-source audits.",
+          "title": "Tell the difference between missing and unavailable evidence"
+        }
+      },
+      {
+        "level": 2,
+        "instrument": {
+          "components": [],
+          "digest": "4da7ceaaa5225a545049f17ebf09076a5e62056506de74b3265a1a571364bf1e",
+          "id": "break",
+          "limitation": "Historical Star-maker MSI browser receipts, including a red composition that exposed a missing geodesy dependency.",
+          "locator": "evidence/star-01da3666a923.json",
+          "observable": "Drive variant combinations and attribute failures to the parts affected. Retain the failed combination and its evidence.",
+          "source": [],
+          "status": "demonstrated",
+          "terms": "Historical Star-maker MSI browser receipts, including a red composition that exposed a missing geodesy dependency.",
+          "title": "Find what breaks when a part is removed or exchanged"
+        }
+      },
+      {
+        "level": 2,
+        "instrument": {
+          "components": [
+            "replay"
+          ],
+          "digest": "d70aea1cf58e16aee0abfcb59808a45ca3cb6a34960f4a6e1e0369ce72feea30",
+          "id": "compare",
+          "limitation": "Experimental SQLite analysis. Occurrence time orders observed material and does not establish Git ancestry.",
+          "locator": "evidence/history.json",
+          "observable": "Compare membership of numbered lines between observed versions and find byte-identical copies across repositories.",
+          "source": [],
+          "status": "demonstrated",
+          "terms": "Experimental SQLite analysis. Occurrence time orders observed material and does not establish Git ancestry.",
+          "title": "Identify changed material and shared copies across histories"
+        }
+      },
+      {
+        "level": 2,
+        "instrument": {
+          "components": [],
+          "digest": "2561df4438106950ea004a5859aec959f19ca86cc521fa13d9b92f809bc84959",
+          "id": "replay",
+          "limitation": "Modular Star SQLite tablet, line and occurrence tables",
+          "locator": "evidence/history.json",
+          "observable": "Take a file identity and rebuild its exact bytes from numbered lines. Verify the output against the original Git blob.",
+          "source": [],
+          "status": "demonstrated",
+          "terms": "Modular Star SQLite tablet, line and occurrence tables",
+          "title": "Recover a recorded version exactly"
+        }
+      }
+    ],
+    "expansion_budget_exhausted": false,
+    "status": "candidate_matches",
+    "metrics": {
+      "summary_rows": 1,
+      "detail_rows": 6,
+      "record_json_utf8_bytes": 4646,
+      "estate_source_bytes_read": 0,
+      "evidence_payload_bytes_read": 0,
+      "inference_calls": 0,
+      "cpu_ms": 0.0,
+      "wall_ms": 3.399
+    }
+  },
+  "composed": {
+    "objective": "verify a captured component against exact historical source",
+    "terms": [
+      "against",
+      "captured",
+      "component",
+      "exact",
+      "historical",
+      "source",
+      "verify"
+    ],
+    "hits": [
+      {
+        "id": "audit-captured-source",
+        "title": "Verify a captured component against exact historical source",
+        "status": "demonstrated_composed_software_provenance",
+        "observable": "A selected source resource inside a browser export is matched against the historical program stored as permanent STARS line identities and resolved to exact dated repository placements.",
+        "locator": "economy/b_seed.json"
+      }
+    ],
+    "expanded": [
+      {
+        "level": 0,
+        "instrument": {
+          "components": [
+            "capture-evidence",
+            "replay"
+          ],
+          "digest": "cc611a4b79dd7f6fb3d52d411a2610b0f120606a238c057c09b1eb57ced6615a",
+          "id": "audit-captured-source",
+          "locator": "economy/b_seed.json",
+          "observable": "A selected source resource inside a browser export is matched against the historical program stored as permanent STARS line identities and resolved to exact dated repository placements.",
+          "source": {
+            "assumptions": [
+              "The byte index was already generated and is trusted as an input. Each selected payload is digest-verified on invocation.",
+              "The relevant source must have the exact same bytes in the pinned SQLite snapshot. A missing match preserves the selected content hash without making a source attribution.",
+              "Occurrences are historical observations in the pinned database, with the recorded dates if present. They do not prove runtime use or repo ownership."
+            ],
+            "bounds": [
+              "Local software-source provenance transfer tested on two exact components captured by GridAtlas.",
+              "Other capture formats and historical databases need independently validated adapters.",
+              "No observed operational inference or GPU use. Energy and initial development-effort savings are unmeasured."
+            ],
+            "dependencies": [
+              {
+                "entry": "teleprint_index.retrieve",
+                "evidence": "evidence/teleprint/instrument.json",
+                "id": "capture-evidence",
+                "responsibility": "read only the requested verified byte range",
+                "source_sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd"
+              },
+              {
+                "entry": "history.git_blob and magnets.line_ids",
+                "evidence": "evidence/history.json",
+                "id": "replay",
+                "line_identity_sha256": "480f2d436791ef79ab1a5e0d594883d56395b7f14b4524b807853e536e06304d",
+                "responsibility": "derive Git identity and reconstruct exact source from line IDs",
+                "source_sha256": "fea05ed547883a47e70f13b1cfede3f57dfd9fed90a4685639f342165dee0960"
+              }
+            ],
+            "evidence": {
+              "negative_controls": [
+                "missing URL",
+                "captured payload has no STARS tablet",
+                "ambiguous indexed URL",
+                "selected content differs from pinned index",
+                "index Git identity differs from digest-verified payload"
+              ],
+              "path": "economy/b_results.json",
+              "sha256": "78debbf8da43a22e639e56745a2368c72029c9746219af15a134310479c526d7",
+              "snapshot_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+              "tablets": [
+                6504,
+                1648
+              ]
+            },
+            "evidence_state": "demonstrated",
+            "executable": {
+              "example_resource": "https://ventusltd.github.io/gridatlas/atlas/cartridges/202609241251-streaming-parquet-bridge-v9-5.js",
+              "script": "experiment_b.py",
+              "sha256": "8fdb50115ec1e4d682d3ea3d334b3fe9a4fc742158e277e290ae51481c02d3ce"
+            },
+            "id": "instrument:4a3d2198c621ad455e1668c4c825873c08a6d0cccf065faa6ff26a977b5c640f",
+            "inputs": [
+              {
+                "name": "resource",
+                "type": "exact captured resource URL"
+              },
+              {
+                "name": "capture",
+                "type": "GridAtlas teleprint with length framing and indexed section digests"
+              },
+              {
+                "name": "index",
+                "type": "existing teleprint index pinned to the capture and Modular Star snapshot"
+              },
+              {
+                "name": "database",
+                "type": "read-only Modular Star snapshot with stable tablet and occurrence IDs"
+              }
+            ],
+            "local_id": "audit-captured-source",
+            "outcome": "A selected source resource inside a browser export is matched against the historical program stored as permanent STARS line identities and resolved to exact dated repository placements.",
+            "outputs": [
+              "recorded URL",
+              "capture SHA-256 of the retrieved section",
+              "Git blob identity",
+              "permanent tablet",
+              "observed repositories, paths, commit SHAs and available commit dates",
+              "explicit refusal or unmatched state"
+            ],
+            "schema": "seed.instrument.v1",
+            "title": "Verify a captured component against exact historical source"
+          },
+          "status": "demonstrated_composed_software_provenance",
+          "terms": "audit authenticate captured component exact historical source provenance replay repository commit Git blob line identity",
+          "title": "Verify a captured component against exact historical source"
+        }
+      },
+      {
+        "level": 1,
+        "instrument": {
+          "components": [],
+          "digest": "31a984f028c99f767312b691c8642604635c35ab3f5e4df2de9a61329af91cca",
+          "id": "capture-evidence",
+          "locator": "evidence/teleprint/instrument.json",
+          "observable": "Byte-range retrieval recovered the same 3596 rail point features from both captures and matched their section digests.",
+          "source": {
+            "components": [
+              {
+                "element_placements": [
+                  {
+                    "element": 62134,
+                    "family": 62134,
+                    "first": 7734,
+                    "last": 7874,
+                    "name": "collectSourceCode"
+                  },
+                  {
+                    "element": 61110,
+                    "family": 61110,
+                    "first": 7931,
+                    "last": 8010,
+                    "name": "showTeleprintPanel"
+                  },
+                  {
+                    "element": 59004,
+                    "family": 59004,
+                    "first": 8016,
+                    "last": 8018,
+                    "name": "prepareSourceCode"
+                  },
+                  {
+                    "element": 62143,
+                    "family": 62143,
+                    "first": 8024,
+                    "last": 8088,
+                    "name": "deliverSourceCode"
+                  }
+                ],
+                "source": [
+                  [
+                    "Ventusltd/gridatlas",
+                    "08b5caeac1b0128311d7a5e985f1fbe1c18414ae",
+                    "atlas/cartridges/202609062343-substation-intelligence-v9-63.js"
+                  ]
+                ],
+                "tablet": 1648,
+                "title": "Capture application state and readable resources"
+              },
+              {
+                "analyser": "teleprint_index.py",
+                "sha256": "f9c6a31e69ad373fc02aa96d33438a4f728ff154509c198b853b2d2f123b67bd",
+                "title": "Retrieve only the matching evidence from a capture"
+              }
+            ],
+            "database_sha256": "422621eb325abed4e1ceb373b80a110886f1616d5f2a184040d7ecff86059c0b",
+            "evidence": "evidence/teleprint/selective-retrieval.json",
+            "id": "instrument:3726c99a3ee3a695be7e4ac9cc7fb3cbe8151a6f28d1e337324dbbd33f2aa43b",
+            "inputs": [
+              "GridAtlas teleprint",
+              "selected resource URL",
+              "read-only Modular Star snapshot"
+            ],
+            "limitations": [
+              "The exports are existing browser artifacts. Their generation was not replayed here.",
+              "A listed resource body can be re-fetched by the printer. Network timing entries do not attest the original response bytes.",
+              "The rail payload contains points. Multi-scale rendering or quality of navigation was not tested.",
+              "Transfer to other export formats remains a hypothesis."
+            ],
+            "observation": "Byte-range retrieval recovered the same 3596 rail point features from both captures and matched their section digests.",
+            "outputs": [
+              "verified section bytes",
+              "omissions list",
+              "STARS identities when exact bytes match"
+            ],
+            "status": "demonstrated_on_two_local_captures",
+            "title": "Retrieve the evidence behind a captured application view"
+          },
+          "status": "demonstrated_on_two_local_captures",
+          "terms": "teleprint source printer retrieve railway section export byte range exact digest",
+          "title": "Retrieve the evidence behind a captured application view"
+        }
+      },
+      {
+        "level": 1,
+        "instrument": {
+          "components": [],
+          "digest": "2561df4438106950ea004a5859aec959f19ca86cc521fa13d9b92f809bc84959",
+          "id": "replay",
+          "limitation": "Modular Star SQLite tablet, line and occurrence tables",
+          "locator": "evidence/history.json",
+          "observable": "Take a file identity and rebuild its exact bytes from numbered lines. Verify the output against the original Git blob.",
+          "source": [],
+          "status": "demonstrated",
+          "terms": "Modular Star SQLite tablet, line and occurrence tables",
+          "title": "Recover a recorded version exactly"
+        }
+      }
+    ],
+    "expansion_budget_exhausted": false,
+    "status": "candidate_matches",
+    "metrics": {
+      "summary_rows": 1,
+      "detail_rows": 3,
+      "record_json_utf8_bytes": 7017,
+      "estate_source_bytes_read": 0,
+      "evidence_payload_bytes_read": 0,
+      "inference_calls": 0,
+      "cpu_ms": 0.0,
+      "wall_ms": 2.8745
+    }
+  },
+  "setup_input_bytes": 672401,
+  "index_file_bytes": 114688,
+  "failure_recovered": "Speculative records originally had no receipt path and a failed build left the Windows connection open. Registry-backed proposal locators and explicit close corrected the failure.",
+  "no_match_scope": "No lexical match in the bounded instrument registry."
+}
