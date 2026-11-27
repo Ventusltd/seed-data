@@ -1,0 +1,51 @@
+name: SEED regression gates
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'experiments/economical-seeds/**'
+      - '.github/workflows/seed-regressions.yml'
+  pull_request:
+    paths:
+      - 'experiments/economical-seeds/**'
+      - '.github/workflows/seed-regressions.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compact-regressions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out SEED
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check out audited CVAA gates
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Ventusltd/cvaa
+          ref: a8eef6edc103981b4db501eeeccf194249bb394c
+          path: checked-cvaa
+          persist-credentials: false
+      - name: Check out pinned COSMIC fixture source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          repository: Ventusltd/cosmic
+          ref: dbe20b06c1ac107e902b93354f8e8a37b0462ad0
+          path: checked-cosmic
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Deterministic planning and exact selected provenance
+        run: python checked-cvaa/tools/seed-regression/seed_regression.py --seed-root experiments/economical-seeds --with-planner
+      - name: Recursive comparison and its refusal cases
+        run: python checked-cvaa/tools/seed-regression/state_regression.py --seed-root experiments/economical-seeds
+      - name: Pinned resolver and exact-target refusal
+        run: node checked-cvaa/tools/seed-regression/cosmic_regression.mjs --cosmic-root checked-cosmic
