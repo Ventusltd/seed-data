@@ -1,0 +1,223 @@
+{
+  "checks": {
+    "verify": {
+      "golden": 7,
+      "refusedInputs": 5,
+      "repeatWasHit": false,
+      "sameDigestNewVersionWasReverified": true,
+      "unchangedManifestSameSizeTamper": {
+        "status": "refused",
+        "reason": "Changed evidence payload"
+      },
+      "originalResultRecoveredAfterRefusal": true
+    },
+    "reuse": {
+      "golden": 7,
+      "refusedInputs": 5,
+      "repeatWasHit": true,
+      "sameDigestNewVersionWasReverified": true,
+      "unchangedManifestSameSizeTamper": {
+        "status": "refused",
+        "reason": "Changed evidence payload"
+      },
+      "originalResultRecoveredAfterRefusal": true
+    }
+  },
+  "medians": {
+    "verify": {
+      "startupMs": 214.581,
+      "firstMs": 9.796700000000016,
+      "repeatedMs": 38.464500000000015
+    },
+    "reuse": {
+      "startupMs": 208.74020000000002,
+      "firstMs": 8.946100000000001,
+      "repeatedMs": 2.975900000000024
+    }
+  },
+  "samples": [
+    {
+      "mode": "verify",
+      "startupMs": 231.06350000000003,
+      "firstMs": 10.991600000000005,
+      "repeatedMs": 38.59530000000001,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 8,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 1832
+      }
+    },
+    {
+      "mode": "reuse",
+      "startupMs": 207.00660000000002,
+      "firstMs": 8.889100000000042,
+      "repeatedMs": 3.3044000000000437,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 0,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 0
+      }
+    },
+    {
+      "mode": "reuse",
+      "startupMs": 208.74020000000002,
+      "firstMs": 10.461600000000033,
+      "repeatedMs": 2.975900000000024,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 0,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 0
+      }
+    },
+    {
+      "mode": "verify",
+      "startupMs": 200.3681,
+      "firstMs": 9.796700000000016,
+      "repeatedMs": 38.464500000000015,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 8,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 1832
+      }
+    },
+    {
+      "mode": "verify",
+      "startupMs": 244.8235,
+      "firstMs": 8.779999999999973,
+      "repeatedMs": 38.3073,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 8,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 1832
+      }
+    },
+    {
+      "mode": "reuse",
+      "startupMs": 190.3236,
+      "firstMs": 9.725999999999999,
+      "repeatedMs": 3.6684999999999945,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 0,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 0
+      }
+    },
+    {
+      "mode": "reuse",
+      "startupMs": 235.60099999999997,
+      "firstMs": 8.946100000000001,
+      "repeatedMs": 2.9350000000000023,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 0,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 0
+      }
+    },
+    {
+      "mode": "verify",
+      "startupMs": 192.2622,
+      "firstMs": 9.8579,
+      "repeatedMs": 37.97670000000002,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 8,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 1832
+      }
+    },
+    {
+      "mode": "verify",
+      "startupMs": 214.581,
+      "firstMs": 9.175100000000015,
+      "repeatedMs": 39.018200000000036,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 8,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 1832
+      }
+    },
+    {
+      "mode": "reuse",
+      "startupMs": 251.92139999999998,
+      "firstMs": 8.609200000000044,
+      "repeatedMs": 2.6784999999999854,
+      "first": {
+        "full_verifications": 1,
+        "manifest_bytes": 717,
+        "payload_bytes_hashed": 229,
+        "prototype_payload_bytes": 229
+      },
+      "repeated": {
+        "full_verifications": 0,
+        "manifest_bytes": 5736,
+        "payload_bytes_hashed": 1832,
+        "prototype_payload_bytes": 0
+      }
+    }
+  ],
+  "platform": "win32",
+  "node": "v24.15.0",
+  "scope": "Five interleaved Node workers per mode. Startup ends at persistent adapter ready, including screener imports and exact Git blob checks, excluding Node process launch. First explanation starts on a cold evidence cache. Repeat is eight calls on the same fixture. Every request verifies manifest hash and actual body hashes before lookup. The cache is process-local with fixed policy, date, budget and code pin."
+}
