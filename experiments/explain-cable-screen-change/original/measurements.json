@@ -1,0 +1,92 @@
+{
+  "repeats": 8,
+  "workersPerArm": 5,
+  "scenario": "joint",
+  "medians": {
+    "reuse.mjs": {
+      "initMs": 74.0283,
+      "firstMs": 143.1879,
+      "repeatedMs": 1119.1916,
+      "workerWallMs": 1435.2191999999995
+    },
+    "standalone.mjs": {
+      "initMs": 1.179000000000002,
+      "firstMs": 0.3441999999999936,
+      "repeatedMs": 0.1677000000000035,
+      "workerWallMs": 97.04209999999966
+    }
+  },
+  "samples": [
+    {
+      "arm": "reuse.mjs",
+      "initMs": 76.88,
+      "firstMs": 140.284,
+      "repeatedMs": 1136.6493,
+      "workerWallMs": 1468.6306
+    },
+    {
+      "arm": "standalone.mjs",
+      "initMs": 1.0211000000000006,
+      "firstMs": 0.3083999999999989,
+      "repeatedMs": 0.16369999999999862,
+      "workerWallMs": 91.7482
+    },
+    {
+      "arm": "standalone.mjs",
+      "initMs": 1.3297000000000025,
+      "firstMs": 0.36769999999999925,
+      "repeatedMs": 0.17150000000000176,
+      "workerWallMs": 94.96109999999999
+    },
+    {
+      "arm": "reuse.mjs",
+      "initMs": 74.0283,
+      "firstMs": 145.26330000000002,
+      "repeatedMs": 1104.6614,
+      "workerWallMs": 1425.6213000000002
+    },
+    {
+      "arm": "reuse.mjs",
+      "initMs": 77.5457,
+      "firstMs": 143.1879,
+      "repeatedMs": 1109.3106,
+      "workerWallMs": 1434.9105000000004
+    },
+    {
+      "arm": "standalone.mjs",
+      "initMs": 1.6916999999999973,
+      "firstMs": 0.36370000000000147,
+      "repeatedMs": 0.20110000000000383,
+      "workerWallMs": 107.44050000000061
+    },
+    {
+      "arm": "standalone.mjs",
+      "initMs": 1.179000000000002,
+      "firstMs": 0.3441999999999936,
+      "repeatedMs": 0.16460000000000008,
+      "workerWallMs": 97.04209999999966
+    },
+    {
+      "arm": "reuse.mjs",
+      "initMs": 73.3167,
+      "firstMs": 141.2403,
+      "repeatedMs": 1119.1916,
+      "workerWallMs": 1435.2191999999995
+    },
+    {
+      "arm": "reuse.mjs",
+      "initMs": 72.1563,
+      "firstMs": 149.92059999999998,
+      "repeatedMs": 1219.2812999999999,
+      "workerWallMs": 1535.6104999999998
+    },
+    {
+      "arm": "standalone.mjs",
+      "initMs": 0.9986999999999995,
+      "firstMs": 0.3322000000000003,
+      "repeatedMs": 0.1677000000000035,
+      "workerWallMs": 102.83989999999994
+    }
+  ],
+  "scope": "Fresh Node processes interleaved. Init includes exact pins and Git source checks for reuse. Each reuse call starts one Python adapter and verifies its generated evidence. The repeated interval excludes Node startup and includes the assertion in both arms. Energy unmeasured."
+}

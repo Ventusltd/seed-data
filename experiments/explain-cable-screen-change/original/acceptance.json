@@ -1,0 +1,159 @@
+{
+  "schema": "explain-cable-change.acceptance.v1",
+  "contract": {
+    "input": "Object {before,after}, each exactly {currentA,lengthM?}. All present values finite numbers. Current 1 to 1000 A inclusive. Length 1000 to 10000 m inclusive. Absent length is allowed; null is invalid.",
+    "output": "Return plain English string exactly as golden fixtures. Field order length then current. Each numeric value formatted using JS Number(toFixed(6)). Inputs on fixed synthetic route with 1 km straight distance, no crossings, single phase, 1000 V nominal, R 0.2 ohm/km, X 0.1 ohm/km and power factor 0.8.",
+    "formula": "V = 2*I*(L/1000)*(0.2*0.8+0.1*sqrt(1-0.8*0.8)); W=2*I*I*0.2*(L/1000). Explain each independently varied input against the before case; with two changes report both one-at-a-time results and no unique attribution.",
+    "missing": "If either length is absent, mark that side's result unavailable, display the other if known, and withhold rationale. Identical present cases have no effect to explain.",
+    "cli": "Node ES module invoked as node <arm>.mjs <fixture-input.json>; print returned string plus one newline. Invalid inputs return nonzero with no successful stdout. Export synchronous explain(input) after any one-time module initialization (a separate prepare function is also acceptable)."
+  },
+  "cases": [
+    {
+      "id": "identical",
+      "input": {
+        "before": {
+          "lengthM": 1000,
+          "currentA": 100
+        },
+        "after": {
+          "lengthM": 1000,
+          "currentA": 100
+        }
+      },
+      "expected": "Inputs: No changes.\nResult: Voltage drop 44 V to 44 V; loss 4000 W to 4000 W.\nEvidence: The model returned the same result. There is no change to explain."
+    },
+    {
+      "id": "length",
+      "input": {
+        "before": {
+          "lengthM": 1000,
+          "currentA": 100
+        },
+        "after": {
+          "lengthM": 1500,
+          "currentA": 100
+        }
+      },
+      "expected": "Inputs: Installed length 1000 m to 1500 m.\nResult: Voltage drop 44 V to 66 V; loss 4000 W to 6000 W.\nEvidence: Changing only installed length in the model reproduced the result."
+    },
+    {
+      "id": "missing",
+      "input": {
+        "before": {
+          "lengthM": 1000,
+          "currentA": 100
+        },
+        "after": {
+          "currentA": 100
+        }
+      },
+      "expected": "Inputs: Installed length 1000 m to unknown.\nResult: Before: 44 V and 4000 W. After: unavailable.\nEvidence: The after case needs a declared installed length. The change cannot be explained."
+    },
+    {
+      "id": "joint",
+      "input": {
+        "before": {
+          "lengthM": 1000,
+          "currentA": 100
+        },
+        "after": {
+          "lengthM": 1500,
+          "currentA": 200
+        }
+      },
+      "expected": "Inputs: Installed length 1000 m to 1500 m; current 100 A to 200 A.\nResult: Voltage drop 44 V to 132 V; loss 4000 W to 24000 W.\nEvidence: With the before case as the baseline, length alone produced 66 V and 6000 W; current alone produced 88 V and 16000 W. These replays do not establish a unique split of the joint change."
+    },
+    {
+      "id": "current",
+      "input": {
+        "before": {
+          "lengthM": 1000,
+          "currentA": 100
+        },
+        "after": {
+          "lengthM": 1000,
+          "currentA": 200
+        }
+      },
+      "expected": "Inputs: Current 100 A to 200 A.\nResult: Voltage drop 44 V to 88 V; loss 4000 W to 16000 W.\nEvidence: Changing only current in the model reproduced the result."
+    },
+    {
+      "id": "missing-before",
+      "input": {
+        "before": {
+          "currentA": 100
+        },
+        "after": {
+          "lengthM": 1000,
+          "currentA": 100
+        }
+      },
+      "expected": "Inputs: Installed length unknown to 1000 m.\nResult: Before: unavailable. After: 44 V and 4000 W.\nEvidence: The before case needs a declared installed length. The change cannot be explained."
+    },
+    {
+      "id": "missing-both",
+      "input": {
+        "before": {
+          "currentA": 100
+        },
+        "after": {
+          "currentA": 200
+        }
+      },
+      "expected": "Inputs: Current 100 A to 200 A.\nResult: Before: unavailable. After: unavailable.\nEvidence: Both cases need a declared installed length. The change cannot be explained."
+    }
+  ],
+  "refusals": [
+    {
+      "before": {
+        "lengthM": 1000,
+        "currentA": 100
+      },
+      "after": {
+        "lengthM": 999,
+        "currentA": 100
+      }
+    },
+    {
+      "before": {
+        "lengthM": 1000,
+        "currentA": 100
+      },
+      "after": {
+        "lengthM": null,
+        "currentA": 100
+      }
+    },
+    {
+      "before": {
+        "lengthM": 1000,
+        "currentA": 100
+      },
+      "after": {
+        "lengthM": 1000,
+        "currentA": 0
+      }
+    },
+    {
+      "before": {
+        "lengthM": 1000,
+        "currentA": 100
+      },
+      "after": {
+        "lengthM": 1000,
+        "currentA": "100"
+      }
+    },
+    {
+      "before": {
+        "lengthM": 1000,
+        "currentA": 100
+      },
+      "after": {
+        "lengthM": 1000,
+        "currentA": 100,
+        "assumeLength": true
+      }
+    }
+  ]
+}

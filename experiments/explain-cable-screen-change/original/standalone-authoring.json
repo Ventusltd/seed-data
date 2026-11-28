@@ -1,0 +1,55 @@
+﻿{
+  "schema": "seed.authoring-receipt.v1",
+  "arm": "conventional standalone",
+  "shared_contract": "acceptance.json",
+  "shared_contract_sha256": "0dc63a1b98d1606eaf642b681f153e660d9adfb0075c2327cc34c4c742adfcbf",
+  "milestones_utc": {
+    "start_before_spec_review": "2026-11-28 00:13:56 UTC",
+    "initial_spec_read_and_digest_check": "2026-11-28 00:14:08 UTC",
+    "first_runnable_build_syntax_pass": "2026-11-28 00:14:42 UTC",
+    "acceptance_export_and_cli_pass": "2026-11-28 00:15:06 UTC"
+  },
+  "elapsed_seconds": {
+    "setup_and_spec_review": 12,
+    "initial_implementation_to_runnable": 34,
+    "runnable_to_accepted": 24,
+    "start_to_accepted": 70,
+    "debugging_rework_observed": 0
+  },
+  "timing_boundary": "UTC wall clock with one-second resolution. Intervals include tool time and autonomous reasoning. A human work-time figure was not obtained.",
+  "authoring": {
+    "implementation_attempts": 1,
+    "verification_runs": 1,
+    "syntax_checks": 1,
+    "build_or_acceptance_retries": 0,
+    "recorded_failures": [],
+    "human_interventions_after_frozen_spec": 0,
+    "human_build_decisions": 0,
+    "ai_authoring_sessions": 1,
+    "ai_inference_calls": null,
+    "ai_tokens": null,
+    "tool_calls_through_acceptance": 7,
+    "dependency_adaptation_attempts": 0,
+    "reused_seed_imports": 0,
+    "reused_standard_library_modules": 2,
+    "observed_construction_decisions": [
+      "Validate own fields and ranges at the input boundary.",
+      "Represent an omitted length separately from a numeric value.",
+      "Evaluate the fixed formula directly and replay each input independently when both change.",
+      "Format changed fields in a stable order with shared decimal formatting.",
+      "Share the synchronous implementation with an explicit, fail-closed file CLI."
+    ],
+    "decision_note": "The listed decisions are qualitative observer notes, not externally measured reasoning effort."
+  },
+  "verification": {
+    "export_cases": 7,
+    "cli_cases": 7,
+    "export_refusals": 5,
+    "cli_refusals": 5,
+    "additional_boundary_checks": 5,
+    "acceptance_sha256": "0dc63a1b98d1606eaf642b681f153e660d9adfb0075c2327cc34c4c742adfcbf",
+    "node": "v24.15.0"
+  },
+  "energy_measurement": null,
+  "scope": "Independent implementation from the shared frozen specification, with no inspection or use of the composition arm or existing SEED implementations."
+}

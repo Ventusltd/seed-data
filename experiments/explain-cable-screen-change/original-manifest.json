@@ -1,0 +1,46 @@
+{
+  "acceptance.json": {
+    "sha256": "0dc63a1b98d1606eaf642b681f153e660d9adfb0075c2327cc34c4c742adfcbf",
+    "bytes": 5218
+  },
+  "check.mjs": {
+    "sha256": "abc32169ea9e7262091f40dcd6abc37387ef6cb313f893483796bcd8231964b2",
+    "bytes": 1860
+  },
+  "checked.json": {
+    "sha256": "28bd116386235d574cdea0bb35230818cd2a2152872ebf11db660da20d5ce6e8",
+    "bytes": 329
+  },
+  "evidence_adapter.py": {
+    "sha256": "073f4c643d41c031a2714c2044938c180c2a72745a93ca993c6416dacb58fdf2",
+    "bytes": 2111
+  },
+  "joint.json": {
+    "sha256": "aae68abf29657ea91a2716bbdf72f3d6e052cef5b5c98696d0a83e66845b6fa9",
+    "bytes": 91
+  },
+  "measure.mjs": {
+    "sha256": "29fe953177ef44c870392eab7b1948504a5f8ae7d0d86715559386fbe1499bc9",
+    "bytes": 2252
+  },
+  "measurements.json": {
+    "sha256": "3e1faa54bd7a85667ef5c8e1f581d2bce44f47a69686032153cc69247b178c6f",
+    "bytes": 2538
+  },
+  "REPORT.md": {
+    "sha256": "4e92b9987d38100a5a5d8bb50dc00885b6c9a8d2a4ee1430f009ea27d5e92b13",
+    "bytes": 6733
+  },
+  "reuse.mjs": {
+    "sha256": "48ddb3cf51394102c86f3aaefe76f30df33c6ce68a948e87998f5ac9203b06f2",
+    "bytes": 5334
+  },
+  "standalone-authoring.json": {
+    "sha256": "fa88e549bfa2b13876240f4a7048df1ead5127986f197b9099f89e998ab05b69",
+    "bytes": 2394
+  },
+  "standalone.mjs": {
+    "sha256": "ac5c381cc7ace0a5d81ee08b458eb265802ff27539303dd093b21df9cf6badbf",
+    "bytes": 4510
+  }
+}

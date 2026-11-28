@@ -1,0 +1,14 @@
+﻿{
+  "reuse.mjs": {
+    "successfulFixtures": 7,
+    "refusals": 5,
+    "identicalCliWitness": "joint",
+    "invalidCliWithoutSuccessfulOutput": true
+  },
+  "standalone.mjs": {
+    "successfulFixtures": 7,
+    "refusals": 5,
+    "identicalCliWitness": "joint",
+    "invalidCliWithoutSuccessfulOutput": true
+  }
+}
