@@ -1,0 +1,368 @@
+{
+  "schema": "seed.phase-transfer.v1",
+  "status": "arithmetical_proof_and_address_width_findings",
+  "pins": {
+    "cosmic": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+    "kuiper": "f7a4cb9e3a764a72b7133bb275bb5387ea083be2",
+    "particle": "34153fcbd5e91e4aead765fba9e9d0cac1ebf5ec"
+  },
+  "sources": [
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "index.html",
+      "gitBlob": "41a9007eb8480538552240829c5cf7a137e0445c",
+      "sha256": "e55b588267b87df4411481c7677e43419439d1813385a3308c6e226f19fc75bd",
+      "bytes": 49236
+    },
+    {
+      "project": "kuiper",
+      "commit": "f7a4cb9e3a764a72b7133bb275bb5387ea083be2",
+      "path": "index.html",
+      "gitBlob": "8f615def7fea7bab74c8921d09a47e9df280e481",
+      "sha256": "425a03d53f4a5d77743f8c1cf67cfaa1b2bf47ffcf39be2d7e52339d3271bccb",
+      "bytes": 47788
+    },
+    {
+      "project": "kuiper",
+      "commit": "f7a4cb9e3a764a72b7133bb275bb5387ea083be2",
+      "path": "tools/key.py",
+      "gitBlob": "d016b7b1f0ce4b28518de11d9990401c0d553632",
+      "sha256": "547ba07edb58d6d213a4cdb7f1969c7e447abb2acf718a292e301bc07ee78ff1",
+      "bytes": 7949
+    },
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "universe.json",
+      "gitBlob": "503ceaf6d133cc294b7e2ccdfe03bbf9a26b0af3",
+      "sha256": "4c805a2e60ac62fba9917ac939d1b90bb7cc5a7ff985a6c9b0e8f0a6adebac75",
+      "bytes": 2515
+    },
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "kuiper.json",
+      "gitBlob": "de6abc483022323dc52502bb642d306bcafc877e",
+      "sha256": "065197b666d8458e0730b2c8128cb808b2c08a6ad5bf8cf07e6b20d365b28566",
+      "bytes": 1941
+    },
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "wafer.json",
+      "gitBlob": "0553c9fb3fbccb3039f07491ef89e21d2a240e82",
+      "sha256": "3487c8d6ee2526a29581338652d13f9d949e23b3ec0a152754fad0c80565ea3e",
+      "bytes": 2033
+    },
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "belt.tsv",
+      "gitBlob": "728be610b840d7b3728b3b2a6821d41c42c1bf7c",
+      "sha256": "a3213ace1aa072decedd6c1271ebefc00d1a830df5efd43c8be9aa9809f1def7",
+      "bytes": 3155
+    },
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "commits/63.tsv",
+      "gitBlob": "01efc5e52edf9957b6f9da20f263fd2cf6097e97",
+      "sha256": "dc8c8c5bec26da86e5b9f664baa9d477faf29ccc5aa78c6ba83d43eab3dd8b69",
+      "bytes": 182640
+    },
+    {
+      "project": "cosmic",
+      "commit": "dbe20b06c1ac107e902b93354f8e8a37b0462ad0",
+      "path": "wafer/dies.tsv",
+      "gitBlob": "9cd7443894bc72360de3135ec111d183f689f294",
+      "sha256": "7bb438e6ce04b16a06fa92a7cf40cbd7b0a316dd9235d20b70442a93df4cb5ac",
+      "bytes": 5699
+    },
+    {
+      "project": "kuiper",
+      "commit": "f7a4cb9e3a764a72b7133bb275bb5387ea083be2",
+      "path": "cosmos/wafer-meta.json",
+      "gitBlob": "6a8b198bf63e96044dbd5f289d172043b7495ef1",
+      "sha256": "ad5a703b7fde5ba670680dad55d7aeb48a0b6ab315922c56e2368642aec95b81",
+      "bytes": 337
+    },
+    {
+      "project": "kuiper",
+      "commit": "f7a4cb9e3a764a72b7133bb275bb5387ea083be2",
+      "path": "cosmos/wafer.tsv",
+      "gitBlob": "cbb2f705207cde29b33d71a66def13be8142e133",
+      "sha256": "10241925b7ae4011649a7c744e5f66a81c9096f0519d5aa489f9b90a859f2ae8",
+      "bytes": 673255
+    },
+    {
+      "project": "particle",
+      "commit": "34153fcbd5e91e4aead765fba9e9d0cac1ebf5ec",
+      "path": "measurements/exactness.mjs",
+      "gitBlob": "3de6ed7d81591ffa737656e229858acb278dae4f",
+      "sha256": "867bb83466a9dbc35e86952b496b8f498fc0cc289f9d81cd1dcebdc21552db26",
+      "bytes": 7909
+    }
+  ],
+  "particleStars": {
+    "tablet": 6082,
+    "lines": [
+      393288,
+      393317,
+      393318,
+      393319
+    ]
+  },
+  "domains": {
+    "cosmic": {
+      "estate": {
+        "units": "37929011953",
+        "largestAddress": "37929011952",
+        "bits": 36,
+        "fitsUint32": false
+      },
+      "directKuiperView": {
+        "units": "37929011953",
+        "largestAddress": "37929011952",
+        "bits": 36,
+        "fitsUint32": false
+      },
+      "allRepositoryRows": {
+        "rows": 67,
+        "maxCount": "35561117636",
+        "rowsThatFitLocalUint32": 66
+      },
+      "largestDirectLeaf": {
+        "label": "globalgrid2050",
+        "units": "35561117636",
+        "largestAddress": "35561117635",
+        "bits": 36,
+        "fitsUint32": false
+      },
+      "selectedRepositoryCommitRows": {
+        "rows": 5054,
+        "maxCount": "33722484",
+        "rowsThatFitLocalUint32": 5054
+      },
+      "wafer": {
+        "units": "67518045832",
+        "largestAddress": "67518045831",
+        "bits": 36,
+        "fitsUint32": false
+      },
+      "allExplicitDieRows": {
+        "rows": 97,
+        "maxCount": "858000000",
+        "rowsThatFitLocalUint32": 97
+      }
+    },
+    "kuiper": {
+      "chronologicalWafer": {
+        "units": "116449247985",
+        "largestAddress": "116449247984",
+        "bits": 37,
+        "fitsUint32": false
+      },
+      "issuedKeys": "97540883985",
+      "deliberateUnissuedKeys": "18908364000",
+      "allCommitRows": {
+        "rows": 16774,
+        "maxCount": "43049077",
+        "rowsThatFitLocalUint32": 16774
+      }
+    }
+  },
+  "proof": {
+    "knownLocalAddresses": [
+      {
+        "case": "COSMIC selected commit trailing offset",
+        "offset": "33722483",
+        "phaseWord": 2916456827
+      },
+      {
+        "case": "COSMIC largest die trailing offset",
+        "offset": "857999999",
+        "phaseWord": 3132645168
+      },
+      {
+        "case": "KUIPER largest commit trailing offset",
+        "offset": "43049076",
+        "phaseWord": 654026316
+      },
+      {
+        "case": "uint32 last value",
+        "offset": "4294967295",
+        "phaseWord": 3776119387
+      }
+    ],
+    "fullWidthRefusalsAndOracle": [
+      {
+        "case": "first address outside uint32",
+        "key": "4294967296",
+        "narrowRefused": true,
+        "widePhaseWord": 2135587861
+      },
+      {
+        "case": "COSMIC estate last",
+        "key": "37929011952",
+        "narrowRefused": true,
+        "widePhaseWord": 158893321
+      },
+      {
+        "case": "COSMIC wafer last",
+        "key": "67518045831",
+        "narrowRefused": true,
+        "widePhaseWord": 2281223578
+      },
+      {
+        "case": "KUIPER wafer last",
+        "key": "116449247984",
+        "narrowRefused": true,
+        "widePhaseWord": 2049435241
+      }
+    ],
+    "cosmicSameLegacyPhaseDifferentAddress": {
+      "bucket": "globalgrid2050",
+      "globalAddresses": [
+        "2367832939",
+        "6662800235"
+      ],
+      "localOffsets": [
+        "15",
+        "4294967311"
+      ],
+      "sharedLegacyPhaseWord": 3158573614,
+      "normalizedRadii": [
+        2.087748345543581e-05,
+        0.3475299441140154
+      ]
+    },
+    "kuiperActualChronologyAlias": {
+      "separateCommitAddresses": {
+        "addresses": [
+          "5681913256",
+          "9976880552"
+        ],
+        "resolution": [
+          {
+            "status": "issued",
+            "row": 262,
+            "offset": "0"
+          },
+          {
+            "status": "issued",
+            "row": 2360,
+            "offset": "817902"
+          }
+        ],
+        "sharedLegacyPhaseWord": 2915358312,
+        "candidateWidePhaseWords": [
+          1445610427,
+          3581198288
+        ]
+      },
+      "issuedAndSilence": {
+        "addresses": [
+          "0",
+          "4294967296"
+        ],
+        "resolution": [
+          {
+            "status": "issued",
+            "row": 0,
+            "offset": "0"
+          },
+          {
+            "status": "unissued"
+          }
+        ],
+        "sharedLegacyPhaseWord": 0,
+        "candidateWidePhaseWords": [
+          0,
+          2135587861
+        ]
+      }
+    },
+    "phaseLawDifferenceWithinUint32": [
+      {
+        "offset": "0",
+        "existingLowWord": 0,
+        "proposedHighWord": 0
+      },
+      {
+        "offset": "1",
+        "existingLowWord": 2654435769,
+        "proposedHighWord": 2654435769
+      },
+      {
+        "offset": "2",
+        "existingLowWord": 1013904242,
+        "proposedHighWord": 1013904242
+      },
+      {
+        "offset": "3",
+        "existingLowWord": 3668340011,
+        "proposedHighWord": 3668340012
+      },
+      {
+        "offset": "17",
+        "existingLowWord": 2175735113,
+        "proposedHighWord": 2175735121
+      },
+      {
+        "offset": "65535",
+        "existingLowWord": 3682698823,
+        "proposedHighWord": 3682731408
+      }
+    ],
+    "uint64UpperBoundaryMatched": true
+  },
+  "resources": {
+    "inputBlobs": 12,
+    "gitBlobBytes": 984457,
+    "particleSourceEvaluatedBytes": 500,
+    "chronologicalIntervalsAvailableToWitnessSearch": 64,
+    "inferenceCalls": 0,
+    "gpuUsed": false
+  },
+  "bounds": "Pinned CPU arithmetic and index witness only. Candidate phase mapping differs from legacy rendering. Existing address allocation, GPU rendering and inverse hit tests are outside scope.",
+  "samplingLimit": "The initial first-64-commit sample did not expose a pair of issued keys with the same legacy phase. Sampling 64 evenly spaced commit intervals produced witnesses without enumerating key space.",
+  "starsWitnesses": {
+    "cosmicIndex": {
+      "tablet": 6187,
+      "elements": [
+        134865,
+        134905,
+        134906
+      ],
+      "indexedCommit": "069d685a78bd7b7920ef8b1baa766fa5faa41227",
+      "exactPinIndexed": false
+    },
+    "kuiperIndex": {
+      "tablet": 6200,
+      "indexedCommit": "018b46aed50f28f7b1882a0dcaba6593ce522beb",
+      "exactPinIndexed": false
+    },
+    "kuiperResolver": {
+      "tablet": 6190,
+      "elements": [
+        135027,
+        135028,
+        135029
+      ],
+      "indexedCommit": "018b46aed50f28f7b1882a0dcaba6593ce522beb",
+      "exactPinIndexed": false
+    },
+    "particleLimb": {
+      "tablet": 6082,
+      "lines": [
+        393288,
+        393317,
+        393318,
+        393319
+      ],
+      "indexedCommit": "027cc70c37955470fd72e9494595c89083a6f1f3",
+      "exactPinIndexed": false
+    }
+  }
+}

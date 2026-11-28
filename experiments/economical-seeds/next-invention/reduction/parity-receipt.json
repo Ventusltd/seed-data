@@ -1,0 +1,5 @@
+﻿{
+  "exactKnownAndGenerated": 92,
+  "alignedRefusals": 10,
+  "conventionalExtremeRefusal": "100 * drop overflows before division whereas pinned drop/nominal*100 remains finite"
+}

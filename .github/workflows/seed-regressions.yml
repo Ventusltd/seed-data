@@ -67,6 +67,9 @@ jobs:
       - name: Cable route known answers and independent parity
         working-directory: experiments/economical-seeds/next-invention/cable-screen
         run: VENTUS_ENGINE_REPO="$GITHUB_WORKSPACE/checked-engine" node --test route-screen.test.mjs baseline.test.mjs
+      - name: Numeric projection matches the pinned cable reference
+        working-directory: experiments/economical-seeds/next-invention/reduction
+        run: node parity.mjs "$GITHUB_WORKSPACE/checked-engine"
       - name: Check out pinned fixed-point arithmetic
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -78,3 +81,6 @@ jobs:
       - name: Test exact high word against the independent oracle
         working-directory: experiments/economical-seeds/next-invention/rare
         run: node rare-limb.mjs "$GITHUB_WORKSPACE/checked-particles"
+      - name: LEI-04 synthetic evidence sufficiency and refusal
+        working-directory: experiments/economical-seeds/next-invention/reduction/sufficiency
+        run: python -B -m unittest test_identify_missing_evidence.py

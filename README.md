@@ -55,6 +55,8 @@ GridAtlas shows the pattern. Selective loading gives the user a usable view of a
 
 The [economical SEEDS experiment kit](experiments/economical-seeds/README.md) preserves the validated retrieval and provenance instruments, the COSMIC addressing investigation, and a working discovery catalogue. Reuse the recorded evidence before scheduling another benchmark.
 
+**Preserve intellectual complexity without necessarily inheriting computational complexity.** Keep the verified contract, source identities and failure cases. Reduce the work behind that contract only where differential evidence supports equivalence. [Cable screener reduction](experiments/economical-seeds/next-invention/reduction/README.md)
+
 ## Initial documents
 
 - [`00_ETHICS_AND_GOVERNANCE.md`](00_ETHICS_AND_GOVERNANCE.md)

@@ -1,0 +1,146 @@
+{
+  "schema": "seed.lei04-engineering-evidence-receipt.v1",
+  "research_contract": {
+    "id": "LEI-04",
+    "repo": "Ventusltd/seed-data",
+    "commit": "dc090ecd3b9b51a2df2589bf0779415bb4f607c8",
+    "path": "11_LEGAL_ECONOMIC_INFRASTRUCTURE_SEEDS.md",
+    "git_blob": "e83760f97e7af5929ad2d58e8596947b9406593b"
+  },
+  "cvaa_study": {
+    "commit": "e76cd6cf89fd475e6fb291b399af10289b3ee8c3",
+    "git_blob": "70725d4b3200c9cb1e6b0c899c21e66ff6e1db65"
+  },
+  "evidence_status": "SYNTHETIC_PROTOTYPE",
+  "scope": "Fictional engineering bench, compact local evidence index and two integer measurement predicates.",
+  "test_count": 18,
+  "test_result": "PASS",
+  "reproduction": "python -B -m unittest -v test_identify_missing_evidence.py",
+  "measured": [
+    "index bytes",
+    "body reads",
+    "payload bytes",
+    "ignored index rows"
+  ],
+  "unmeasured": [
+    "energy",
+    "authoring cost",
+    "human working time",
+    "physical device I/O"
+  ],
+  "runtime_inference_calls": 0,
+  "runtime_gpu_used": false,
+  "fixtures": {
+    "healthy_with_duplicate_and_unrelated": {
+      "question": "synthetic-sealed-bench-v1",
+      "manifest_sha256": "b7e8e5e4809c5849bbaeda57461bdbcb8b07884830d47615b778e713bab1b368",
+      "status": "evidence_sufficient",
+      "predicates": [
+        {
+          "metric": "peak_force",
+          "status": "supported",
+          "stop": "predicate_answered",
+          "measured_value": 13,
+          "unresolved": []
+        },
+        {
+          "metric": "leak_volume",
+          "status": "supported",
+          "stop": "predicate_answered",
+          "measured_value": 0,
+          "unresolved": []
+        }
+      ],
+      "resources": {
+        "index_bytes": 952,
+        "payload_reads": 2,
+        "payload_bytes": 217,
+        "ignored_index_rows": 1
+      }
+    },
+    "omissions_known_from_index": {
+      "question": "synthetic-sealed-bench-v1",
+      "manifest_sha256": "76ed512c265f78ec8a2205922ffb1c08633d5ae7c20451a1eae2fae8da88c98f",
+      "status": "additional_evidence_required",
+      "predicates": [
+        {
+          "metric": "peak_force",
+          "status": "unknown",
+          "stop": "resolve_indexed_omissions_first",
+          "unresolved": [
+            {
+              "state": "withheld",
+              "ids": [
+                "unread"
+              ]
+            }
+          ],
+          "deferred_ids": [
+            "declared"
+          ]
+        },
+        {
+          "metric": "leak_volume",
+          "status": "unknown",
+          "stop": "resolve_indexed_omissions_first",
+          "unresolved": [
+            {
+              "state": "missing",
+              "ids": [
+                "missing"
+              ]
+            }
+          ],
+          "deferred_ids": []
+        }
+      ],
+      "resources": {
+        "index_bytes": 487,
+        "payload_reads": 0,
+        "payload_bytes": 0,
+        "ignored_index_rows": 0
+      }
+    },
+    "conflict_with_deferred_observation": {
+      "question": "synthetic-sealed-bench-v1",
+      "manifest_sha256": "293a81ce93dc4e8924208bf784d134d08538792c63b2b4aa81bafbcf44b8279b",
+      "status": "additional_evidence_required",
+      "predicates": [
+        {
+          "metric": "peak_force",
+          "status": "unknown",
+          "stop": "reconcile_conflicting_values",
+          "unresolved": [
+            {
+              "state": "conflicting",
+              "ids": [
+                "a-first",
+                "b-second"
+              ]
+            }
+          ],
+          "deferred_ids": [
+            "c-deferred"
+          ]
+        },
+        {
+          "metric": "leak_volume",
+          "status": "supported",
+          "stop": "predicate_answered",
+          "measured_value": 0,
+          "unresolved": []
+        }
+      ],
+      "resources": {
+        "index_bytes": 1022,
+        "payload_reads": 3,
+        "payload_bytes": 325,
+        "ignored_index_rows": 0
+      }
+    }
+  },
+  "source_sha256": {
+    "identify_missing_evidence.py": "4e1460f1064550367492463e907ce4e0d7e9b6af630783ebfcb3426e3e551a2b",
+    "test_identify_missing_evidence.py": "df5ebfffb08df39675bf5fd1a9d472ec7fb1cd57791ab4e0113d28dcb61fb52e"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "medians": {
+    "reference": {
+      "setupMs": 65.4047,
+      "warmMs": 13.307999999999993,
+      "cpuUs": 16000,
+      "peakProcessBytes": 54231040,
+      "pinnedInputBytes": 27794
+    },
+    "projected": {
+      "setupMs": 68.3124,
+      "warmMs": 4.720500000000001,
+      "cpuUs": 16000,
+      "peakProcessBytes": 52776960,
+      "pinnedInputBytes": 27794
+    }
+  },
+  "batches": 5,
+  "invocationsPerWarmBatch": 1024,
+  "node": "v24.15.0",
+  "platform": "win32",
+  "limits": "Interleaved fresh workers. Setup performs the same Git pin checks in both modes. Reported CPU and memory describe Node. Timing is host- and workload-dependent. Energy unmeasured.",
+  "samples": [
+    {
+      "mode": "reference",
+      "setupMs": 65.4047,
+      "warmMs": 13.307999999999993,
+      "cpuUs": 15000,
+      "peakProcessBytes": 54603776,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "projected",
+      "setupMs": 64.5361,
+      "warmMs": 4.589100000000002,
+      "cpuUs": 16000,
+      "peakProcessBytes": 52719616,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "projected",
+      "setupMs": 70.5298,
+      "warmMs": 4.720500000000001,
+      "cpuUs": 0,
+      "peakProcessBytes": 52506624,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "reference",
+      "setupMs": 63.1157,
+      "warmMs": 12.4495,
+      "cpuUs": 47000,
+      "peakProcessBytes": 54435840,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "reference",
+      "setupMs": 73.23849999999999,
+      "warmMs": 13.590400000000002,
+      "cpuUs": 16000,
+      "peakProcessBytes": 53387264,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "projected",
+      "setupMs": 63.4626,
+      "warmMs": 5.055699999999987,
+      "cpuUs": 16000,
+      "peakProcessBytes": 52776960,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "projected",
+      "setupMs": 70.8671,
+      "warmMs": 4.693700000000007,
+      "cpuUs": 0,
+      "peakProcessBytes": 52895744,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "reference",
+      "setupMs": 61.501400000000004,
+      "warmMs": 13.671800000000005,
+      "cpuUs": 16000,
+      "peakProcessBytes": 54231040,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "reference",
+      "setupMs": 66.74179999999998,
+      "warmMs": 12.823000000000008,
+      "cpuUs": 0,
+      "peakProcessBytes": 53796864,
+      "pinnedInputBytes": 27794
+    },
+    {
+      "mode": "projected",
+      "setupMs": 68.3124,
+      "warmMs": 4.997899999999987,
+      "cpuUs": 47000,
+      "peakProcessBytes": 53473280,
+      "pinnedInputBytes": 27794
+    }
+  ]
+}

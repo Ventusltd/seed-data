@@ -1,0 +1,34 @@
+{
+  "schema": "seed.bounded-numeric-projection.v1",
+  "status": "equivalent-on-tested-public-screener-vectors",
+  "reference": {
+    "kit_commit": "b0f98b8d0b874f78a4bab4ed5b6bc6c0a84ac8b4",
+    "entry": "../cable-screen/route-screen.mjs",
+    "sha256": "315ab43679156e2ba19516e7d76526bbd305dc78bf2a02ed8094cb760139f7b8",
+    "engine_commit": "00c5df92cf0c714f3e7e9824dcd170c634ce7d76",
+    "source_tablets": [
+      2689,
+      2675,
+      2692
+    ]
+  },
+  "projection": {
+    "entry": "projected.mjs",
+    "sha256": "e3ac6314fcefc1351c6c6b3c569e630bf96f6160d66f8392c7a3f7ad36615c3f"
+  },
+  "verification": {
+    "fixture": "../cable-screen/fixture.json",
+    "fixture_sha256": "74f8765cf7e914dbcf57f250eb2461793569fe10a2c375e0989cfbb95a02ea95",
+    "parity": "parity-receipt.json",
+    "parity_sha256": "af57f01c46ae6b1ddb6d4feb105caaa1617c0d1029f90be202ba04d3bb4f024e",
+    "exact_json_cases": 92,
+    "refusal_cases": 10,
+    "benchmark": "measured.json",
+    "benchmark_sha256": "f2269745206db258b97e49e1ef25fb69425ff7b39890b10ad4ba6e790b108250"
+  },
+  "limits": [
+    "Scoped to the public screener outputs and refusal dispositions.",
+    "Reference source still loads and is identity-checked in each new process.",
+    "Fixture runtime and memory comparison; general creation savings, joules and CPU time improvement are unestablished."
+  ]
+}

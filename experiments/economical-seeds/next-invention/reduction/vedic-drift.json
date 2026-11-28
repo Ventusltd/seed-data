@@ -1,0 +1,15 @@
+﻿{
+  "repository": "Ventusltd/vedic-",
+  "pull_request": 39,
+  "reviewed_head": "145398c8dfbb874a69e90e24c6b3c36c82608a42",
+  "prior_base": "7f73db3d896bd49f5d35d4017fc9b33b19e98f0d",
+  "observed_main": "4829fbe3f648db089324cba24e41a76d481e798c",
+  "main_delta": [
+    "Added docs/LEGAL-ECONOMIC-INFRASTRUCTURE-VEDAS.md"
+  ],
+  "read_only_merge_tree": "7e716a0f9d37a226d1622a1ee787819dc7c380fd",
+  "merge_tree_delta_from_reviewed_head": [
+    "Added docs/LEGAL-ECONOMIC-INFRASTRUCTURE-VEDAS.md"
+  ],
+  "interpretation": "Local merge-tree simulation found only the documented addition. Admission and owner approval remain separate from this check."
+}
